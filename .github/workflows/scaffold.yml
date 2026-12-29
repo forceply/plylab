@@ -1,0 +1,27 @@
+name: PlyLab scaffold sanity (not integration qualification)
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  manifest-and-openspec:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify observation manifest integrity and exact schema
+        run: |
+          sha256sum -c manifests/SHA256SUMS
+          python3 scripts/verify_manifest.py manifests/registry-observed-2026-12-29.json
+      - name: Strict OpenSpec proposal validation
+        run: npx --yes @fission-ai/openspec@1.16.0 validate establish-ecosystem-correctness-harness --strict --no-interactive
+      - name: Actual public registry artifact identity (no compatibility admission)
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/verify_manifest.py manifests/registry-observed-2026-12-29.json --registry

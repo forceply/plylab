@@ -1,0 +1,15 @@
+schema: spec-driven
+context: |
+  PlyLab is public MIT ForcePly integration correctness and competitive performance infrastructure.
+  It is not a production dependency; tests only use exact candidate or registry package identities in distinct lanes.
+  Shared ADR-001 defines PGN ownership and ADR-006 requires upstream-first fixes.
+  Correctness and performance gates are separate; compare lawful independent equivalent workflows and retain evidence.
+rules:
+  proposal:
+    - State scope, capability coverage, ownership, non-goals, consumers and release decision gates.
+  design:
+    - Define exact artifact provenance, independent oracle, deterministic cases, resource bounds, and reproducible CI cadence.
+  specs:
+    - Use measurable Given/When/Then requirements; distinguish exact, unsupported, experimental and unqualified.
+  tasks:
+    - Keep unchecked until independent verification; include exact commands, raw evidence and owner decisions.
