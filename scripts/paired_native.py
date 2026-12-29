@@ -22,30 +22,60 @@ def independent(p):
    b=json.dumps([dict(g.headers),g.comment,[node(v) for v in g.variations]],sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()
    h.update(len(b).to_bytes(8,'little'));h.update(b)
  return {'games':games,'plies':plies,'sha256':h.hexdigest()}
+def compare_independent(a,b):
+ from itertools import zip_longest
+ from collections import Counter
+ def tree(n):
+  return [n.move.uci(),n.comment,n.starting_comment,sorted(n.nags),[tree(v) for v in n.variations]]
+ def read(p):
+  with p.open(encoding='utf-8') as f:
+   while (g:=chess.pgn.read_game(f)) is not None:
+    assert not g.errors
+    yield dict(g.headers),[g.comment,[tree(n) for n in g.variations]]
+ fields=Counter();first_fields={};tree_n=0;first_tree=None;n=0
+ for index,(x,y) in enumerate(zip_longest(read(a),read(b)),1):
+  assert x is not None and y is not None,'record count mismatch';n+=1
+  for k in sorted(x[0].keys()|y[0].keys()):
+   if x[0].get(k)!=y[0].get(k):
+    fields[k]+=1
+    if k not in first_fields:first_fields[k]={'record':index,'source':x[0].get(k),'export':y[0].get(k)}
+  if x[1]!=y[1]:
+   tree_n+=1
+   if first_tree is None:first_tree={'record':index,'source':x[1],'export':y[1]}
+ return {'games':n,'header_differences':dict(fields),'first_header_examples':first_fields,'tree_differences':tree_n,'first_tree':first_tree}
 def summarize(ratios):
  logs=[math.log(v) for v in ratios];m=statistics.mean(logs);s=statistics.stdev(logs)/math.sqrt(len(logs));t=2.571
  return {'geo_speedup':math.exp(m),'ci95':[math.exp(m-t*s),math.exp(m+t*s)],'paired_samples':ratios}
 def main():
- p=argparse.ArgumentParser();p.add_argument('input',type=pathlib.Path);p.add_argument('previous',type=pathlib.Path);p.add_argument('current',type=pathlib.Path);p.add_argument('out',type=pathlib.Path);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('input',type=pathlib.Path);p.add_argument('previous',type=pathlib.Path);p.add_argument('current',type=pathlib.Path);p.add_argument('out',type=pathlib.Path);p.add_argument('--diagnostic',action='store_true');a=p.parse_args()
  assert a.input.stat().st_size==19039121 and digest(a.input)=='faedd63d0ab81187c32216e5095e1d9f448fdd4af98931d76db8c7e2b3ad16ea'
  assert a.out.is_dir() and not (a.out/'raw.jsonl').exists()
  orig=independent(a.input);assert (orig['games'],orig['plies'])==(25000,1658987)
  arms={'previous':a.previous,'current':a.current};rows=[];oracle={}
- for block in range(6):
+ for block in range(1 if a.diagnostic else 6):
   for arm in (['previous','current'] if block%2==0 else ['current','previous']):
    stem=f'{block}-{arm}';db=a.out/(stem+'.pbyte');export=a.out/(stem+'.pgn');resources=a.out/(stem+'.time');raw=a.out/(stem+'.json')
    t=time.perf_counter_ns()
    with raw.open('xb') as f:subprocess.run(['/usr/bin/time','-o',str(resources),'-f','%U %S %M',str(arms[arm]),str(a.input),str(db),str(export)],stdout=f,check=True,timeout=180)
    wall=time.perf_counter_ns()-t;cpu_u,cpu_s,rss=resources.read_text().split();x=json.loads(raw.read_text());assert x['games']==orig['games'] and x['plies']==orig['plies'] and x['export_sha256']==digest(export)
    # Independently parse full first export from each arm; every later byte digest must match its own independent first result.
-   if arm not in oracle:oracle[arm]={'tree':independent(export),'export_sha256':x['export_sha256']};assert oracle[arm]['tree']==orig,(arm,oracle[arm]['tree'],orig)
+   if arm not in oracle:
+    oracle[arm]={'tree':independent(export),'export_sha256':x['export_sha256']}
+    if a.diagnostic:
+     oracle[arm]['source_diff']=compare_independent(a.input,export)
+    else:assert oracle[arm]['tree']==orig,(arm,oracle[arm]['tree'],orig)
    else:assert x['export_sha256']==oracle[arm]['export_sha256'],arm
    x.update(arm=arm,block=block,wall_ns=wall,user_s=float(cpu_u),system_s=float(cpu_s),peak_rss_kib=int(rss),oracle=oracle[arm])
    rows.append(x)
    with (a.out/'raw.jsonl').open('a') as f:f.write(json.dumps(x)+'\n')
-   for f in [db,db.with_name(db.name+'-lock'),export]:
+   for f in [db,db.with_name(db.name+'-lock')]+([] if a.diagnostic else [export]):
     if f.exists():f.unlink()
    print(stem,wall/1e9,flush=True)
+ if a.diagnostic:
+  cross=compare_independent(a.out/'0-previous.pgn',a.out/'0-current.pgn')
+  result={'status':'DIAGNOSTIC_NOT_PERFORMANCE','source_oracle':orig,'arms':oracle,'cross_export_diff':cross,'typed_digest_equal':rows[0]['typed_game_sha256']==rows[1]['typed_game_sha256'],'export_sha256_equal':rows[0]['export_sha256']==rows[1]['export_sha256']}
+  (a.out/'diagnostic.json').write_text(json.dumps(result,indent=2)+'
+');print(json.dumps({k:v for k,v in result.items() if k!='arms'}),flush=True);return
  ref=rows[0]
  for r in rows:
   for field in ['games','plies','input_sha256','typed_game_sha256','query','opening']:
