@@ -34,3 +34,7 @@ cbvault-chess = "=0.10.0"
 plyresults = "=0.2.1"
 serde_json = "=1.0.149"
 sha2 = "=0.10.9"
+
+[[bin]]
+name = "paired-native"
+path = "../shared/paired_native.rs"

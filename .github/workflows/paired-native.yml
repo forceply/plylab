@@ -1,0 +1,49 @@
+name: Paired native 25K published cohorts
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/paired-current-previous-25k']
+    paths: ['.github/workflows/paired-native.yml','consumers/shared/paired_native.rs','scripts/paired_native.py']
+permissions:
+  contents: read
+jobs:
+  paired:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exact locks and CC0 acquisition
+        run: |
+          rustup toolchain install 1.97.1 --profile minimal
+          python3 scripts/verify_cohort_lock.py manifests/cohorts/previous-plybyte-030-native-pgn-032.json consumers/previous-native/Cargo.lock
+          python3 scripts/verify_current_identity.py
+          mkdir -p "$RUNNER_TEMP/plylab-paired"
+          python3 scripts/corpus.py smoke-25k --acquire --scratch "$RUNNER_TEMP/plylab-paired"
+      - name: Build exact separate registry cohorts
+        env:
+          CARGO_INCREMENTAL: '0'
+          CARGO_BUILD_JOBS: '2'
+        run: |
+          cargo +1.97.1 build --manifest-path consumers/previous-native/Cargo.toml --locked --release --bin paired-native --target-dir "$RUNNER_TEMP/previous"
+          cargo +1.97.1 build --manifest-path consumers/current-native/Cargo.toml --locked --release --bin paired-native --target-dir "$RUNNER_TEMP/current"
+      - name: Independent full source and output parity, six alternating pairs
+        run: |
+          python3 -m venv "$RUNNER_TEMP/oracle"
+          "$RUNNER_TEMP/oracle/bin/pip" install --require-hashes -r scripts/oracle-requirements.txt
+          lscpu > "$RUNNER_TEMP/plylab-paired/cpu.txt"
+          "$RUNNER_TEMP/oracle/bin/python" scripts/paired_native.py "$RUNNER_TEMP/plylab-paired/smoke-25k.pgn" "$RUNNER_TEMP/previous/release/paired-native" "$RUNNER_TEMP/current/release/paired-native" "$RUNNER_TEMP/plylab-paired"
+          (cd "$RUNNER_TEMP/plylab-paired";sha256sum *.json *.jsonl *.time cpu.txt > SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: paired-native-25k-raw
+          path: |
+            ${{ runner.temp }}/plylab-paired/*.json
+            ${{ runner.temp }}/plylab-paired/*.jsonl
+            ${{ runner.temp }}/plylab-paired/*.time
+            ${{ runner.temp }}/plylab-paired/cpu.txt
+            ${{ runner.temp }}/plylab-paired/SHA256SUMS
+          if-no-files-found: warn
+          retention-days: 30
