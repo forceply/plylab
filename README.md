@@ -55,3 +55,7 @@ The public candidate inventory in `fixtures/inventory/` records exact source com
 ### Current exact installed-registry integration checkpoint
 
 The separately versioned [current cohort](manifests/registry-current-2026-12-29.json) and [scoped integration runner](docs/current-cohort-checkpoint.md) exercise actual current Rust and npm packages across the shared rich PGN flow, Board96, native and portable CBH/2CBH, fresh SI4 mainline projection, PlyResults and GigaBoard SSR/browser semantics. [Current scoped hosted qualification](docs/evidence/current-cohort-70654ce/README.md) passed both actual Linux architecture jobs, plus Chromium/WebKit on x64; this is not complete matrix or performance admission. Previous observations and the previous native cohort remain immutable.
+
+### Paired 25K released-cohort performance checkpoint
+
+The [paired 25K native evidence](docs/evidence/paired-25k-372f549/README.md) records six alternating previous/current trials on actual public CC0 games, full independently checked canonical typed/PGN parity, separate import/index/query/export/resource stages, all raw samples and adverse cells. This is a single Linux x64 workflow comparison, not universal performance or larger-corpus admission. To repeat deliberately use the **Paired native 25K published cohorts** workflow dispatch. The initial header-normalization diagnosis and planted negative checks are retained.

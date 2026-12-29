@@ -1,6 +1,8 @@
 name: Paired native 25K published cohorts
 on:
   workflow_dispatch:
+  pull_request:
+    paths: ['.github/workflows/paired-native.yml','consumers/shared/paired_native.rs','scripts/paired_native.py','scripts/test_paired_oracle.py']
   push:
     branches: ['research/paired-current-previous-25k']
     paths: ['.github/workflows/paired-native.yml','consumers/shared/paired_native.rs','scripts/paired_native.py']
