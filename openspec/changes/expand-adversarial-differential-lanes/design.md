@@ -1,0 +1,15 @@
+## Boundaries
+
+Exact native cohort GigaChess 0.6.1, PgnVault 0.4.1, ChessDB 0.5.0, PlyByte 0.4.0, ScidVault 0.3.1; exact npm GigaChess 0.10.1 and PgnVault 0.4.2. Registry locks are verified against the admitted current manifest. Python chess 1.11.2 is a hash-pinned, isolated API process, not a production or linked dependency. Official Scid is built separately at pinned revision 4a0d935680980ef135db089d7292bac18f76b1ca using the already admitted public executable/Tcl command boundary. No restricted implementation source is inspected, copied, or linked.
+
+## Semantics and evidence
+
+Rules fixtures include 14 curated standard and Chess960 positions plus fixed-seed legal playouts. Every legal transition compares canonical king-to-rook UCI, independently encoded moves2, SAN and resulting FEN/EP/clocks/check. Native/JS additionally compare exact Board96 bytes and roundtrip. FEN comparison with the independent oracle normalizes X-FEN/Shredder castling spelling; the exact Rust/JS representations must match. Checkmate and stalemate arise from empty legal sets plus check state. This is deterministic differential coverage, not exhaustive legal chess or repetition-history testing.
+
+Native strict PGN rejects malformed/illegal cases; typed canonical reparse preserves full records and typed native/WASM lines match. Two already admitted upstream fixtures include exact before/after/initial comment coordinates asserted directly from source, nested RAV, null, u16 NAG and alternative starts. Python independently compares the common tree, moves, NAG, result and FEN projection; it does not claim attachment/dialect distinctions it cannot represent. Raw passthrough checks BOM/CRLF/gaps/escape lines/fake headers inside comments.
+
+Independent 8-game authored query projection uses representable draw results; native source IDs remain zero-based or one-based at their API boundary and only the comparison projects them to source ordinals. Pages of size 2 must exhaust with strictly ascending IDs and exact totals. Metadata, two positions including a transposition, and complete next-move counts checked against an independent Python playout oracle. Extended lane independently creates SI4 with official Scid and ScidVault queries it; official Scid also reopens the ScidVault-created SI4 and exports through public Tcl, then independently reparse both outputs. The explicit unsupported score mutation is not silently normalized.
+
+## Timing and cadence
+
+Small PR smoke and weekly or explicit extended run; no large external corpus downloads. Extended legal-set timing has seven local warmed in-process observations per language after one warmup. Each engine produces identical full ordered UCI sets from the same boards, and equality is required before reporting any numbers. Board parse, process startup, SAN, Board96 and JSON output excluded equally. These runs are diagnostic unpaired absolute times (not significance tests or general speed claims); environment and all samples retained. Official Scid creation/export timing is not compared to native query timings because operation boundaries differ.

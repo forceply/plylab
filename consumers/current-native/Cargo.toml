@@ -38,3 +38,7 @@ sha2 = "=0.10.9"
 [[bin]]
 name = "paired-native"
 path = "../shared/paired_native.rs"
+
+[[bin]]
+name = "query-differential"
+path = "src/query_differential.rs"
