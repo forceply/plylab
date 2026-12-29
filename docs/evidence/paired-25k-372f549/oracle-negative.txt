@@ -1,0 +1,1 @@
+PASS: only two exact source Elo unknown markers normalize; numeric ratings including zero, other unknown tags, score, moves and annotations remain distinct

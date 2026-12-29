@@ -1,0 +1,77 @@
+{
+  "status": "DIAGNOSTIC_NOT_PERFORMANCE",
+  "source_oracle": {
+    "games": 25000,
+    "plies": 1658987,
+    "sha256": "ddd1b55b74c917902d2002bcd73ebae0377a116e4dfa30808e8a77b02fa1e616"
+  },
+  "arms": {
+    "previous": {
+      "tree": {
+        "games": 25000,
+        "plies": 1658987,
+        "sha256": "4aa28f9e549ed2de72f919ee77d44f46febe537fa3cc9a0bf5147ba3e80f053f"
+      },
+      "export_sha256": "11e7a7ddd5a53bef4fd65128bff2c0b68a30d5f699070dd795cd6774b8d41271",
+      "source_diff": {
+        "games": 25000,
+        "header_differences": {
+          "BlackElo": 34,
+          "WhiteElo": 18
+        },
+        "first_header_examples": {
+          "BlackElo": {
+            "record": 78,
+            "source": "?",
+            "export": null
+          },
+          "WhiteElo": {
+            "record": 3859,
+            "source": "?",
+            "export": null
+          }
+        },
+        "tree_differences": 0,
+        "first_tree": null
+      }
+    },
+    "current": {
+      "tree": {
+        "games": 25000,
+        "plies": 1658987,
+        "sha256": "4aa28f9e549ed2de72f919ee77d44f46febe537fa3cc9a0bf5147ba3e80f053f"
+      },
+      "export_sha256": "11e7a7ddd5a53bef4fd65128bff2c0b68a30d5f699070dd795cd6774b8d41271",
+      "source_diff": {
+        "games": 25000,
+        "header_differences": {
+          "BlackElo": 34,
+          "WhiteElo": 18
+        },
+        "first_header_examples": {
+          "BlackElo": {
+            "record": 78,
+            "source": "?",
+            "export": null
+          },
+          "WhiteElo": {
+            "record": 3859,
+            "source": "?",
+            "export": null
+          }
+        },
+        "tree_differences": 0,
+        "first_tree": null
+      }
+    }
+  },
+  "cross_export_diff": {
+    "games": 25000,
+    "header_differences": {},
+    "first_header_examples": {},
+    "tree_differences": 0,
+    "first_tree": null
+  },
+  "typed_digest_equal": true,
+  "export_sha256_equal": true
+}
