@@ -1,0 +1,38 @@
+[
+  {
+    "repository": "forceply/chessdb",
+    "source_revision": "2a74b52f05875c183d76fad8fdcc6e0647fd59b0"
+  },
+  {
+    "repository": "forceply/gigaboard",
+    "source_revision": "160139cb111115ebe6a9766cc2b8169aba7d271b"
+  },
+  {
+    "repository": "forceply/gigachess-rs",
+    "source_revision": "51922bc493b5fd4e86f9aaffc7c36eb95eba0759"
+  },
+  {
+    "repository": "forceply/gigachess",
+    "source_revision": "36fe8d89393954511236ece432619eadbf7f4e90"
+  },
+  {
+    "repository": "forceply/pgnvault",
+    "source_revision": "2a5aac46b2966266048da60877dfd1a178c0fc09"
+  },
+  {
+    "repository": "forceply/plybyte",
+    "source_revision": "da84f5590278d0792b5e335bf960f4269cb5936f"
+  },
+  {
+    "repository": "forceply/plyresults",
+    "source_revision": "bc60ee0c03f0edae672689d5f99cb376c35f3816"
+  },
+  {
+    "repository": "forceply/scidvault",
+    "source_revision": "e2202d3b977e31dec757f5e3657885d091ba5c78"
+  },
+  {
+    "repository": "itshak/cbvault",
+    "source_revision": "08fa0cf8f1d7eaada9ae72ccc33d017c790daeac"
+  }
+]

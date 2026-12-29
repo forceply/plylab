@@ -5,6 +5,7 @@ from verify_manifest import validate
 from verify_fixtures import validate as fixture_validate
 from verify_cohort_lock import verify
 from corpus import select
+from inventory_public import classify
 
 class Foundation(unittest.TestCase):
  def test_observation_never_admission(self):
@@ -24,6 +25,11 @@ class Foundation(unittest.TestCase):
       with self.assertRaises(ValueError):verify(m,p)
       p.write_text(s+'\n[[package]]\nname="gigachess"\nversion="0.6.1"\nsource="registry+https://github.com/rust-lang/crates.io-index"\nchecksum="dead"\n')
       with self.assertRaises(ValueError):verify(m,p)
+ def test_inventory_exclusions(self):
+    self.assertEqual(classify("crates/example/tests/data.pgn"),"candidate")
+    self.assertIsNone(classify("room1/restricted/tests/data.pgn"))
+    self.assertTrue(classify("benchmarks/competitive/results/10m.json").startswith("generated"))
+    self.assertTrue(classify("vendor/example/tests/test.rs").startswith("third-party"))
  def test_large_corpus_plan(self):
     d=json.loads((ROOT/'fixtures/corpus-sources.json').read_text());s,t=select(d,'scale-10m');self.assertEqual(t['games'],10_000_000);self.assertGreaterEqual(s['source_games'],t['games']);self.assertIsNone(t['expected_sha256']);self.assertEqual(t['status'],'planned-large-capacity-only')
     with self.assertRaises(ValueError):select(d,'imaginary')
