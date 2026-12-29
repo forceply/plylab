@@ -17,6 +17,14 @@ def validate(root=ROOT):
                 hashes.add(h)
         e=json.loads((root/x['expected_path']).read_text())
         if e['case_id']!=x['id'] or e['source_sha256']!=x['source_sha256']:raise ValueError('Expected output not bound to source')
+    upstream=json.loads((root/'fixtures/upstream-admitted-fixtures.json').read_text())
+    if upstream['status']!='source_admission_only_separate_from_fixture_qualification':raise ValueError('Upstream source admission cannot prove expected behavior')
+    for x in upstream['fixtures']:
+        p0=root/x['local_path'];p=p0.resolve()
+        if (root/'fixtures/imported').resolve() not in p.parents or p0.is_symlink() or x['id'] in seen or x['status']!='admitted-source-not-qualified' or x['expected_status']!='unqualified-pending-independent-expectations' or x['license']!='MIT':raise ValueError('Invalid imported fixture status/path/provenance')
+        raw=p.read_bytes();h=hashlib.sha256(raw).hexdigest();blob=hashlib.sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest()
+        if len(raw)!=x['bytes'] or h!=x['source_sha256'] or blob!=x['git_blob_sha1'] or h in hashes:raise ValueError('Imported fixture integrity or duplicate failure')
+        hashes.add(h)
     for p in (root/'fixtures/inventory').glob('*.json'):
         inv=json.loads(p.read_text());assert inv['status']=='candidate_inventory_not_admitted' and inv['visibility']=='public' and re.fullmatch('[0-9a-f]{40}',inv['source_revision'])
         for x in inv['entries']:assert x['status']=='candidate_requires_file_license_and_semantic_review' and re.fullmatch('[0-9a-f]{40}',x['git_blob_sha1'])

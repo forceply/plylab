@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "status": "source_admission_only_separate_from_fixture_qualification",
+  "fixtures": [
+    {
+      "id": "upstream-pgnvault-native-parity",
+      "status": "admitted-source-not-qualified",
+      "repository": "forceply/pgnvault",
+      "source_revision": "2a5aac46b2966266048da60877dfd1a178c0fc09",
+      "source_path": "bindings/wasm/fixtures/native-parity.pgn",
+      "git_blob_sha1": "28982dfe2ba649f80f1b9b73b9e70fe5fc9e559a",
+      "local_path": "fixtures/imported/pgnvault/native-parity.pgn",
+      "source_sha256": "9a4ca35ec34c4b1ee9926b5ffdfb4d357a52f8468145c9899000464c5318b1e2",
+      "bytes": 387,
+      "license": "MIT",
+      "license_url": "https://github.com/forceply/pgnvault/blob/2a5aac46b2966266048da60877dfd1a178c0fc09/LICENSE",
+      "provenance_receipt": "https://github.com/forceply/pgnvault/blob/2a5aac46b2966266048da60877dfd1a178c0fc09/docs/qualification/browser-wasm/README.md",
+      "documented_coverage": [
+        "Unicode escaped tags",
+        "before/after/initial comments",
+        "extended u16 NAG",
+        "nested RAV",
+        "semicolon",
+        "nonstandard FEN"
+      ],
+      "expected_status": "unqualified-pending-independent-expectations",
+      "notes": "Small owner-authored synthetic fixture admitted from own public MIT project; upstream scope evidence preserved by exact receipt link. No independent PlyLab expected-output claim for unsupported distinct attachment/dialect semantics until new case reviewed."
+    },
+    {
+      "id": "upstream-pgnvault-checked-export-rich",
+      "status": "admitted-source-not-qualified",
+      "repository": "forceply/pgnvault",
+      "source_revision": "2a5aac46b2966266048da60877dfd1a178c0fc09",
+      "source_path": "scripts/fixtures/checked-export-rich.pgn",
+      "git_blob_sha1": "49fa55de8285071232deb2dc2aaa7924a752a621",
+      "local_path": "fixtures/imported/pgnvault/checked-export-rich.pgn",
+      "source_sha256": "82393cd060845a56140da469494be2e9262e706d0756dc5380d8bc31e66d7f8c",
+      "bytes": 660,
+      "license": "MIT",
+      "license_url": "https://github.com/forceply/pgnvault/blob/2a5aac46b2966266048da60877dfd1a178c0fc09/LICENSE",
+      "provenance_receipt": "https://github.com/forceply/pgnvault/blob/2a5aac46b2966266048da60877dfd1a178c0fc09/docs/qualification/RELEASE-QUALIFICATION-0.4.1-CHECKED-EXPORT.md",
+      "documented_coverage": [
+        "before/after comments",
+        "nested RAV",
+        "null analysis moves",
+        "Standard/Chess960 castling",
+        "en passant",
+        "promotion"
+      ],
+      "expected_status": "unqualified-pending-independent-expectations",
+      "notes": "Small owner-authored synthetic fixture admitted from own public MIT project; upstream scope evidence preserved by exact receipt link. No independent PlyLab expected-output claim for unsupported distinct attachment/dialect semantics until new case reviewed."
+    }
+  ]
+}

@@ -5,3 +5,5 @@
 `catalog.json` records admitted small fixtures and expected outputs. Embedded authored cases are MIT-licensed; public real corpora have independently verified source terms. Shared fixtures use SHA-256 and immutable reference, not moving upstream branches. The corpus catalog declares acquisition/derivation plans; a tier remains unqualified until exact derived digest and counts are observed. Giant files are never tracked in Git. Public rated Lichess source is CC0; broadcast datasets separately licensed and not admitted here.
 
 To reproduce or propose a refreshed candidate inventory from public exact commits, run `python3 scripts/inventory_public.py fixtures/inventory-refs.json --output /path/to/fresh-external-review`. Update the reference list only through review. The command does not retrieve file contents or change admission.
+
+`upstream-admitted-fixtures.json` preserves two small synthetic MIT PgnVault source fixtures with exact Git blob/content hashes, original MIT notice and qualification receipt references. Source admission does not assert an independent expected-output contract; both remain pending independent case expectations.
