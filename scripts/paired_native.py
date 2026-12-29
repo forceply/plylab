@@ -74,8 +74,7 @@ def main():
  if a.diagnostic:
   cross=compare_independent(a.out/'0-previous.pgn',a.out/'0-current.pgn')
   result={'status':'DIAGNOSTIC_NOT_PERFORMANCE','source_oracle':orig,'arms':oracle,'cross_export_diff':cross,'typed_digest_equal':rows[0]['typed_game_sha256']==rows[1]['typed_game_sha256'],'export_sha256_equal':rows[0]['export_sha256']==rows[1]['export_sha256']}
-  (a.out/'diagnostic.json').write_text(json.dumps(result,indent=2)+'
-');print(json.dumps({k:v for k,v in result.items() if k!='arms'}),flush=True);return
+  (a.out/'diagnostic.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps({k:v for k,v in result.items() if k!='arms'}),flush=True);return
  ref=rows[0]
  for r in rows:
   for field in ['games','plies','input_sha256','typed_game_sha256','query','opening']:
