@@ -1,0 +1,9 @@
+[package]
+name="cbvault-fixtures"
+version="0.0.0"
+edition="2024"
+publish=false
+[dependencies]
+cbvault-chess="=0.10.0"
+cbvault-format="=0.10.0"
+gigachess="=0.6.1"

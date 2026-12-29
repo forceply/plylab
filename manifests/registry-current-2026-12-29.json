@@ -1,0 +1,557 @@
+{
+  "schema_version": 1,
+  "status": "observed_not_qualified",
+  "observed_date": "2026-12-29",
+  "compatibility_claim": false,
+  "cohort_id": "current-2026-12-29-registry",
+  "notes": [
+    "Actual immutable registry cohort; archive identity alone is not qualification. CLI binary crates inventoried separately."
+  ],
+  "packages": [
+    {
+      "ecosystem": "rust",
+      "name": "gigachess",
+      "version": "0.6.1",
+      "sha256": "5f9ff3718e0c56f3d515cf0902da08e223bf465470cbab7373160b65adad9e7f",
+      "archive_url": "https://static.crates.io/crates/gigachess/gigachess-0.6.1.crate",
+      "bytes": 1437254,
+      "license": "MIT",
+      "source_revision": "51922bc493b5fd4e86f9aaffc7c36eb95eba0759",
+      "rust_version": "1.88",
+      "forceply_dependencies": []
+    },
+    {
+      "ecosystem": "rust",
+      "name": "chessdb",
+      "version": "0.5.0",
+      "sha256": "24e2f57de6b29ffaa7cb43b5bca9afb8718a28c8cc5dbad07f354d1e3bb84682",
+      "archive_url": "https://static.crates.io/crates/chessdb/chessdb-0.5.0.crate",
+      "bytes": 108185,
+      "license": "MIT",
+      "source_revision": "2a74b52f05875c183d76fad8fdcc6e0647fd59b0",
+      "rust_version": "1.88",
+      "forceply_dependencies": [
+        {
+          "name": "gigachess",
+          "requirement": "^0.6.0",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "chessdb-exec",
+      "version": "0.5.0",
+      "sha256": "7fd47a9470be60814ac747e17b1b5e9159c1db768ea7efa244cede871b01855a",
+      "archive_url": "https://static.crates.io/crates/chessdb-exec/chessdb-exec-0.5.0.crate",
+      "bytes": 57529,
+      "license": "MIT",
+      "source_revision": "2a74b52f05875c183d76fad8fdcc6e0647fd59b0",
+      "rust_version": "1.88",
+      "forceply_dependencies": [
+        {
+          "name": "chessdb",
+          "requirement": "^0.5.0",
+          "optional": false
+        },
+        {
+          "name": "gigachess",
+          "requirement": "^0.6.0",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "chessdb-conformance",
+      "version": "0.5.0",
+      "sha256": "1ef69a871808918c4cbe0e649ad4010666a0bbf509579be7f9f5565f4b48362c",
+      "archive_url": "https://static.crates.io/crates/chessdb-conformance/chessdb-conformance-0.5.0.crate",
+      "bytes": 20557,
+      "license": "MIT",
+      "source_revision": "2a74b52f05875c183d76fad8fdcc6e0647fd59b0",
+      "rust_version": "1.88",
+      "forceply_dependencies": [
+        {
+          "name": "chessdb",
+          "requirement": "^0.5.0",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "pgnvault-core",
+      "version": "0.4.1",
+      "sha256": "eead62be2d818474542d0c86118c09c04bcac3e20fcd31df858c07d11d10998a",
+      "archive_url": "https://static.crates.io/crates/pgnvault-core/pgnvault-core-0.4.1.crate",
+      "bytes": 118120,
+      "license": "MIT",
+      "source_revision": "2a5aac46b2966266048da60877dfd1a178c0fc09",
+      "rust_version": "1.88",
+      "forceply_dependencies": [
+        {
+          "name": "gigachess",
+          "requirement": "=0.6.1",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "pgnvault-driver",
+      "version": "0.4.1",
+      "sha256": "a1dca9230f1374e5a11c6c2b6c3bae649837697a39dd40e94a9ee9471ab037fe",
+      "archive_url": "https://static.crates.io/crates/pgnvault-driver/pgnvault-driver-0.4.1.crate",
+      "bytes": 103323,
+      "license": "MIT",
+      "source_revision": "2a5aac46b2966266048da60877dfd1a178c0fc09",
+      "rust_version": "1.89",
+      "forceply_dependencies": [
+        {
+          "name": "chessdb",
+          "requirement": "=0.5.0",
+          "optional": false
+        },
+        {
+          "name": "chessdb-exec",
+          "requirement": "=0.5.0",
+          "optional": false
+        },
+        {
+          "name": "gigachess",
+          "requirement": "=0.6.1",
+          "optional": false
+        },
+        {
+          "name": "pgnvault-core",
+          "requirement": "=0.4.1",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "pgnvault",
+      "version": "0.4.1",
+      "sha256": "0bed4ff62af3a0117c7fa5d99e603f692659e50c3696396fd46c043e7afb2dd1",
+      "archive_url": "https://static.crates.io/crates/pgnvault/pgnvault-0.4.1.crate",
+      "bytes": 15028,
+      "license": "MIT",
+      "source_revision": "2a5aac46b2966266048da60877dfd1a178c0fc09",
+      "rust_version": "1.88",
+      "forceply_dependencies": [
+        {
+          "name": "pgnvault-core",
+          "requirement": "=0.4.1",
+          "optional": false
+        },
+        {
+          "name": "pgnvault-driver",
+          "requirement": "=0.4.1",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "cbvault",
+      "version": "0.10.0",
+      "sha256": "3ddc2d883598e2dc094142999ae44b6792f11a7e57027fcf7112e0d2a81dd966",
+      "archive_url": "https://static.crates.io/crates/cbvault/cbvault-0.10.0.crate",
+      "bytes": 377039,
+      "license": "MIT",
+      "source_revision": "63b1d7c1b9552ed0c74fdff50fb1fb4a0f4a423b",
+      "rust_version": "1.88",
+      "forceply_dependencies": [
+        {
+          "name": "cbvault-chess",
+          "requirement": "=0.10.0",
+          "optional": false
+        },
+        {
+          "name": "cbvault-format",
+          "requirement": "=0.10.0",
+          "optional": false
+        },
+        {
+          "name": "chessdb",
+          "requirement": "=0.5.0",
+          "optional": false
+        },
+        {
+          "name": "chessdb-exec",
+          "requirement": "=0.5.0",
+          "optional": false
+        },
+        {
+          "name": "gigachess",
+          "requirement": "=0.6.1",
+          "optional": false
+        },
+        {
+          "name": "pgnvault-core",
+          "requirement": "=0.4.1",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "cbvault-format",
+      "version": "0.10.0",
+      "sha256": "4d1c5ac49f08620bd202130da40d4562bc919bc82371f1700c450172c8bd6c76",
+      "archive_url": "https://static.crates.io/crates/cbvault-format/cbvault-format-0.10.0.crate",
+      "bytes": 213642,
+      "license": "MIT",
+      "source_revision": "63b1d7c1b9552ed0c74fdff50fb1fb4a0f4a423b",
+      "rust_version": "1.88",
+      "forceply_dependencies": []
+    },
+    {
+      "ecosystem": "rust",
+      "name": "cbvault-chess",
+      "version": "0.10.0",
+      "sha256": "2172252f5400b23cde6b5919e22b9f153b37cebdc78ac95314ffaefde0419182",
+      "archive_url": "https://static.crates.io/crates/cbvault-chess/cbvault-chess-0.10.0.crate",
+      "bytes": 53288,
+      "license": "MIT",
+      "source_revision": "63b1d7c1b9552ed0c74fdff50fb1fb4a0f4a423b",
+      "rust_version": "1.88",
+      "forceply_dependencies": [
+        {
+          "name": "cbvault-format",
+          "requirement": "=0.10.0",
+          "optional": false
+        },
+        {
+          "name": "gigachess",
+          "requirement": "=0.6.1",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "cbvault-cli",
+      "version": "0.10.0",
+      "sha256": "7845df31b1d01b5ba5a3fb2c6d2e43585f25986c9c1ffaf902b0608e1f976eb4",
+      "archive_url": "https://static.crates.io/crates/cbvault-cli/cbvault-cli-0.10.0.crate",
+      "bytes": 42375,
+      "license": "MIT",
+      "source_revision": "63b1d7c1b9552ed0c74fdff50fb1fb4a0f4a423b",
+      "rust_version": "1.88",
+      "forceply_dependencies": [
+        {
+          "name": "cbvault",
+          "requirement": "=0.10.0",
+          "optional": false
+        },
+        {
+          "name": "cbvault-chess",
+          "requirement": "=0.10.0",
+          "optional": false
+        },
+        {
+          "name": "cbvault-format",
+          "requirement": "=0.10.0",
+          "optional": false
+        },
+        {
+          "name": "gigachess",
+          "requirement": "=0.6.1",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "scidvault",
+      "version": "0.3.1",
+      "sha256": "546ca6e3bf33c0f68a799a81ed568cb53032f3a5bf55fd2186278503fa401545",
+      "archive_url": "https://static.crates.io/crates/scidvault/scidvault-0.3.1.crate",
+      "bytes": 177100,
+      "license": "MIT",
+      "source_revision": "e2202d3b977e31dec757f5e3657885d091ba5c78",
+      "rust_version": "1.88",
+      "forceply_dependencies": [
+        {
+          "name": "chessdb",
+          "requirement": "=0.5.0",
+          "optional": false
+        },
+        {
+          "name": "chessdb-exec",
+          "requirement": "=0.5.0",
+          "optional": false
+        },
+        {
+          "name": "gigachess",
+          "requirement": "=0.6.1",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "plybyte",
+      "version": "0.4.0",
+      "sha256": "99fb876273ea228b00828321196e2934b68c154739ba5c3e9c02adfe61f6b0c7",
+      "archive_url": "https://static.crates.io/crates/plybyte/plybyte-0.4.0.crate",
+      "bytes": 23767,
+      "license": "MIT",
+      "source_revision": "4d79ed95ff89a68152bd6f15c86bfa960a24eab1",
+      "rust_version": "1.89",
+      "forceply_dependencies": [
+        {
+          "name": "chessdb",
+          "requirement": "=0.5.0",
+          "optional": false
+        },
+        {
+          "name": "plybyte-core",
+          "requirement": "=0.4.0",
+          "optional": false
+        },
+        {
+          "name": "plybyte-native",
+          "requirement": "=0.4.0",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "plybyte-core",
+      "version": "0.4.0",
+      "sha256": "cebf4e0fde5480bb7f9bbcd20878092465272e261d6f157bddde67f83a73759c",
+      "archive_url": "https://static.crates.io/crates/plybyte-core/plybyte-core-0.4.0.crate",
+      "bytes": 8614,
+      "license": "MIT",
+      "source_revision": "4d79ed95ff89a68152bd6f15c86bfa960a24eab1",
+      "rust_version": "1.89",
+      "forceply_dependencies": [
+        {
+          "name": "chessdb",
+          "requirement": "=0.5.0",
+          "optional": false
+        },
+        {
+          "name": "gigachess",
+          "requirement": "=0.6.1",
+          "optional": false
+        },
+        {
+          "name": "pgnvault-core",
+          "requirement": "=0.4.1",
+          "optional": false
+        },
+        {
+          "name": "pgnvault-driver",
+          "requirement": "=0.4.1",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "plybyte-native",
+      "version": "0.4.0",
+      "sha256": "91a60920eeba1f8bcf9adbf3eae88c7f96c63f0dfa95eeea88cae807fabeab87",
+      "archive_url": "https://static.crates.io/crates/plybyte-native/plybyte-native-0.4.0.crate",
+      "bytes": 168251,
+      "license": "MIT",
+      "source_revision": "4d79ed95ff89a68152bd6f15c86bfa960a24eab1",
+      "rust_version": "1.89",
+      "forceply_dependencies": [
+        {
+          "name": "chessdb",
+          "requirement": "=0.5.0",
+          "optional": false
+        },
+        {
+          "name": "chessdb-exec",
+          "requirement": "=0.5.0",
+          "optional": false
+        },
+        {
+          "name": "gigachess",
+          "requirement": "=0.6.1",
+          "optional": false
+        },
+        {
+          "name": "plybyte-core",
+          "requirement": "=0.4.0",
+          "optional": false
+        },
+        {
+          "name": "plybyte-index",
+          "requirement": "=0.4.0",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "plybyte-index",
+      "version": "0.4.0",
+      "sha256": "4d8095978c2bd7c8d053c481b14e768da78b0b8adfb2c1c85cad030699f5eb31",
+      "archive_url": "https://static.crates.io/crates/plybyte-index/plybyte-index-0.4.0.crate",
+      "bytes": 92941,
+      "license": "MIT",
+      "source_revision": "4d79ed95ff89a68152bd6f15c86bfa960a24eab1",
+      "rust_version": "1.89",
+      "forceply_dependencies": [
+        {
+          "name": "chessdb",
+          "requirement": "=0.5.0",
+          "optional": false
+        },
+        {
+          "name": "chessdb-exec",
+          "requirement": "=0.5.0",
+          "optional": false
+        },
+        {
+          "name": "gigachess",
+          "requirement": "=0.6.1",
+          "optional": false
+        },
+        {
+          "name": "plybyte-core",
+          "requirement": "=0.4.0",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "plybyte-heed3",
+      "version": "0.4.0",
+      "sha256": "3e90a896505c5fd2063196b845cc3a94a55844c78ee8ffe69e295e314b95be37",
+      "archive_url": "https://static.crates.io/crates/plybyte-heed3/plybyte-heed3-0.4.0.crate",
+      "bytes": 78132,
+      "license": "MIT",
+      "source_revision": "4d79ed95ff89a68152bd6f15c86bfa960a24eab1",
+      "rust_version": "1.89",
+      "forceply_dependencies": [
+        {
+          "name": "plybyte-lmdb-sys",
+          "requirement": "=0.4.0",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "ecosystem": "rust",
+      "name": "plybyte-lmdb-sys",
+      "version": "0.4.0",
+      "sha256": "80144004e3223ce8cb2cb5739ac7a9a3dccce77a67271c099c6dbea8ae35570a",
+      "archive_url": "https://static.crates.io/crates/plybyte-lmdb-sys/plybyte-lmdb-sys-0.4.0.crate",
+      "bytes": 159406,
+      "license": "Apache-2.0 AND OLDAP-2.8",
+      "source_revision": "4d79ed95ff89a68152bd6f15c86bfa960a24eab1",
+      "rust_version": "1.89",
+      "forceply_dependencies": []
+    },
+    {
+      "ecosystem": "rust",
+      "name": "plyresults",
+      "version": "0.2.1",
+      "sha256": "1b8d8698dba43098c62037a0bf0ee644275a1f96ce5c5ead2a65db2eca9e9cd3",
+      "archive_url": "https://static.crates.io/crates/plyresults/plyresults-0.2.1.crate",
+      "bytes": 105398,
+      "license": "MIT",
+      "source_revision": "bc60ee0c03f0edae672689d5f99cb376c35f3816",
+      "rust_version": "1.88",
+      "forceply_dependencies": []
+    },
+    {
+      "ecosystem": "npm",
+      "name": "gigachess",
+      "version": "0.10.1",
+      "sha256": "f63535b30cb7c80a5da301d02d9e2c5dd496231527d6670592f38bd9788e58d6",
+      "integrity": "sha512-qvaCl92qrBzaUO8Pwa6vXGLZYhCG/GW2rnpt1+ZP6JlQIS51jTzWrCZ09tJmbn3lQnsB67xvrLCdkQsTPG3FYw==",
+      "archive_url": "https://registry.npmjs.org/gigachess/-/gigachess-0.10.1.tgz",
+      "bytes": 231030,
+      "license": "MIT",
+      "source_revision": null,
+      "native_version": null,
+      "forceply_dependencies": {
+        "dependencies": {},
+        "peerDependencies": {},
+        "optionalDependencies": {}
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "gigaboard",
+      "version": "1.10.3",
+      "sha256": "92ce26aa55a6fc9216a68dba5c1cfddd9df407d734519be704736e538f374462",
+      "integrity": "sha512-qJB6C1BZDBrCa69rzHUpS1i+EKZmadF/A3rZkNrpEkRhFBv4kvn+rtz8IxZK/P018fJbUebjo9jeG84CNqZnGg==",
+      "archive_url": "https://registry.npmjs.org/gigaboard/-/gigaboard-1.10.3.tgz",
+      "bytes": 541197,
+      "license": "MIT",
+      "source_revision": "f1b46dfe350b7f2b3166366917738a014e916341",
+      "native_version": null,
+      "forceply_dependencies": {
+        "dependencies": {
+          "gigachess": "0.10.1"
+        },
+        "peerDependencies": {},
+        "optionalDependencies": {}
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "pgnvault",
+      "version": "0.4.2",
+      "sha256": "fba34d277b47bf405eb75ef212652b0b54f20eb64e614f75545dadd5c4728ca2",
+      "integrity": "sha512-FIeOlh1FLYLsk0aW9Ia+74HLa0Tf52TVOt8+6u743nSfsS32wVtT3UVSpS02TFoUghtyaqEBGBElxRv3oVh03w==",
+      "archive_url": "https://registry.npmjs.org/pgnvault/-/pgnvault-0.4.2.tgz",
+      "bytes": 401260,
+      "license": "MIT",
+      "source_revision": null,
+      "native_version": "0.4.1",
+      "forceply_dependencies": {
+        "dependencies": {},
+        "peerDependencies": {},
+        "optionalDependencies": {}
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "cbvault",
+      "version": "0.10.0",
+      "sha256": "456dbc795ad2863004b6cce161091c03888e14869be40025a7fd820483409502",
+      "integrity": "sha512-e16Y5Qn+bm2NudQoBkZ0nxkjkb/QA4P6tVc0xlX/lS0LtS4iMXJqx6QsnPiWVajlzziNYC+PYXh6aE9vdUVULA==",
+      "archive_url": "https://registry.npmjs.org/cbvault/-/cbvault-0.10.0.tgz",
+      "bytes": 914369,
+      "license": "MIT",
+      "source_revision": null,
+      "native_version": null,
+      "forceply_dependencies": {
+        "dependencies": {},
+        "peerDependencies": {},
+        "optionalDependencies": {}
+      }
+    },
+    {
+      "ecosystem": "npm",
+      "name": "plyresults",
+      "version": "0.2.1",
+      "sha256": "334361aa3a7fa8e80dd3f15a7d519858a129f999bc95e4257e4cb8e1d7fc4c6a",
+      "integrity": "sha512-Cq8t//0Zg5ZVLKqsMzY3+/rjX5IDUnE42+qRZuHk+YQOn6R6vy8EtKCeq9CB6j62ZZU+guL0CHG+aeoB6YYLDA==",
+      "archive_url": "https://registry.npmjs.org/plyresults/-/plyresults-0.2.1.tgz",
+      "bytes": 362508,
+      "license": "MIT",
+      "source_revision": null,
+      "native_version": null,
+      "forceply_dependencies": {
+        "dependencies": {},
+        "peerDependencies": {},
+        "optionalDependencies": {}
+      }
+    }
+  ]
+}

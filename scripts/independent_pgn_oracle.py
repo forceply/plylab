@@ -24,5 +24,5 @@ def main():
     for label,pgn in [('input',a.input),('canonical-export',a.export)]:
         got=parse(pgn)
         assert got==e['expected_games'],(label,json.dumps(got,ensure_ascii=False),json.dumps(e['expected_games'],ensure_ascii=False))
-    print(json.dumps({'schema_version':1,'case_id':e['case_id'],'cohort':r['cohort'],'status':'PASS','native':r,'oracle':{'package':'chess','version':chess.__version__,'expected_sha256':sha(a.expected),'independent_input_and_export_exact_tree':True},'scope':'small authored previous published coherent native subset only; no performance or current full ecosystem claim'},indent=2))
+    print(json.dumps({'schema_version':1,'case_id':e['case_id'],'cohort':r['cohort'],'status':'PASS','native':r,'oracle':{'package':'chess','version':chess.__version__,'expected_sha256':sha(a.expected),'independent_input_and_export_exact_tree':True},'scope':'small authored published coherent native subset only; no performance or full ecosystem claim'},indent=2))
 if __name__=='__main__':main()
