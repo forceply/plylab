@@ -32,6 +32,7 @@ jobs:
         run: |
           python3 -m venv "$RUNNER_TEMP/oracle"
           "$RUNNER_TEMP/oracle/bin/pip" install --require-hashes -r scripts/oracle-requirements.txt
+          "$RUNNER_TEMP/oracle/bin/python" scripts/test_paired_oracle.py
           lscpu > "$RUNNER_TEMP/plylab-paired/cpu.txt"
           "$RUNNER_TEMP/oracle/bin/python" scripts/paired_native.py "$RUNNER_TEMP/plylab-paired/smoke-25k.pgn" "$RUNNER_TEMP/previous/release/paired-native" "$RUNNER_TEMP/current/release/paired-native" "$RUNNER_TEMP/plylab-paired"
           (cd "$RUNNER_TEMP/plylab-paired";sha256sum *.json *.jsonl *.time cpu.txt > SHA256SUMS)
