@@ -19,7 +19,7 @@ const server=http.createServer(async(req,res)=>{
 await new Promise(r=>server.listen(0,'127.0.0.1',r));const origin='http://127.0.0.1:'+server.address().port;
 const browser=await ({chromium,webkit})[engine].launch({headless:true,...(engine==='chromium'&&process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{})});
 try{
- const page=await browser.newPage({viewport:{width:800,height:650}});const bad=[],errors=[];page.on('request',r=>{if(!r.url().startsWith(origin))bad.push(r.url())});page.on('pageerror',e=>errors.push(e.message));
+ const page=await browser.newPage({viewport:{width:800,height:650}});const bad=[],errors=[];page.on('request',r=>{if(new URL(r.url()).origin!==origin)bad.push(r.url())});page.on('pageerror',e=>errors.push(e.message));
  await page.goto(origin);await page.getByRole('gridcell').first().waitFor();
  assert.equal(await page.getByRole('gridcell').count(),64);
  const e2=page.getByRole('gridcell',{name:/e2.*white pawn/i});assert.equal(await e2.count(),1);await e2.focus();await page.keyboard.press('ArrowUp');assert.match(await page.locator(':focus').getAttribute('aria-label'),/e3/i);
