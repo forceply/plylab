@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "source_id": "lichess-2013-01",
+  "tier": "smoke-25k",
+  "source_archive_sha256": "aa40b3671fa3cf1072eb182892cd90b0e1e003a4a5943492f64b77e7f3fd1635",
+  "full_source_games": 121332,
+  "derived_games": 25000,
+  "derived_bytes": 19039121,
+  "derived_sha256": "faedd63d0ab81187c32216e5095e1d9f448fdd4af98931d76db8c7e2b3ad16ea",
+  "status": "observed_derived_bytes_not_semantic_qualification",
+  "selection": "lichess-standard-event-prefix-v1",
+  "license": "CC0-1.0",
+  "source_archive_bytes": 17761302
+}

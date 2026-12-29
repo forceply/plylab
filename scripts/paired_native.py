@@ -11,7 +11,9 @@ def digest(p):
  with p.open('rb') as f:
   while b:=f.read(1024*1024):h.update(b)
  return h.hexdigest()
-def independent(p):
+def independent(p, normalize_source_ratings=False):
+ from collections import Counter
+ missing=Counter()
  h=hashlib.sha256();games=plies=0
  def node(n):
   return [n.move.uci(),n.comment,n.starting_comment,sorted(n.nags),[node(v) for v in n.variations]]
@@ -19,9 +21,17 @@ def independent(p):
   while (g:=chess.pgn.read_game(f)) is not None:
    assert not g.errors,(games,g.errors);games+=1;plies+=sum(1 for _ in g.mainline_moves())
    # Logical header facts and complete variation/comment/NAG tree, unordered tags.
-   b=json.dumps([dict(g.headers),g.comment,[node(v) for v in g.variations]],sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()
+   headers=dict(g.headers)
+   if normalize_source_ratings:
+    for key in ('WhiteElo','BlackElo'):
+     if headers.get(key)=='?':
+      missing[key]+=1
+      del headers[key]
+   b=json.dumps([headers,g.comment,[node(v) for v in g.variations]],sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()
    h.update(len(b).to_bytes(8,'little'));h.update(b)
- return {'games':games,'plies':plies,'sha256':h.hexdigest()}
+ r={'games':games,'plies':plies,'sha256':h.hexdigest()}
+ if normalize_source_ratings:r['missing_rating_markers']=dict(missing)
+ return r
 def compare_independent(a,b):
  from itertools import zip_longest
  from collections import Counter
@@ -50,7 +60,14 @@ def main():
  p=argparse.ArgumentParser();p.add_argument('input',type=pathlib.Path);p.add_argument('previous',type=pathlib.Path);p.add_argument('current',type=pathlib.Path);p.add_argument('out',type=pathlib.Path);p.add_argument('--diagnostic',action='store_true');a=p.parse_args()
  assert a.input.stat().st_size==19039121 and digest(a.input)=='faedd63d0ab81187c32216e5095e1d9f448fdd4af98931d76db8c7e2b3ad16ea'
  assert a.out.is_dir() and not (a.out/'raw.jsonl').exists()
- orig=independent(a.input);assert (orig['games'],orig['plies'])==(25000,1658987)
+ raw_source=independent(a.input)
+ if a.diagnostic:orig=raw_source;missing={}
+ else:
+  assert raw_source['sha256']=='ddd1b55b74c917902d2002bcd73ebae0377a116e4dfa30808e8a77b02fa1e616'
+  orig=independent(a.input,normalize_source_ratings=True);missing=orig.pop('missing_rating_markers')
+  assert missing=={'BlackElo':34,'WhiteElo':18},missing
+  assert orig['sha256']=='4aa28f9e549ed2de72f919ee77d44f46febe537fa3cc9a0bf5147ba3e80f053f'
+ assert (orig['games'],orig['plies'])==(25000,1658987)
  arms={'previous':a.previous,'current':a.current};rows=[];oracle={}
  for block in range(1 if a.diagnostic else 6):
   for arm in (['previous','current'] if block%2==0 else ['current','previous']):
@@ -88,7 +105,7 @@ def main():
  for k in ref['samples'][0]:
   v={name:[statistics.median(s[k] for s in r['samples']) for r in rs] for name,rs in grouped.items()}
   metrics[k]={'median':{name:statistics.median(x) for name,x in v.items()},**summarize([a/b for a,b in zip(v['previous'],v['current'])])}
- receipt={'status':'PASS','suite_revision':subprocess.check_output(['git','-C',str(ROOT),'rev-parse','HEAD'],text=True).strip(),'platform':platform.platform(),'cpu':platform.machine(),'rustc':subprocess.check_output(['rustc','+1.97.1','--version'],text=True).strip(),'actual_binaries':{k:digest(v) for k,v in arms.items()},'scope':'six paired alternating fresh Compact import + Balanced build + reopen/query + full owned digest + export/roundtrip; process wall includes explicit qualification parse/digests. OS page cache uncontrolled; per-stage timings separate. Warm query per-trial median of 15 samples. 25K only, no comparative external competitor claim.','input_oracle':orig,'output_oracle':oracle,'parity':{'typed_game_sha256':ref['typed_game_sha256'],'query':ref['query'],'opening':ref['opening']},'metrics':metrics,'raw_sha256':digest(a.out/'raw.jsonl')}
+ receipt={'status':'PASS','suite_revision':subprocess.check_output(['git','-C',str(ROOT),'rev-parse','HEAD'],text=True).strip(),'platform':platform.platform(),'cpu':platform.machine(),'rustc':subprocess.check_output(['rustc','+1.97.1','--version'],text=True).strip(),'actual_binaries':{k:digest(v) for k,v in arms.items()},'scope':'six paired alternating fresh Compact import + Balanced build + reopen/query + full owned digest + export/roundtrip; process wall includes explicit qualification parse/digests. OS page cache uncontrolled; per-stage timings separate. Warm query per-trial median of 15 samples. 25K only, no comparative external competitor claim.','input_raw_oracle':raw_source,'source_missing_rating_markers':missing,'input_canonical_oracle':orig,'output_oracle':oracle,'parity':{'typed_game_sha256':ref['typed_game_sha256'],'query':ref['query'],'opening':ref['opening']},'metrics':metrics,'raw_sha256':digest(a.out/'raw.jsonl')}
  (a.out/'summary.json').write_text(json.dumps(receipt,indent=2)+'\n')
  print('PASS: all 12 actual workflow trials, full typed/parity and independent complete PGN trees')
 if __name__=='__main__':main()
