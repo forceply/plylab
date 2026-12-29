@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "fixtures": [
+    {
+      "id": "shared-pgn-rich-001",
+      "status": "admitted-authored",
+      "origin": "PlyLab independently authored standard chess three-game fixture",
+      "license": "MIT",
+      "source_path": "fixtures/cases/shared-pgn-rich-001.pgn",
+      "source_sha256": "7e3a31fa0a92188890126aaea5ae6e5a22d3b599db3280f1e3ab593e1d6b0196",
+      "expected_path": "fixtures/cases/shared-pgn-rich-001.expected.json",
+      "expected_sha256": "56f1d22e4eb41a017e809eb1e8a1ca5169e81e87ad5f68acdde9076dc8de99a5",
+      "expected_contract": [
+        "legal moves2",
+        "nested variations",
+        "root/after-move comments",
+        "numeric NAG",
+        "complete typed Game",
+        "query ordered ids/count",
+        "opening continuation count",
+        "canonical semantic roundtrip"
+      ],
+      "owner_layers": [
+        "gigachess",
+        "pgnvault",
+        "chessdb",
+        "plybyte"
+      ],
+      "size_bytes": 592
+    }
+  ]
+}

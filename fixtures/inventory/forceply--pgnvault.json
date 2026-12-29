@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "repository": "forceply/pgnvault",
+  "source_revision": "2a5aac46b2966266048da60877dfd1a178c0fc09",
+  "repository_license_metadata": "MIT",
+  "visibility": "public",
+  "status": "candidate_inventory_not_admitted",
+  "method": "Public Git tree path metadata only; excluded restricted/private/proprietary research paths. File-level license and semantic scope must be reviewed before admission.",
+  "entries": [
+    {
+      "path": "bindings/wasm/fixtures/native-parity.pgn",
+      "git_blob_sha1": "28982dfe2ba649f80f1b9b73b9e70fe5fc9e559a",
+      "bytes": 387,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/benches/snapshot_policy_bench.rs",
+      "git_blob_sha1": "a4c8ff610ac804c33eb89f69d468e4af5f80e690",
+      "bytes": 10836,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/benches/throughput_bench.rs",
+      "git_blob_sha1": "b201b9ec8e038b1862cee2b5667a9f1f64d9b9c0",
+      "bytes": 21500,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/budgets_and_faults.rs",
+      "git_blob_sha1": "fc4b02b07e9f98f59e0ded8f8653e723e507261e",
+      "bytes": 16191,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/checked_export_transition.rs",
+      "git_blob_sha1": "b7edf7b30a22c19d6c0c8bec41481712579d074e",
+      "bytes": 4420,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/core_end_to_end.rs",
+      "git_blob_sha1": "697b41c1db3f70ad90d8860706aa8733f0a8ca91",
+      "bytes": 26423,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/dependency_guards.rs",
+      "git_blob_sha1": "06e7580eb68feaa6df60a723d1753b1975e89643",
+      "bytes": 10880,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/disk_index_qualification.rs",
+      "git_blob_sha1": "ddd9e8d77b80787b0d7e63ee7195bfe1a9f39af0",
+      "bytes": 69841,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/driver_conformance.rs",
+      "git_blob_sha1": "7f7ea64df3793ffe6274d85f4c26a0f4de6a7275",
+      "bytes": 72798,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/golden_corpus.rs",
+      "git_blob_sha1": "ff273660c392dd7fea96d7938b28dd621b3e783d",
+      "bytes": 8750,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/independent_lex_progress.rs",
+      "git_blob_sha1": "dd6a97cd6d95f7db8f653834f45251ccbfd5947c",
+      "bytes": 16647,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/native_legacy_tag_fidelity.rs",
+      "git_blob_sha1": "34fd361d22c818beff350893c50e65dfba41176a",
+      "bytes": 8702,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/native_tag_fidelity.rs",
+      "git_blob_sha1": "33ce912f1fed852dd651b61fe54c7d8626904c3d",
+      "bytes": 9942,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/native_writer_qualification.rs",
+      "git_blob_sha1": "897e2a7f84ef9eb8455e6174d3197cb1a51ec141",
+      "bytes": 21439,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/native_writer_zero_alloc.rs",
+      "git_blob_sha1": "9bee97bc7ee60f44d38d16738b7c231598874942",
+      "bytes": 5977,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/normative_freezes.rs",
+      "git_blob_sha1": "c7a9f6ba8ce4d488ba05cf76e46cb47478f01a59",
+      "bytes": 6778,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/publisher_dialect.rs",
+      "git_blob_sha1": "2226d59ec417cc6d02694a45ec07fc7c1fd5dc8d",
+      "bytes": 20759,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/release_durability_and_export.rs",
+      "git_blob_sha1": "94838dd7d023cbae239f61d5191e8bda195e305a",
+      "bytes": 115950,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/shared_interchange_contract.rs",
+      "git_blob_sha1": "0b5c3f946a3d027646ab1d27f5baa76e3aeb1ec2",
+      "bytes": 39143,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/pgnvault-testkit/tests/streaming_harnesses.rs",
+      "git_blob_sha1": "ad7371ba7627c3130b793c1ffe113d08089d527c",
+      "bytes": 4097,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/check_collection_oracle.py",
+      "git_blob_sha1": "1595c280a7c422cb9ba9817adf7b4bd85e096b03",
+      "bytes": 1112,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/check_packaged_consumer.py",
+      "git_blob_sha1": "d94a48e96419f622e76cf476c3e8f93083221f7b",
+      "bytes": 6077,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/fixtures/checked-export-rich.pgn",
+      "git_blob_sha1": "49fa55de8285071232deb2dc2aaa7924a752a621",
+      "bytes": 660,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/fixtures/checked_export_plybyte.rs",
+      "git_blob_sha1": "01e3c6e3a8b4801159668393aca72d6ae2c35486",
+      "bytes": 1433,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/qualify_checked_export.py",
+      "git_blob_sha1": "60c21b218d700c8be498e3f5993019c0b0b93549",
+      "bytes": 3923,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/qualify_paired_bench.sh",
+      "git_blob_sha1": "344aea08c3b9fd5b5ccd889d84f583ffede518ee",
+      "bytes": 40006,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/qualify_query_projection.py",
+      "git_blob_sha1": "621f42d92a3b6ead28d17fdf77055d9ebda0e128",
+      "bytes": 2570,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/qualify_replay_hotpath.py",
+      "git_blob_sha1": "825515105e288ef31aa475980c1a970d36a06b43",
+      "bytes": 4279,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/verify_converged_native_lock.py",
+      "git_blob_sha1": "d81fdca5080561d06e8a669505a8f6b337e965c6",
+      "bytes": 993,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    }
+  ],
+  "excluded_summary": {}
+}

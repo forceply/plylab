@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "repository": "forceply/plyresults",
+  "source_revision": "bc60ee0c03f0edae672689d5f99cb376c35f3816",
+  "repository_license_metadata": "MIT",
+  "visibility": "public",
+  "status": "candidate_inventory_not_admitted",
+  "method": "Public Git tree path metadata only; excluded restricted/private/proprietary research paths. File-level license and semantic scope must be reviewed before admission.",
+  "entries": [
+    {
+      "path": "fixtures/admitted/adv-crc-mismatch.xlsx",
+      "git_blob_sha1": "b0f0aa7f2c5177c50896555ab332b3d92745bd80",
+      "bytes": 158,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/adv-duplicate-entry.xlsx",
+      "git_blob_sha1": "ebe0acb7c1f2c6ef38727b827cc72b1b93df3ea6",
+      "bytes": 294,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/adv-encrypted.xlsx",
+      "git_blob_sha1": "c03bb03a57d4c17d5f5cbe2810647b34db75ff08",
+      "bytes": 158,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/adv-html-page.bin",
+      "git_blob_sha1": "3da77b85fe519d95a81ea2d304cc7ea80c4ea235",
+      "bytes": 57,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/adv-legacy-xls.bin",
+      "git_blob_sha1": "5ce0acd5e28410a032c36e3ff5af58d7cd880fd7",
+      "bytes": 10,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/adv-path-traversal.xlsx",
+      "git_blob_sha1": "f85a2b988e87f00fa91743115b5c13190fd110d4",
+      "bytes": 136,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/adv-sparse-col-overflow.xlsx",
+      "git_blob_sha1": "8aa82fb32b8ecc886a62dab8f84362649060da86",
+      "bytes": 292,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/adv-truncated-zip.bin",
+      "git_blob_sha1": "5d014ee32606bfc0e58f93df8c8b93e2ad9e46e6",
+      "bytes": 13,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/adv-unrecognized-shape.xlsx",
+      "git_blob_sha1": "f9508e9afcb41efbed88958331ea39663eb4faa9",
+      "bytes": 1233,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/adv-xxe-doctype.xlsx",
+      "git_blob_sha1": "4543fc34e3a5eadc7ba2e367ea2a9db5c5bd6b40",
+      "bytes": 228,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/adv-zip-bomb-ratio.xlsx",
+      "git_blob_sha1": "557b7d71d3771c8cc03c51889b589219ee0c9d08",
+      "bytes": 1180,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/board-pairings-art3.xlsx",
+      "git_blob_sha1": "e8d11f5d9798325071a652cb414f7381a5ae3c2d",
+      "bytes": 1839,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/board-pairings-shifted.xlsx",
+      "git_blob_sha1": "28e095e749d64de33801f282e78a18b0e608e7d3",
+      "bytes": 1404,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/individual-pairings-art2.xlsx",
+      "git_blob_sha1": "3ca4228d265738e703841472ec125a7f4e21280a",
+      "bytes": 1528,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/individual-standings-multilingual-de.xlsx",
+      "git_blob_sha1": "559499b22c26c691a7f56ca492a86aa4936e23e0",
+      "bytes": 1537,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/manifest.json",
+      "git_blob_sha1": "940bccaebd78b51a394d00661e75a5239c769921",
+      "bytes": 6616,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/player-history-art9.xlsx",
+      "git_blob_sha1": "297d06b167ffb2ca5457d2f59277bc2be9145ee2",
+      "bytes": 1424,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/player-history-inline-color.xlsx",
+      "git_blob_sha1": "091f07146c860824bb184d02dcadfb37fb07b5c0",
+      "bytes": 1290,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/round-schedule-art14.xlsx",
+      "git_blob_sha1": "f4bac4bb59c9f0d3f29d7688270bc387ec599571",
+      "bytes": 1314,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/sparse-inline-richtext.xlsx",
+      "git_blob_sha1": "c8334ff29213c53eb2c3f35748f1bbe62d4b7d1c",
+      "bytes": 1220,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/standings-bilingual-team.xlsx",
+      "git_blob_sha1": "16398a8d73b34b6aaf76521d7ef391b1a11872ed",
+      "bytes": 1354,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/standings-multilingual-es.xlsx",
+      "git_blob_sha1": "770f1d86834ee71049a8ed0f3998575a4546acbd",
+      "bytes": 1413,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/starting-list-distinct-identities.xlsx",
+      "git_blob_sha1": "04559277384de04f2a6b69f9dcc46780614c7524",
+      "bytes": 1314,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/starting-list-individual.xlsx",
+      "git_blob_sha1": "a8a301aec68e6a975b85eb32ce205241389e6693",
+      "bytes": 1460,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/team-pairings-art2.xlsx",
+      "git_blob_sha1": "ca46f19bb8a870cd4f97ffeb6b1d13b284883453",
+      "bytes": 1670,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/team-pairings-bilingual.xlsx",
+      "git_blob_sha1": "324d539312656cfb3a1dcaf098b5b48705ea625d",
+      "bytes": 1360,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/admitted/team-standings-annotated.xlsx",
+      "git_blob_sha1": "6cf02ad2fbbc93dfad2074e69a549e330323e881",
+      "bytes": 1941,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/reference/manifest.json",
+      "git_blob_sha1": "a29f172baa2eebed2e2017960a9d838c276f1566",
+      "bytes": 1929,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/room/ambiguous.json",
+      "git_blob_sha1": "70def67b6cac147bdf67b2829ccda35fd91db91b",
+      "bytes": 202,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/room/individual.json",
+      "git_blob_sha1": "5d08362a208b3c77b36b8777ad173995ddb8eebb",
+      "bytes": 720,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/room/partial-conflicts.json",
+      "git_blob_sha1": "93e179dc9b18b301fa07a1711e7c9afc006d5d46",
+      "bytes": 628,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "fixtures/room/team.json",
+      "git_blob_sha1": "dce918179beef7c5953ccc0d01e0e6a9459ba99c",
+      "bytes": 800,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/parser_and_adversarial.rs",
+      "git_blob_sha1": "63a2386a40d9976ef241db059666f91b15e2ba63",
+      "bytes": 45117,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/room_derivation.rs",
+      "git_blob_sha1": "cf37ff33ef0203014120903292535fd6a7a71495",
+      "bytes": 8339,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/room_partial.rs",
+      "git_blob_sha1": "94f043057c052f2f5665184fe7a588f4783bb5d9",
+      "bytes": 15203,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/tournament_model.rs",
+      "git_blob_sha1": "dde9286bff951302273e4e912b943fd59ea29674",
+      "bytes": 13685,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    }
+  ],
+  "excluded_summary": {}
+}

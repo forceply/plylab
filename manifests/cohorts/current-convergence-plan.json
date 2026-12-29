@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "cohort_id": "current-converged-native-and-browser",
+  "status": "pending_exact_published_upstream_release_and_review",
+  "observed_package_manifest": "manifests/registry-observed-2026-12-29.json",
+  "previous_cohort": "manifests/cohorts/previous-plybyte-030-native-pgn-032.json",
+  "required": [
+    {"package":"gigachess","registry":"rust","constraint":"published =0.6.1"},
+    {"package":"chessdb","registry":"rust","constraint":"published =0.5.0"},
+    {"package":"pgnvault-core/driver/facade","registry":"rust","constraint":"published =0.4.1"},
+    {"package":"scidvault","registry":"rust","constraint":"published =0.3.1"},
+    {"package":"plybyte family","registry":"rust","constraint":"await exact published converged release with nominal Giga/PgnVault 0.6.1/0.4.1"},
+    {"package":"cbvault family","registry":"rust","constraint":"await exact published converged release with nominal Giga/PgnVault 0.6.1/0.4.1"},
+    {"package":"gigachess/gigaboard/pgnvault","registry":"npm","constraint":"published 0.10.0/1.10.2/0.4.2; exact browser lock and installed consumers independently qualify"},
+    {"package":"plyresults","registry":"rust/npm","constraint":"observed 0.2.1; capability-qualified lanes required"}
+  ],
+  "notes":"Planning only; no current full stack lock, no candidate override, no official admission or comparative conclusion until actual published package family is verified and owner approves exact cohort. Previous coherent native subset can execute small smoke independently."
+}

@@ -1,0 +1,33 @@
+name: Lawful public corpus acquisition (bounded smoke or large plan)
+on:
+  push:
+    branches: [feat/establish-ecosystem-correctness-foundation]
+    paths: ['scripts/corpus.py', 'fixtures/corpus-sources.json', '.github/workflows/corpus-acquisition.yml']
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [smoke-25k, plan-scale-10m]
+        default: smoke-25k
+permissions:
+  contents: read
+jobs:
+  corpus:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Acquire and verify actual 25k real games (no dataset upload)
+        if: github.event_name == 'push' || inputs.mode == 'smoke-25k'
+        run: python3 scripts/corpus.py smoke-25k --acquire --scratch "$RUNNER_TEMP/plylab-corpus"
+      - name: Large corpus plan only; do not download
+        if: inputs.mode == 'plan-scale-10m'
+        run: python3 scripts/corpus.py scale-10m
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: github.event_name == 'push' || inputs.mode == 'smoke-25k'
+        with:
+          name: actual-25k-acquisition-receipt
+          path: ${{ runner.temp }}/plylab-corpus/smoke-25k.json
+          if-no-files-found: error

@@ -14,7 +14,7 @@ The goal: every ForcePly library should work both independently and as part of a
 - **Competitive watch:** read-only version discovery and periodic exact current/prior/competitor stack checkpoints, historical trends and provenance-cleared upstream improvement recommendations.
 - **Release admission:** separate candidate-archive and installed-registry gates, exact dependency graphs, deterministic reproducers, minimal cross-repository qualification, and transparent evidence.
 
-The initial implementation proposal is [establish-ecosystem-correctness-harness](openspec/changes/establish-ecosystem-correctness-harness/proposal.md). The accompanying design, specification and task checklist define the intended gates; **the initial scaffold validates OpenSpec and manifest integrity only**, not yet the proposed correctness or performance matrix.
+The initial implementation proposal is [establish-ecosystem-correctness-harness](openspec/changes/establish-ecosystem-correctness-harness/proposal.md). The accompanying design, specification and task checklist define the intended gates; the initial scaffold validated OpenSpec and manifest integrity; the first previous-stack smoke is scoped below. The proposed full correctness and performance matrix is not yet implemented.
 
 [Public registry observation](manifests/registry-observed-2026-12-29.json) is a starting package inventory, **not a compatibility or release sign-off**. Current released generations can deliberately require different dependency versions; PlyLab will qualify separate compatible lanes and report non-convergence rather than patching consumers or declaring one impossible universal lock.
 
@@ -34,3 +34,20 @@ Read [AGENTS.md](AGENTS.md), the [shared ForcePly ADRs](https://github.com/force
 [ForcePly](https://forceply.com) · [GitHub organization](https://github.com/forceply)
 
 MIT licensed infrastructure. Third-party artifacts and fixtures retain their own documented terms; no redistribution rights are implied.
+
+### Implementation checkpoint: first actual previous-stack smoke
+
+The active implementation branch adds a pinned registry-only **previous coherent native subset** (GigaChess 0.6.0, ChessDB/Exec 0.5.0, PgnVault 0.3.2, PlyByte 0.3.0). It imports three authored annotated games into Balanced storage, closes and reopens, checks exact typed records and pages/metadata/position/opening explorer, exports PGN, verifies native typed roundtrip and separately reparses input/export against manually authored expected trees via pinned python-chess 1.11.2. It is not an assertion about the newer full stack. External legacy `miniz_oxide` duplicate is reported; there is no duplicate ForcePly nominal identity in this lane.
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 scripts/verify_fixtures.py
+python3 scripts/corpus.py scale-10m   # plan only; no download
+python3 scripts/corpus.py smoke-25k --acquire --scratch /path/to/external-scratch
+scripts/run_previous_smoke.sh /path/to/fresh-external-receipt
+python3 scripts/discover_versions.py --output /path/to/reviewable-observations.json
+```
+
+These commands require the stated Python 3.11+ / Rust 1.97.1 toolchains, `zstd`, and public registry access as applicable. Corpus acquisition 25k was tested against the actual CC0 rated PGN archive, complete 121,332-source count and exact derived hash. The separate 10M plan pins Jan2017 10,680,708 source games and requires at least 27.13 GB free under its conservative caps; the derived 10M digest and actual 10M resource performance remain unqualified until capacity-authorized acquisition/verification. No large corpus is stored in Git.
+
+The public candidate inventory in `fixtures/inventory/` records exact source commits and paths across nine repositories, not file-by-file reuse approval. Only the authored shared fixture is initially admitted; additional public cases must pass provenance and independent expected-output review. The scheduled version discovery reports metadata proposals only, never edits packages or copies source. The current converged-stack plan remains pending exact actual upstream releases and independent review.

@@ -1,0 +1,11 @@
+#!/usr/bin/env python3
+"""Bind independent correctness result to actual suite, fixture, registry lock and environment."""
+import hashlib,json,pathlib,subprocess,sys,platform
+from verify_cohort_lock import verify
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def qualify(path,output):
+    d=json.loads(path.read_text());case=ROOT/'fixtures/cases/shared-pgn-rich-001.expected.json';e=json.loads(case.read_text());manifest=ROOT/'manifests/cohorts/previous-plybyte-030-native-pgn-032.json';lock=ROOT/'consumers/previous-native/Cargo.lock'
+    if d['schema_version']!=1 or d['status']!='PASS' or d['cohort']!='previous-plybyte-030-native-pgn-032' or d['case_id']!=e['case_id'] or d['native']['query']!=e['expected_query'] or d['native']['input_sha256']!=e['source_sha256'] or d['oracle']['expected_sha256']!=sha(case) or d['oracle']['version']!='1.11.2' or not d['oracle']['independent_input_and_export_exact_tree']:raise ValueError('Independent correctness evidence missing or inconsistent')
+    d['schema_version']=2;d['qualification_kind']='published_previous_coherent_subset_smoke';d['suite_revision']=subprocess.check_output(['git','-C',str(ROOT),'rev-parse','HEAD'],text=True).strip();d['suite_dirty']=bool(subprocess.check_output(['git','-C',str(ROOT),'status','--porcelain','--untracked-files=no'],text=True).strip());d['evidence_disposition']='development-only-dirty-suite' if d['suite_dirty'] else 'exact-suite-scoped-smoke';d['environment']={'os':platform.system(),'arch':platform.machine(),'kernel':platform.release(),'rustc':subprocess.check_output(['rustc','+1.97.1','--version'],text=True).strip(),'python':platform.python_version()};d['lock_identity']=verify(manifest,lock);d['command']='scripts/run_previous_smoke.sh OUTPUT_DIR';d['coverage']={'passed_cases':1,'failed_cases':0,'unsupported_cases':0,'unqualified':['current-converged-stack','other-formats','other-platforms','large-scale','comparative-performance'],'note':'One small authored case, previous coherent published native subset only'};output.write_text(json.dumps(d,indent=2)+'\n');print('PASS: independent expected tree, actual previous registry lock, scoped receipt')
+if __name__=='__main__':qualify(pathlib.Path(sys.argv[1]),pathlib.Path(sys.argv[2]))

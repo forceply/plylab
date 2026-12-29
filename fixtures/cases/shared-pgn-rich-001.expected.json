@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "case_id": "shared-pgn-rich-001",
+  "source_sha256": "7e3a31fa0a92188890126aaea5ae6e5a22d3b599db3280f1e3ab593e1d6b0196",
+  "source_license": "MIT",
+  "expected_games": [
+    {
+      "headers": {
+        "Event": "Shared A",
+        "Site": "PlyLab",
+        "Date": "2026.12.29",
+        "Round": "1",
+        "White": "Alice",
+        "Black": "Bob",
+        "Result": "1-0",
+        "WhiteElo": "2450",
+        "BlackElo": "2400"
+      },
+      "comment": "Root α",
+      "children": [
+        {
+          "uci": "e2e4",
+          "comment": "center",
+          "starting_comment": "",
+          "nags": [
+            1
+          ],
+          "children": [
+            {
+              "uci": "e7e5",
+              "comment": "",
+              "starting_comment": "",
+              "nags": [],
+              "children": [
+                {
+                  "uci": "g1f3",
+                  "comment": "",
+                  "starting_comment": "",
+                  "nags": [],
+                  "children": [
+                    {
+                      "uci": "b8c6",
+                      "comment": "",
+                      "starting_comment": "",
+                      "nags": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "uci": "d2d4",
+          "comment": "",
+          "starting_comment": "",
+          "nags": [],
+          "children": [
+            {
+              "uci": "d7d5",
+              "comment": "",
+              "starting_comment": "",
+              "nags": [],
+              "children": [
+                {
+                  "uci": "c2c4",
+                  "comment": "",
+                  "starting_comment": "",
+                  "nags": [],
+                  "children": []
+                }
+              ]
+            },
+            {
+              "uci": "g8f6",
+              "comment": "",
+              "starting_comment": "",
+              "nags": [
+                2
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "headers": {
+        "Event": "Shared B",
+        "Site": "PlyLab",
+        "Date": "2026.12.29",
+        "Round": "2",
+        "White": "Carol",
+        "Black": "Alice",
+        "Result": "0-1",
+        "WhiteElo": "2350",
+        "BlackElo": "2450"
+      },
+      "comment": "",
+      "children": [
+        {
+          "uci": "e2e4",
+          "comment": "",
+          "starting_comment": "",
+          "nags": [],
+          "children": [
+            {
+              "uci": "c7c5",
+              "comment": "",
+              "starting_comment": "",
+              "nags": [],
+              "children": [
+                {
+                  "uci": "g1f3",
+                  "comment": "",
+                  "starting_comment": "",
+                  "nags": [],
+                  "children": [
+                    {
+                      "uci": "d7d6",
+                      "comment": "Sicilian",
+                      "starting_comment": "",
+                      "nags": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "headers": {
+        "Event": "Shared C",
+        "Site": "PlyLab",
+        "Date": "2026.12.29",
+        "Round": "3",
+        "White": "Bob",
+        "Black": "Carol",
+        "Result": "1/2-1/2",
+        "WhiteElo": "2400",
+        "BlackElo": "2350"
+      },
+      "comment": "",
+      "children": [
+        {
+          "uci": "d2d4",
+          "comment": "",
+          "starting_comment": "",
+          "nags": [],
+          "children": [
+            {
+              "uci": "d7d5",
+              "comment": "",
+              "starting_comment": "",
+              "nags": [],
+              "children": [
+                {
+                  "uci": "c2c4",
+                  "comment": "",
+                  "starting_comment": "",
+                  "nags": [],
+                  "children": [
+                    {
+                      "uci": "e7e6",
+                      "comment": "",
+                      "starting_comment": "",
+                      "nags": [],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expected_query": {
+    "all_ids": [
+      1,
+      2,
+      3
+    ],
+    "metadata_shared_b": [
+      2
+    ],
+    "position_e4": [
+      1,
+      2
+    ],
+    "opening_count": 2,
+    "opening_continuations": {
+      "2226": 1,
+      "2356": 1
+    }
+  },
+  "expected_mainline_plies": 12
+}

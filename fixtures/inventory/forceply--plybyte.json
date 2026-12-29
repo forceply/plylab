@@ -1,0 +1,993 @@
+{
+  "schema_version": 1,
+  "repository": "forceply/plybyte",
+  "source_revision": "da84f5590278d0792b5e335bf960f4269cb5936f",
+  "repository_license_metadata": "MIT",
+  "visibility": "public",
+  "status": "candidate_inventory_not_admitted",
+  "method": "Public Git tree path metadata only; excluded restricted/private/proprietary research paths. File-level license and semantic scope must be reviewed before admission.",
+  "entries": [
+    {
+      "path": "benchmarks/README.md",
+      "git_blob_sha1": "33ec67f09103a489b890cfcddb585f34347ca25e",
+      "bytes": 1661,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/cbvault-advanced/README.md",
+      "git_blob_sha1": "46ddd165d0be310a93f5987b6b2daa9aaca82c5b",
+      "bytes": 1723,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/cbvault-advanced/audit_upstream.py",
+      "git_blob_sha1": "c5f93fc84d561f2aa77fe0f6433149f4115d6d40",
+      "bytes": 2170,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/cbvault-advanced/baseline.json",
+      "git_blob_sha1": "24b5895ed60e3eb2a71d9129e5098dd19328d8cd",
+      "bytes": 364,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/cbvault-advanced/cases.json",
+      "git_blob_sha1": "b611d40b1676da385f346cbb96278870163e9e58",
+      "bytes": 1787,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/cbvault-advanced/compare.py",
+      "git_blob_sha1": "872875ab243a32843da3d46a1f0680dcb351729e",
+      "bytes": 11042,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/cbvault-advanced/native_scope_fixture.rs",
+      "git_blob_sha1": "bcecde16390040a3c58ebab74a072dc8a2efecb7",
+      "bytes": 1081,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/cbvault-advanced/occurrence_oracle.py",
+      "git_blob_sha1": "f3a23e6dee4c20a39cf707d06cfe7ec4435b39b6",
+      "bytes": 3386,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/cbvault-advanced/pair.py",
+      "git_blob_sha1": "b89ec8afa550de28e5d4ee334bc4f5b4c65220c9",
+      "bytes": 6193,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/cbvault-advanced/release-provenance.json",
+      "git_blob_sha1": "07512fb2909eb9125da12d824f68c49fd033fcdf",
+      "bytes": 1193,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/cbvault-advanced/summary_qualification.py",
+      "git_blob_sha1": "fa3d98fa6bd63f9d48e164f85fa5787026b56f90",
+      "bytes": 12640,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/cbvault-advanced/test_oracle.py",
+      "git_blob_sha1": "3fca94ca6dc58ea74dfd7b667740d8ff17d25d18",
+      "bytes": 5058,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/cbvault-advanced/three_arm.py",
+      "git_blob_sha1": "fdd0ffe69078aa0517c619af98606bbd8d603e67",
+      "bytes": 10854,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/consolidation/DECISION.md",
+      "git_blob_sha1": "08880c1ca6aa6e0e0398747391c8ff0f3443454c",
+      "bytes": 8984,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/consolidation/p1-sensitivity.json",
+      "git_blob_sha1": "8ef797bfb939edc16556694c3f7df7d681088019",
+      "bytes": 22462,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/consolidation/p1-sensitivity.py",
+      "git_blob_sha1": "345adab5bb59abc75e26b7ed3e5736d0fe835c7a",
+      "bytes": 2901,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/consolidation/registrations-reference.json",
+      "git_blob_sha1": "750ef9bb87240084affbddb4b817ec717b5d9954",
+      "bytes": 4340,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/consolidation/run.py",
+      "git_blob_sha1": "19abd7df2fcba9d1f6299806883e1ac89ac33fc5",
+      "bytes": 5170,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/integrated-protocol-v1.md",
+      "git_blob_sha1": "38b6b4045bb78f7d6fabceece6fd7344b8756599",
+      "bytes": 9172,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/integrated/README.md",
+      "git_blob_sha1": "e2b0390b9955e29ab49bdd57a7c3c87a1fe3b35d",
+      "bytes": 6277,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/integrated/build.sh",
+      "git_blob_sha1": "cea5da686889e16bd35ac5e12925a06b3b80c91a",
+      "bytes": 3268,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/integrated/column_read.py",
+      "git_blob_sha1": "f8a4a7d7ef7ae4238c7a2177f989a10b6c231c1c",
+      "bytes": 3874,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/integrated/frozen-history.sh",
+      "git_blob_sha1": "701adcb3dce76a7b773b27113189151065caec6a",
+      "bytes": 2950,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/integrated/recovery.sh",
+      "git_blob_sha1": "0360c5ad59801b9d5dab3e845cc24b80b0c2eb76",
+      "bytes": 1291,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/integrated/registrations-rich.json",
+      "git_blob_sha1": "4407dcd08e574b861037d7d9241d9ec7663d5153",
+      "bytes": 14687,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/integrated/registrations-standard.json",
+      "git_blob_sha1": "4a491d36e479a5c4094fac2ea37af36794632131",
+      "bytes": 3307,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/integrated/registrations.json",
+      "git_blob_sha1": "f74276ce37069a4baa98e4cf676a699585717292",
+      "bytes": 18536,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/CMakeLists.txt",
+      "git_blob_sha1": "1caa646d2f32178470053b9d894300e84f245de9",
+      "bytes": 1279,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/UPSTREAM-HEED-SOURCE-DRAFT.md",
+      "git_blob_sha1": "d9b7d3f0601f51dd31ee443027f8b2cc333d9757",
+      "bytes": 1403,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/UPSTREAM-LMDB-CHECKSUM-DRAFT.md",
+      "git_blob_sha1": "88fae234b34a6ff7c3d955cf16a3aceb57629459",
+      "bytes": 2439,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/UPSTREAM-REVIEW-DRAFT.md",
+      "git_blob_sha1": "10840714ed01fb4d1f2508978c4c2b959dde86a1",
+      "bytes": 3038,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/UPSTREAM.md",
+      "git_blob_sha1": "f1c895e5ebcb7cbbcec041271ec8fc67043c2f68",
+      "bytes": 7460,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/adaptive_probe.c",
+      "git_blob_sha1": "bd30c1bf004f71acc5ca2d884396d8bf79603ba3",
+      "bytes": 24035,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/binding_test.py",
+      "git_blob_sha1": "666152b8f5a08c05fd22f02d7687cd39d85be0ba",
+      "bytes": 3194,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/bindings-provenance.json",
+      "git_blob_sha1": "92c371a3caa4fa60cf93cddcb575f62249e893e4",
+      "bytes": 1822,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/checksum_repro.c",
+      "git_blob_sha1": "4a33bb76bcf7fac8eb18e5da6b022fa0ab74406a",
+      "bytes": 3065,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/checksum_screen.py",
+      "git_blob_sha1": "27ad904c760be43d6ebab2105700775dad37e4fa",
+      "bytes": 2410,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/chess_cross_probe.py",
+      "git_blob_sha1": "16dceeaa07b2c3223d3c2916b14b1d0a7de783e1",
+      "bytes": 4857,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/chess_package_probe.py",
+      "git_blob_sha1": "5ba9c8d9b437f397a3245395f35190cd62dc59ef",
+      "bytes": 18523,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/compact_layout.py",
+      "git_blob_sha1": "698a8dce923047dd24ebe43a6250cae26ce4611b",
+      "bytes": 3341,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/faults.py",
+      "git_blob_sha1": "5a840bec13833fc98dd35f1fd82fe4de30196286",
+      "bytes": 4257,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/filtered_registrations.py",
+      "git_blob_sha1": "4aed002208fdafac003797fa129395478b980415",
+      "bytes": 1192,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/final_contract_opening_pair.py",
+      "git_blob_sha1": "2fe6b013643c3bdcff0d684d9e37355e5d39bef3",
+      "bytes": 4520,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/footprint.py",
+      "git_blob_sha1": "79130241a4db679c218f0bb7490e4d1cec7cf580",
+      "bytes": 2248,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/integrated_registrations.py",
+      "git_blob_sha1": "132d29b669fcf0bceb7ea8ef8a074dd3dbb63c6d",
+      "bytes": 1387,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/lifecycle_probe.c",
+      "git_blob_sha1": "4a50f27f04b79df1849987eff36fb7f784297dc6",
+      "bytes": 5537,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/native_probe.c",
+      "git_blob_sha1": "85cff9821fde6d97c2ba252b0c38c861c514635d",
+      "bytes": 14587,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/p3_ranked_explorer_pair.py",
+      "git_blob_sha1": "7eb61d3943d27648ec215844d826f0a9fee3222f",
+      "bytes": 2095,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/package_probe.py",
+      "git_blob_sha1": "266caf523afce7df25c8a82b40ac68dc6f98eaec",
+      "bytes": 7565,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/prepare_integrated.py",
+      "git_blob_sha1": "b35b3c05194a62ce93bff9f8b55bd9b1fddaa0fa",
+      "bytes": 1249,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/prepare_official_binding.py",
+      "git_blob_sha1": "7620b0c6607f551f59303834f27638fa986a934c",
+      "bytes": 2123,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/preview_footprint.py",
+      "git_blob_sha1": "d1437955f07a1a3bd69a0d6602bcdd6d9d941723",
+      "bytes": 3071,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/preview_opening_profiles.py",
+      "git_blob_sha1": "7e62cea25b95481c88411e6245e690e7e7478444",
+      "bytes": 2849,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/preview_staged.py",
+      "git_blob_sha1": "20025c56f96a323fe0bb8c29e54651af1e8df96c",
+      "bytes": 1857,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/publication.py",
+      "git_blob_sha1": "80bd48ff25cbf75cad8cd7054c3e1908e7789780",
+      "bytes": 4326,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/registry_rehearsal.py",
+      "git_blob_sha1": "bdd1b2b6e3c86f0d8c040aed6623e48cefdb516d",
+      "bytes": 8651,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/representative.py",
+      "git_blob_sha1": "1cc4d68bb18a54be734726b3c0149cb499f82070",
+      "bytes": 4933,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/run.py",
+      "git_blob_sha1": "23de6994a08633a4136160b2757a43a4affdeb1e",
+      "bytes": 11375,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/supplement_codec_pair.py",
+      "git_blob_sha1": "11a8234e6f9f3961d1f5bb8d8d7f8a28341cb7e1",
+      "bytes": 3266,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/universal_opening_pair.py",
+      "git_blob_sha1": "ba72ab2f26b274c195e1d2150cfdcec43303696b",
+      "bytes": 2406,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/upstream-1.0.4.json",
+      "git_blob_sha1": "798cf64b998ac1a9cde4a2a69c54233510a4b6d9",
+      "bytes": 804,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/lmdb-qualification/upstream.json",
+      "git_blob_sha1": "82805b8971fef4acf95aafbc8d24bf80264f6995",
+      "bytes": 1217,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/.gitignore",
+      "git_blob_sha1": "c18dd8d83ceed1806b50b0aaa46beb7e335fff13",
+      "bytes": 13,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/README.md",
+      "git_blob_sha1": "1609a69fd5b7565c719d2649b5d24660dc0e2c50",
+      "bytes": 1948,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/competitors.md",
+      "git_blob_sha1": "09930d8cceda178771a545e27f206aa0d5cde789",
+      "bytes": 1520,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/dedup_screen.py",
+      "git_blob_sha1": "ea9b771fb7ca87e82b63d4824dda59fcac6915e5",
+      "bytes": 4332,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/integration/README.md",
+      "git_blob_sha1": "9f42b1962f2cc9d3bf8a73434df0aa5203aa80c6",
+      "bytes": 1016,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/integration/check_composed.py",
+      "git_blob_sha1": "a56b1e93e00da0e07cfd6df1d5b8b8fbf8061f5d",
+      "bytes": 1556,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/integration/p1_read.rs",
+      "git_blob_sha1": "b02a6bd80541ee19593524927e7a2e7ea27f42d2",
+      "bytes": 8237,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/integration/p2_readonly.rs",
+      "git_blob_sha1": "f1eeecb96920f9fd9190df5a131cc03f13457789",
+      "bytes": 1861,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/integration/p3_composed.rs",
+      "git_blob_sha1": "19700ee850c9bc5ab81b1c4ab8f98f1aafcb644d",
+      "bytes": 4234,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/integration/p3_join.rs",
+      "git_blob_sha1": "821ef0b3f6e488ec031ab34759f52c0f5f4fa07a",
+      "bytes": 4421,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/integration/plan_registry.py",
+      "git_blob_sha1": "533c1bc63ff1179a47adc58913a7de79b070563f",
+      "bytes": 906,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/integration/prepare.py",
+      "git_blob_sha1": "5e68faa7e03549aa7716d0b2e2eacbc061b6492e",
+      "bytes": 2513,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/metadata_screen.py",
+      "git_blob_sha1": "ae53276692bb50494a70c366189e0b213247b40f",
+      "bytes": 9989,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/requirements.txt",
+      "git_blob_sha1": "60a7c3cece0570bcbffd8546b3ab7671a4da6d5f",
+      "bytes": 52,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p2/screen.py",
+      "git_blob_sha1": "7693143e5623bd9cd376f848d64198e386edbeb1",
+      "bytes": 16065,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/README.md",
+      "git_blob_sha1": "ea9908dfcc9c15bce72edefd452541292e7cd9ae",
+      "bytes": 60041,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/broad-pattern-lmdb-25000.json",
+      "git_blob_sha1": "ea07fb9d0890732358cded98797debe1df55f973",
+      "bytes": 24896,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/check-integrated-fixture.py",
+      "git_blob_sha1": "a7474bdcb610caa49fd56280a916d1a9e49be06b",
+      "bytes": 2611,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/compact-Adaptive.json",
+      "git_blob_sha1": "93f636b43f79acc4f090adb2b714d006961ac6cb",
+      "bytes": 9880,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/compact-AdaptiveMeta.json",
+      "git_blob_sha1": "91a836ff082e164f41e9d2d284416d7ad63450d1",
+      "bytes": 9778,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/compact-Sparse.json",
+      "git_blob_sha1": "b39ab30c33554209d95298dd5c49044a8415c15a",
+      "bytes": 9996,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/compact-SparseSorted.json",
+      "git_blob_sha1": "9895c59800c7a3acf2b7f261e4810e1d4aa0319b",
+      "bytes": 10005,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/compact-rss.json",
+      "git_blob_sha1": "24928f0be55f6aeb2f8b4b20af5c22ac150c4b03",
+      "bytes": 442,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/compact-v3-lmdb-100000.json",
+      "git_blob_sha1": "2d22b05aa3dd757a65a3425c03b7e1554036687c",
+      "bytes": 7354,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/compact-v3-lmdb-25000.json",
+      "git_blob_sha1": "919f0dd32d432612ca2a02874b5aa4470804efc7",
+      "bytes": 7331,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/compact-v3-redb-25000.json",
+      "git_blob_sha1": "a45911f5f159dce7db2af4f5c40c8b90c2d14143",
+      "bytes": 7322,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/discovery-lmdb-100000.json",
+      "git_blob_sha1": "538fa6b5d7989e6a45e275f4212eb910ebdd11d9",
+      "bytes": 8226,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/discovery-lmdb-25000.json",
+      "git_blob_sha1": "f926d9afc63a23e52db96fd700c10f3470586664",
+      "bytes": 8122,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/disk-hybrid-lmdb-25000.json",
+      "git_blob_sha1": "9338888a073d805f9c8a8b48b5a3f89ba36369eb",
+      "bytes": 5633,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/disk-hybrid-redb-25000.json",
+      "git_blob_sha1": "f5a5b2d5e5d0ad6c1cbf69ce979bf751653c8828",
+      "bytes": 5631,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/disk-hybrid-rss.json",
+      "git_blob_sha1": "0de9df6df8ee4562748de01996bf7eb566427d30",
+      "bytes": 198,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/disk-lmdb-25000.json",
+      "git_blob_sha1": "3ef99f2fd45ac6d70cdeecac1fccc79d851fee47",
+      "bytes": 5725,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/disk-redb-25000.json",
+      "git_blob_sha1": "00a9e78f058f882e2f21d42667e28fb71d75b37a",
+      "bytes": 5749,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/disk-rss.json",
+      "git_blob_sha1": "7a4bda3b648284da3a72675f245677b8d2d5e6a8",
+      "bytes": 197,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/exact-full-cold-lmdb-25000.json",
+      "git_blob_sha1": "e5c4f258b2cb5060d94a2aa14c793db0f9ff20b4",
+      "bytes": 36145,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/external-merge-lmdb-100000.json",
+      "git_blob_sha1": "d965279123e26c8af8d6616024a23cae63fa2ce1",
+      "bytes": 30405,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/external-merge-lmdb-25000.json",
+      "git_blob_sha1": "5b690313267fed6ef2befb57da2596a8b2e212f9",
+      "bytes": 30217,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/generation-25000.json",
+      "git_blob_sha1": "301032801365b376f859de74d46c6fa2af762508",
+      "bytes": 2770,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/hot-stream-lmdb-100000.json",
+      "git_blob_sha1": "2249d9ecd3e7dfa8108d278e078b820d9b5faa23",
+      "bytes": 7653,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/hot-stream-lmdb-25000.json",
+      "git_blob_sha1": "e57faa655b511e605ecf7e3a30ee70f9c5afb638",
+      "bytes": 7607,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/integrated-fixture-check.json",
+      "git_blob_sha1": "a518f05bf9f547ed88458c1d63b2e330e0fe403a",
+      "bytes": 25100,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/kv-2500.json",
+      "git_blob_sha1": "e37f73abc9672c2add6dfbc9fe76e5e0f1d475df",
+      "bytes": 1259,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/reach-hybrid-spill.json",
+      "git_blob_sha1": "c0bd47b4c6ad9e9d4bf03b680253cd946cb82ae8",
+      "bytes": 9907,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/reach-hybrid.json",
+      "git_blob_sha1": "127f3d39d21a8390e657eeeccc39efd9955ea2d1",
+      "bytes": 10132,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/reach-rss.json",
+      "git_blob_sha1": "b3a0889639ab702236154a70005f0dca94f43edb",
+      "bytes": 329,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/reach-sparse.json",
+      "git_blob_sha1": "7f3e2884b492dbeb4935ce652feb494280fb692c",
+      "bytes": 10324,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/real-mainline-25000.json",
+      "git_blob_sha1": "5cfcbca0ebb05294ca7608ddf52dffde9af338c0",
+      "bytes": 28722,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/rich-hybrid-25000.json",
+      "git_blob_sha1": "6f5901cb2a4273eb3d28a3494eee5f529f2713ca",
+      "bytes": 9814,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/screen-2500-six.json",
+      "git_blob_sha1": "50bb91812d04a80b25fbc90eef7598ed51d051a3",
+      "bytes": 36604,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/screen-2500-six.time.txt",
+      "git_blob_sha1": "357accfc5a4d32efe00000db1903a672158c08c2",
+      "bytes": 58,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/screen-2500.json",
+      "git_blob_sha1": "427bfe35693741cd9a7aa9364b70cd9db9bcb042",
+      "bytes": 24665,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/screen-2500.time.txt",
+      "git_blob_sha1": "b59c93a4598018d09a32c5474a8dc5792024b24b",
+      "bytes": 58,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/screen-25000.json",
+      "git_blob_sha1": "a030ddc6e617c41d93d816ec2562033ea614c876",
+      "bytes": 25467,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/screen-25000.time.txt",
+      "git_blob_sha1": "b956d9d200d0d29c1036eaa84f4d39e60e2eb3d2",
+      "bytes": 60,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/sealed-lmdb-100000.json",
+      "git_blob_sha1": "8e016a9a7757eb7452a1d21b82ea2350b042603e",
+      "bytes": 7231,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/sealed-lmdb-25000.json",
+      "git_blob_sha1": "c1c0fa43ce13c041efcfc1c7da813f53e49bf097",
+      "bytes": 7189,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/sealed-redb-25000.json",
+      "git_blob_sha1": "424adbefc86f6aaca6d2740d0d951b2134fe09e2",
+      "bytes": 7209,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/stream-scale-lmdb-150000.json",
+      "git_blob_sha1": "e82c80011d33860608487f6d5555a4a94910bc86",
+      "bytes": 8497,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/streamed-Adaptive.json",
+      "git_blob_sha1": "f9a37c2eb38c9bc17bc03e05ad39310157e08ada",
+      "bytes": 9912,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/streamed-AdaptiveMeta.json",
+      "git_blob_sha1": "c37db37675fbb98dd8a5e35ecf6e90d256861ed6",
+      "bytes": 9816,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/streaming-25000.json",
+      "git_blob_sha1": "cafc65881da568300f44069e657d392ac0f4344d",
+      "bytes": 27580,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/tantivy-25000.json",
+      "git_blob_sha1": "a9d75a084f1bd97bc4aff69f91fbcffbcff32e27",
+      "bytes": 9631,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/v4-lmdb-100000-48bit-256part.json",
+      "git_blob_sha1": "b07e797c8fc4f475cf5e612a59f129ff74ab5662",
+      "bytes": 7448,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/v4-lmdb-100000-48bit-page768.json",
+      "git_blob_sha1": "92b22265b5f4ef33a532d32d5894785bcc8c685f",
+      "bytes": 7492,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/v4-lmdb-25000-48bit-64part.json",
+      "git_blob_sha1": "19817372cd8e43e364b4e7b07fd39c9f027f5338",
+      "bytes": 7396,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/v4-lmdb-25000-48bit-page384.json",
+      "git_blob_sha1": "33cc31dec9e46009658bdb32565ef2b10680ace6",
+      "bytes": 7418,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/v4-lmdb-25000-48bit-page768.json",
+      "git_blob_sha1": "e0dff59d17673eecdee0c47027c97716cc9eef06",
+      "bytes": 7435,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/v4-lmdb-25000-64bit-64part.json",
+      "git_blob_sha1": "684bb5b103161c1ec6b59037268e007c4d0cce47",
+      "bytes": 7408,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/v4-redb-25000-48bit-page384.json",
+      "git_blob_sha1": "3030ac303fbc6e138eb528adbde629141149e099",
+      "bytes": 7556,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/p3/v4-redb-25000-48bit-page768.json",
+      "git_blob_sha1": "ee1d541ab3b135e2344e69e5ccb364a15fc1cd43",
+      "bytes": 7448,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/record.schema.json",
+      "git_blob_sha1": "7234eaf004bb039727ba8d7e6db005d56128c126",
+      "bytes": 2695,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/workload-definitions.md",
+      "git_blob_sha1": "95a47146ea87fcbc315bd62ecebe626774d05998",
+      "bytes": 5056,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "benchmarks/workloads.json",
+      "git_blob_sha1": "8d2d3ca7305ed0b11f0d67d56aac9dda90d24560",
+      "bytes": 1104,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-cli/tests/canonical_cli.rs",
+      "git_blob_sha1": "fd1c1ac00680617afe03e4c2151f196799453d30",
+      "bytes": 4212,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-conformance/tests/lifecycle.rs",
+      "git_blob_sha1": "fcec1d3c6128ecababc5889b363dc0ce18de48ef",
+      "bytes": 2932,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-conformance/tests/semantic_fixture.rs",
+      "git_blob_sha1": "7f88e729e7af83c764e925d483e9dfd8390930f9",
+      "bytes": 1007,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-conformance/tests/suite.rs",
+      "git_blob_sha1": "b416c1f6266c00686553da3a9710a23f8d337b1c",
+      "bytes": 2301,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-core/tests/pgn.rs",
+      "git_blob_sha1": "d579b42f43c47f35f63db754cdf76e98fe71e375",
+      "bytes": 6008,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-index/tests/advanced_prefix.rs",
+      "git_blob_sha1": "e2fb0add817f4050120d970906f61e4a1cf880b4",
+      "bytes": 20667,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-index/tests/conformance.rs",
+      "git_blob_sha1": "f74973231f2803868874d1791068a42ea97958b5",
+      "bytes": 29707,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-index/tests/practical_opening.rs",
+      "git_blob_sha1": "296da0c904b9f4bcade1226384719d0ad208df2a",
+      "bytes": 1787,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-native/src/testdata/README.md",
+      "git_blob_sha1": "fc962a8bba05882f675694b0a6851a6696c9e594",
+      "bytes": 575,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-native/src/testdata/facts.bin",
+      "git_blob_sha1": "746104511fe988ba46f1bc463a256d281004ab40",
+      "bytes": 122,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-native/src/testdata/generate_legacy.rs.txt",
+      "git_blob_sha1": "5485b0f03021bf95db67c409499368bda49c00d7",
+      "bytes": 1214,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-native/src/testdata/record.bin",
+      "git_blob_sha1": "ef01f8c68ea2d1e4057e452d4c6ff242c9b6f66d",
+      "bytes": 220,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-native/tests/prepared_opening_040.rs",
+      "git_blob_sha1": "214cd9fb2bb0812ef2b2306b6b5df355b7077172",
+      "bytes": 11028,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte-sealed-experiment/tests/sealed.rs",
+      "git_blob_sha1": "ece307b4112f4ba752b7be516bdbb16c71881e94",
+      "bytes": 15743,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte/tests/canonical_native.rs",
+      "git_blob_sha1": "04d481cb0d1a1940b2a32e53e471636b076f4ff1",
+      "bytes": 68518,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte/tests/native_identity.rs",
+      "git_blob_sha1": "c0ef2e77aaf47628525eda86b3fc928947051f08",
+      "bytes": 765,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte/tests/native_preview.rs",
+      "git_blob_sha1": "1d44ef8b5c55bcb79e535ad9d658eb7f8c4e9c51",
+      "bytes": 67320,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/plybyte/tests/portfolio_profiles.rs",
+      "git_blob_sha1": "ef9988ed678067a3a951cab92a1edd43f1910366",
+      "bytes": 32876,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "research/canonical-api-consumer/tests/annotation_pair.rs",
+      "git_blob_sha1": "4897ac40ff12e2df000694b587f1eabb5758f91b",
+      "bytes": 17461,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "research/canonical-api-consumer/tests/direct_native.rs",
+      "git_blob_sha1": "0ed5a7570eb8b2213257de447f17d824f06eed5f",
+      "bytes": 13173,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "research/current-driver-bench/external/verify_replay.py",
+      "git_blob_sha1": "3a1a1d298c1acb419f165586e92e15d707f3f709",
+      "bytes": 1388,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "research/shared-api-consumer/tests/annotation_pair.rs",
+      "git_blob_sha1": "62c5b9b72d51852a035579fa607cbc135bb29e56",
+      "bytes": 7129,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "research/transactional-storage/tests/integrated_conformance.rs",
+      "git_blob_sha1": "59f5d6337e6add16fe62e06f15191473f48f8dae",
+      "bytes": 5010,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/tests/test_annotation_source.py",
+      "git_blob_sha1": "68c2147e3068d4372031139ca4270167d2914feb",
+      "bytes": 1815,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/tests/test_integrated.py",
+      "git_blob_sha1": "d8a97e51132b9a4826e62b687f4a5554ddb4cd7b",
+      "bytes": 2930,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/tests/test_native_oracle_lab.py",
+      "git_blob_sha1": "ffbb86216355f084e97c299bb4a95c95bf8fda56",
+      "bytes": 1075,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/tests/test_paired.py",
+      "git_blob_sha1": "54660009c8873e8b8c80f57e49f84d01bad68d68",
+      "bytes": 2235,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/tests/test_streaming_plan.py",
+      "git_blob_sha1": "ca6890c592724355570321c7689fc78c95285f6b",
+      "bytes": 3143,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    }
+  ],
+  "excluded_summary": {
+    "generated historical raw evidence: retain through exact immutable run/receipt references, not fixture copies": 1681,
+    "third-party file-level admission required (not copied)": 26
+  }
+}

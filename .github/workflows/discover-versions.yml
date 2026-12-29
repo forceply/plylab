@@ -1,0 +1,26 @@
+name: Public version discovery (read-only proposals)
+on:
+  push:
+    branches: [feat/establish-ecosystem-correctness-foundation]
+    paths: ['scripts/discover_versions.py', '.github/workflows/discover-versions.yml']
+  schedule:
+    - cron: '29 4 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Observe released registry metadata only
+        run: python3 scripts/discover_versions.py --output "$RUNNER_TEMP/proposed-version-observations.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: proposed-version-observations
+          path: ${{ runner.temp }}/proposed-version-observations.json
+          retention-days: 30
+          if-no-files-found: error

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "repository": "forceply/chessdb",
+  "source_revision": "2a74b52f05875c183d76fad8fdcc6e0647fd59b0",
+  "repository_license_metadata": "MIT",
+  "visibility": "public",
+  "status": "candidate_inventory_not_admitted",
+  "method": "Public Git tree path metadata only; excluded restricted/private/proprietary research paths. File-level license and semantic scope must be reviewed before admission.",
+  "entries": [
+    {
+      "path": "crates/chessdb-conformance/tests/golden_annotation_query.rs",
+      "git_blob_sha1": "d9276d373fb469dd3b32f24ad2a3a21a733ceca6",
+      "bytes": 5543,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/chessdb-conformance/tests/independent_driver.rs",
+      "git_blob_sha1": "3a3a2afae8aff80c49cd78942eb7cdeda5e95185",
+      "bytes": 42610,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/chessdb-exec/tests/canonical_metadata.rs",
+      "git_blob_sha1": "89bb78f5ccbd44326d8ba214db728808fac6daa3",
+      "bytes": 4905,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/chessdb-exec/tests/ranked_page.rs",
+      "git_blob_sha1": "468cce8ecd8073e3bc8f587876ee1a348c25d255",
+      "bytes": 4604,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/chessdb-exec/tests/scid_metadata_contract.rs",
+      "git_blob_sha1": "3e882b0f7e4734ab2c3643fd47b3caf3cb2c31ce",
+      "bytes": 6378,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/chessdb-exec/tests/typed_extensions.rs",
+      "git_blob_sha1": "2d922bc4828352137899a4236088e81c53ccfc67",
+      "bytes": 7349,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/annotation_inventory_capability.rs",
+      "git_blob_sha1": "3932bc04dad52c5976854c945c4a66305144eb19",
+      "bytes": 3099,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/calendar_primitives.rs",
+      "git_blob_sha1": "ae3e6a7b4ebf17fc6cbdd6322c049814ce20fcde",
+      "bytes": 3733,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/checked_move_validation.rs",
+      "git_blob_sha1": "7e4b9e71027f39b29a6cb39cf33c1c29cb05bc6f",
+      "bytes": 6872,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/exact_position_bitboards.rs",
+      "git_blob_sha1": "4496601df7091e58cc1bbe647f71857828955e01",
+      "bytes": 5521,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/header_demand.rs",
+      "git_blob_sha1": "9ca4a4b7248556201784ac92627bd295d00f4a12",
+      "bytes": 5211,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/independent_profiles.rs",
+      "git_blob_sha1": "be97fbc945589e6811fab999e9e7343099e96be6",
+      "bytes": 7029,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/metadata_contract.rs",
+      "git_blob_sha1": "f98ae0736d223a74fef195220ca09af0f65d7be7",
+      "bytes": 3625,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/native_sort_keys.rs",
+      "git_blob_sha1": "14b79eba0ed4f986f87e0a2ed1f8353a90bef662",
+      "bytes": 4604,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/rating_coverage.rs",
+      "git_blob_sha1": "afa1327ae7ebb8805d7931dbacd7ce2196fd3699",
+      "bytes": 4177,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/scid_metadata_contract.rs",
+      "git_blob_sha1": "e933e312a8e1eb26622a75c8e4f372f695d2c831",
+      "bytes": 6404,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/transfer_errors.rs",
+      "git_blob_sha1": "4cc8e32b85cd7598f03895ca554aa7d4a8cbdeb8",
+      "bytes": 5157,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    }
+  ],
+  "excluded_summary": {}
+}

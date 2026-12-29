@@ -25,3 +25,33 @@ jobs:
       - name: Actual public registry artifact identity (no compatibility admission)
         if: github.event_name != 'pull_request'
         run: python3 scripts/verify_manifest.py manifests/registry-observed-2026-12-29.json --registry
+      - name: Fixture and cohort negative checks
+        run: |
+          python3 -m unittest discover -s tests -v
+          python3 scripts/verify_manifest.py manifests/cohorts/previous-plybyte-030-native-pgn-032.json
+          python3 scripts/verify_cohort_lock.py manifests/cohorts/previous-plybyte-030-native-pgn-032.json consumers/previous-native/Cargo.lock
+          python3 scripts/corpus.py scale-10m
+  previous-native-smoke:
+    name: Previous published native subset (one exact independent case)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install 1.97.1 --profile minimal --component rustfmt --component clippy
+      - name: Installed registry packages, typed import/query/export and independent oracle
+        run: scripts/run_previous_smoke.sh "$RUNNER_TEMP/previous-smoke"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: previous-native-smoke-receipt
+          path: |
+            ${{ runner.temp }}/previous-smoke/receipt.json
+            ${{ runner.temp }}/previous-smoke/failure.json
+            ${{ runner.temp }}/previous-smoke/native.json
+            ${{ runner.temp }}/previous-smoke/independent.json
+            ${{ runner.temp }}/previous-smoke/lock-identity.json
+            ${{ runner.temp }}/previous-smoke/export.pgn
+            ${{ runner.temp }}/previous-smoke/SHA256SUMS
+          if-no-files-found: warn

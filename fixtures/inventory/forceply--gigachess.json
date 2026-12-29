@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "repository": "forceply/gigachess",
+  "source_revision": "36fe8d89393954511236ece432619eadbf7f4e90",
+  "repository_license_metadata": "MIT",
+  "visibility": "public",
+  "status": "candidate_inventory_not_admitted",
+  "method": "Public Git tree path metadata only; excluded restricted/private/proprietary research paths. File-level license and semantic scope must be reviewed before admission.",
+  "entries": [
+    {
+      "path": "tests/adapter-reversed-streaming.mjs",
+      "git_blob_sha1": "8d23ed65c94384780ed976a2e5f39325b9a3a0a1",
+      "bytes": 4084,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/adapter-square-set-low-level.mjs",
+      "git_blob_sha1": "d52a7c04e6c9a92b4d25c334575a5e7d352ff723",
+      "bytes": 3828,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/adapter-square-set-size.mjs",
+      "git_blob_sha1": "e355bea5e84dd9ae0082c01fa08f1f5947897ead",
+      "bytes": 651,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/attacked-squares.mjs",
+      "git_blob_sha1": "08a5a75316c8a7c2ed092326df3ada3656ac1d36",
+      "bytes": 1290,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/board96-960.mjs",
+      "git_blob_sha1": "3ef9d68c876a594517c906b9fca65a5792b3a281",
+      "bytes": 5614,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/board96-native.mjs",
+      "git_blob_sha1": "21e7351216c1878afa15ce694c99ca7a4ce48869",
+      "bytes": 7541,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/castling.mjs",
+      "git_blob_sha1": "b7843b6a5e7e7e2a5f3be86e29850883bd546e7a",
+      "bytes": 6468,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/checked-replay.mjs",
+      "git_blob_sha1": "888ff6efaf053fecc1b1e09b02ca5cc9fe1cfae6",
+      "bytes": 3449,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/chessjs-board96.mjs",
+      "git_blob_sha1": "bd1e6568e2d0144f387f78b1ea76af5c04cd8130",
+      "bytes": 1745,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/chessjs-fen-history-ownership.mjs",
+      "git_blob_sha1": "894bf54cef77eb8068f80a9ae9882ef40e8ff5de",
+      "bytes": 3640,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/chessjs-parity.mjs",
+      "git_blob_sha1": "70698afb5758b92f1f90e5ba8d93185deb7ba236",
+      "bytes": 8318,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/chessops-board96.mjs",
+      "git_blob_sha1": "657458bdbb6f8c173448c18fd26cd2ccabb268ba",
+      "bytes": 3639,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/chesstree-glyphs.mjs",
+      "git_blob_sha1": "173e1c2296a9d596b6fb1c13e2106559335efb8a",
+      "bytes": 3561,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/chesstree-parity.mjs",
+      "git_blob_sha1": "4ed17f54ac4ac793fecb2c704b0187d050c0e832",
+      "bytes": 13145,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/cold-node-entrypoints.mjs",
+      "git_blob_sha1": "67bdc7db9e89c1266e242a1297c04f3129cf9b9d",
+      "bytes": 2218,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/cold-readonly-attackers.mjs",
+      "git_blob_sha1": "f324b7087ac87b31d684e2bc55cf67693ebad9a5",
+      "bytes": 1711,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/compact-960-all.mjs",
+      "git_blob_sha1": "d048d09a01f5535ebfc3aa60e8d484be451977eb",
+      "bytes": 2862,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/compact-replay-production.mjs",
+      "git_blob_sha1": "a376fbf17d6176e274dc4d13012ada242a703e34",
+      "bytes": 7005,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/compact-replay.mjs",
+      "git_blob_sha1": "976f93cefcb0f83a02e3c2c88c95ee2bd379ea9c",
+      "bytes": 2943,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/compat-adapter-mutation.mjs",
+      "git_blob_sha1": "ad1c3760b95387c4d69e9ce6a7e6771294a22fb9",
+      "bytes": 5216,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/compat-chessops.mjs",
+      "git_blob_sha1": "f9702deaccba4263f2a71b151e92da5f2129dccd",
+      "bytes": 10349,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/data/board96-v1.tsv",
+      "git_blob_sha1": "e86fd4509628f6e374012c924a416760ed211516",
+      "bytes": 9650,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/data/explicit-variant-v1.tsv",
+      "git_blob_sha1": "e1aa542601b311d4a1de8f558aeaa9eca05bbf46",
+      "bytes": 840,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/data/move-event-v1.tsv",
+      "git_blob_sha1": "85775d9880c010cc9a0f27bd6dc29a1e2a0814d0",
+      "bytes": 795,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/data/moves2-v1.tsv",
+      "git_blob_sha1": "d166906e1cf157ceae60c806e0b7c9d53119bda4",
+      "bytes": 207,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/data/native-geometry-see-v1.tsv",
+      "git_blob_sha1": "3e82774c0572c33623ef43ebede4bf4edce70e6a",
+      "bytes": 510,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/data/native-geometry-v1.tsv",
+      "git_blob_sha1": "527f484acd73d7540ed3dfbfa09ef777f24674a8",
+      "bytes": 589,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/data/pawn-list-order-v1.json",
+      "git_blob_sha1": "1b83c2cbf82e59c6ef0115318c2de39245b949ad",
+      "bytes": 84703,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/data/perft-specialized-v1.json",
+      "git_blob_sha1": "ea9de3e13ed1198fd6128b014004a337a1d489c0",
+      "bytes": 3105,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/data/position-keys-v1.tsv",
+      "git_blob_sha1": "e7524270cad8082c92920dad481c1aec0f9338a4",
+      "bytes": 1034,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/data/replay-state-v1.tsv",
+      "git_blob_sha1": "18b7f687780b33d767802105a8768ed4bd69fe35",
+      "bytes": 3226,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/explicit-variant.mjs",
+      "git_blob_sha1": "3910faa6de2233b57b3c174781c41d9d1eea12ac",
+      "bytes": 3209,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/final-movetext-oracle.mjs",
+      "git_blob_sha1": "7cff8983098b63499c9a60d849b53cf3f0b1ef9a",
+      "bytes": 2141,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/final-shared-boundaries.mjs",
+      "git_blob_sha1": "98bd92a9c3387049ac1d39313dbec090975b7845",
+      "bytes": 6337,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/fused-san-replay.mjs",
+      "git_blob_sha1": "0224ea36f1ebf806e2dd89bb32253fb7f73b3b06",
+      "bytes": 2049,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/fuzz-differential.mjs",
+      "git_blob_sha1": "a454a8c1bfe56e434ba73a27d0438b3b9aec5baf",
+      "bytes": 5424,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/initial-template-ownership.mjs",
+      "git_blob_sha1": "aba446a558177b97903a60b880b098d0076cc35d",
+      "bytes": 1621,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/installed-080-declarations.mts",
+      "git_blob_sha1": "07dbc28050ef52872ef6c67e70261dd488252db7",
+      "bytes": 1094,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/magic-high32-exact.mjs",
+      "git_blob_sha1": "986862d3a215a29e02ef76b26acaf46524c08875",
+      "bytes": 836,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/maintenance-regression.mjs",
+      "git_blob_sha1": "06c561940414b167d3f654e3ce1d06b4ffd86096",
+      "bytes": 9989,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/move-list-ownership.mjs",
+      "git_blob_sha1": "dfd2b28f918a6ca59b4f0ae97b32aeaa3348ed25",
+      "bytes": 1208,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/moves2-boundaries.mjs",
+      "git_blob_sha1": "aa85efc07dc7168090e958c10b36a49c5d11e320",
+      "bytes": 1655,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/moves2-v1.tsv",
+      "git_blob_sha1": "d166906e1cf157ceae60c806e0b7c9d53119bda4",
+      "bytes": 207,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/movetext-oracle.rs",
+      "git_blob_sha1": "3cb5ee16e91ca91d8b152bf2cebc0fb913bbcfc7",
+      "bytes": 575,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/native-board.mjs",
+      "git_blob_sha1": "e6b7d1fbe38454ba6adeaa1fa42f84e412ab0e43",
+      "bytes": 4911,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/native-destination-projection.mjs",
+      "git_blob_sha1": "d6d8de1aab899b76e6c116ea07d25c73a300946a",
+      "bytes": 1853,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/native-existence-verbose.mjs",
+      "git_blob_sha1": "fe7d889de51dff20a88580ae2405406477a05806",
+      "bytes": 2866,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/native-owned-state.mjs",
+      "git_blob_sha1": "1be5fa83ca568f40d492810130113142a77050f3",
+      "bytes": 4574,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/native-primitives.mjs",
+      "git_blob_sha1": "90400755378ead0cd90bc9b4add700c65e4f50bf",
+      "bytes": 7190,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/native-san-list.mjs",
+      "git_blob_sha1": "686e2413af014335d6f7f0b98da5d2542d997a58",
+      "bytes": 1990,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/native-see.mjs",
+      "git_blob_sha1": "7c95edddf8097021f0de93bae62446a744bb6018",
+      "bytes": 5675,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/native-square-iteration.mjs",
+      "git_blob_sha1": "d7852584e61af11e289b8042f8087d97ab6f34b4",
+      "bytes": 1262,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/native-startup-san-fen.mjs",
+      "git_blob_sha1": "d59435edfa439d40edf404886cafbe54d2bcbb1a",
+      "bytes": 3004,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/null-move.mjs",
+      "git_blob_sha1": "52915c4b5834b9d2f7bb8ff54f97e2bd13b35001",
+      "bytes": 20619,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/owned-replay.mjs",
+      "git_blob_sha1": "c786f331231b848d60924d0db00fbddf12c0a7d2",
+      "bytes": 4521,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/packed-moves.mjs",
+      "git_blob_sha1": "b4c36edab1bc5b6397fc80159af4c0bddcd9682c",
+      "bytes": 6655,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/parity.mjs",
+      "git_blob_sha1": "64c5e87198e917aab597905e5b04774af39e32e6",
+      "bytes": 12004,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/pawn-list-order.mjs",
+      "git_blob_sha1": "7b0fa4554a2d81aa8eff1363815be6c0bb4c104a",
+      "bytes": 714,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/perft-compact-differential.mjs",
+      "git_blob_sha1": "83741d33346ddeb368fe0f7803a12e6067695a7d",
+      "bytes": 2155,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/perft-leaf-random.mjs",
+      "git_blob_sha1": "77f1e036f42d3014facae05893d3e1e7a90f787f",
+      "bytes": 1068,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/perft-specialized-parity.mjs",
+      "git_blob_sha1": "5b47559d5f740635ec727c72d03fc780622ddeaf",
+      "bytes": 1772,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/perft.mjs",
+      "git_blob_sha1": "fcd97e919836a05e2d26c6ce13c134ef587ef7ef",
+      "bytes": 1879,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/pgn-incremental.mjs",
+      "git_blob_sha1": "8b382a57ecce05e1380c3f427a9f40752e74c39a",
+      "bytes": 2235,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/position-keys-v1.tsv",
+      "git_blob_sha1": "e7524270cad8082c92920dad481c1aec0f9338a4",
+      "bytes": 1034,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/prepared-replay.mjs",
+      "git_blob_sha1": "b5b5b8f25a2de327f62dfd153a21f5f025e5733c",
+      "bytes": 3228,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/projected-replay.mjs",
+      "git_blob_sha1": "10f0cbe81d3ee744d1b0d32ba922e8fe1039eb1e",
+      "bytes": 2827,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/purity.mjs",
+      "git_blob_sha1": "e851f7c583b6e6d78b3bd5fe72abb2553126cbb5",
+      "bytes": 6026,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/rust-review-boundaries.mjs",
+      "git_blob_sha1": "763ade47106423db3133702b3009f41706a6e685",
+      "bytes": 2455,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/san-ambiguity.mjs",
+      "git_blob_sha1": "ef46dcb2d22b3f9d0f42b63a909001c07716ea07",
+      "bytes": 10323,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/san-origin-parity.mjs",
+      "git_blob_sha1": "bf2a76493d914dbeda975507634034f95e323142",
+      "bytes": 2046,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/san-token-grammar.mjs",
+      "git_blob_sha1": "6be1336d31271e29665209515e88af52df4bffc7",
+      "bytes": 3586,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/split32-exhaustive.mjs",
+      "git_blob_sha1": "540da111a5ba7d1b6af27c9d97519ced9fdd5f59",
+      "bytes": 1137,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/standard-movegen-differential.mjs",
+      "git_blob_sha1": "46e9d7ba53ee24b720902bb7efcc56af8205a0d4",
+      "bytes": 2541,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/strict-notation-boundaries.mjs",
+      "git_blob_sha1": "3f9e825bcb216f270fe2a45d4c9e920af92a0838",
+      "bytes": 2644,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/trusted-endpoint.mjs",
+      "git_blob_sha1": "fd4ab85ab4548c109b07fca0ae4221523fc9a98e",
+      "bytes": 2134,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/variant-chessops.mjs",
+      "git_blob_sha1": "498d8789b389345e701370997663109a801f5168",
+      "bytes": 1321,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/variant-import.mjs",
+      "git_blob_sha1": "172d5e555d2fd91081b68751cdbe93fc8978f9f7",
+      "bytes": 1210,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/zero-copy-moves.mjs",
+      "git_blob_sha1": "260548f3cf667b3d4e4af35533be1f6d73827aaf",
+      "bytes": 2726,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/zobrist-parity.mjs",
+      "git_blob_sha1": "fb77828c735808b5547d8bb00fab3022a249c82d",
+      "bytes": 7456,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    }
+  ],
+  "excluded_summary": {}
+}

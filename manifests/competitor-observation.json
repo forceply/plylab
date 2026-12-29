@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "status": "discovery_only_not_qualification",
+  "observed_date": "2026-12-29",
+  "watch": [
+    {"ecosystem":"rust","name":"pgn-reader","version":"0.30.0","contract":"streaming visitor (separate GPL public API adapter); legal replay only combined with compatible Shakmaty"},
+    {"ecosystem":"rust","name":"shakmaty","version":"0.31.0","contract":"legal chess rules; separate GPL public API adapter"},
+    {"ecosystem":"rust","name":"bragd-gamefiles","version":"0.3.3","contract":"format reader; no legal validation equivalence inferred"},
+    {"ecosystem":"rust","name":"rschess","version":"2.0.5","contract":"high-level board/game; equivalent output and lawful API harness required"},
+    {"ecosystem":"npm","name":"chessops","version":null,"contract":"legal/PGN public API; exact version and license/contract required separately"},
+    {"ecosystem":"npm","name":"chess.js","version":null,"contract":"legal chess rules/PGN overlap only"},
+    {"ecosystem":"npm","name":"chessground","version":null,"contract":"board UI, equivalent interaction/AT coverage cannot be inferred"}
+  ]
+}

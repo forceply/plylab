@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "repository": "forceply/scidvault",
+  "source_revision": "e2202d3b977e31dec757f5e3657885d091ba5c78",
+  "repository_license_metadata": "MIT",
+  "visibility": "public",
+  "status": "candidate_inventory_not_admitted",
+  "method": "Public Git tree path metadata only; excluded restricted/private/proprietary research paths. File-level license and semantic scope must be reviewed before admission.",
+  "entries": [
+    {
+      "path": "docs/benchmarks/README.md",
+      "git_blob_sha1": "8f281d1330655bb33d7718d3aa3ecae71ac46533",
+      "bytes": 8657,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "docs/benchmarks/corpus-rights.md",
+      "git_blob_sha1": "98fac67ef0cd7a33713b7a02b8a550d3b044c6ae",
+      "bytes": 5014,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "docs/benchmarks/folded-name-lookup.md",
+      "git_blob_sha1": "6507329f97bbc2b398579ee9ae5bb0da871c534f",
+      "bytes": 885,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/conformance/compare_logical_export.py",
+      "git_blob_sha1": "2aee942bb9a05eab90dda6d17468d4ccc22ea7d7",
+      "bytes": 3442,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/conformance/compare_opening.py",
+      "git_blob_sha1": "1a17b10cb0e5012361c5969802516559c34d2c4d",
+      "bytes": 3110,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/conformance/compare_pgn.py",
+      "git_blob_sha1": "8da40f5df0e8c3c191818e75aedc071d8c640103",
+      "bytes": 5707,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/conformance/compare_search.py",
+      "git_blob_sha1": "fbb63445d9b4b46841d21ccad15b23b8abd51666",
+      "bytes": 4392,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/conformance/compare_witnesses.py",
+      "git_blob_sha1": "a45ea11ea67f866b9becc3d907b68c2bb0dd815a",
+      "bytes": 3193,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/conformance/fixtures/annotated.pgn",
+      "git_blob_sha1": "e257819169d36e03d62c0ea242590e24d20e11d8",
+      "bytes": 1337,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/conformance/generate_rich.py",
+      "git_blob_sha1": "66ad0e4d0eecc53e8a8aa261fad08ab1832831be",
+      "bytes": 2704,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/conformance/hosted.sh",
+      "git_blob_sha1": "62a038d2311a558cc7572ffaf05f2ce57bce1e5d",
+      "bytes": 8896,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/conformance/logical_input.py",
+      "git_blob_sha1": "241ece93a70ed22bcaf73837ce3251839c20b6f7",
+      "bytes": 3660,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/conformance/oracle.tcl",
+      "git_blob_sha1": "1a81b6d23ed0cd2a794cbb007c9b18c4542b8a45",
+      "bytes": 2008,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/scid5/fixtures/geometry-48130628491/.gitattributes",
+      "git_blob_sha1": "b0873236e25617228e3b2ab7dfc124999685219e",
+      "bytes": 63,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/scid5/fixtures/geometry-48130628491/README.md",
+      "git_blob_sha1": "597dea3d966b23adc0fd99317977ca389fabd0a6",
+      "bytes": 582,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/scid5/fixtures/geometry-48130628491/geometry-input.pgn",
+      "git_blob_sha1": "bb3e19499c050f379885c1197f0162763934e790",
+      "bytes": 30468,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/scid5/fixtures/geometry-48130628491/geometry-oracle.pgn",
+      "git_blob_sha1": "c400ee1ae0ea8b128c4423de24b0012920326bb8",
+      "bytes": 29740,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/scid5/fixtures/geometry-48130628491/geometry-reader.log",
+      "git_blob_sha1": "09c278cf8a1cd67610ac592bb974bc4ae0c162ef",
+      "bytes": 39,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/scid5/fixtures/geometry-48130628491/geometry-source.sha256",
+      "git_blob_sha1": "d39ea603ac1f4ded0b53b59da305b96ab1c3c4fc",
+      "bytes": 237,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/scid5/fixtures/geometry-48130628491/geometry.sg5",
+      "git_blob_sha1": "19c5e462df2dff29afab4385de1ce66836b2946f",
+      "bytes": 10640,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/scid5/fixtures/geometry-48130628491/geometry.si5",
+      "git_blob_sha1": "b03f3a9aeb53454476c222f3f89ad93a2036a351",
+      "bytes": 6272,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/scid5/fixtures/geometry-48130628491/geometry.sn5",
+      "git_blob_sha1": "bbc7fff9fdbe10cf64e24c759990b42b052f50f5",
+      "bytes": 44,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "scripts/tests/test_paired.py",
+      "git_blob_sha1": "54660009c8873e8b8c80f57e49f84d01bad68d68",
+      "bytes": 2235,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/public_driver_020.rs",
+      "git_blob_sha1": "9cf8e380085bcb342da5039d720c1fdd719fdbe5",
+      "bytes": 17686,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "tests/public_query_golden.rs",
+      "git_blob_sha1": "01f7b1d3ef7ebbc63176e6516a6bcdf906a9e64e",
+      "bytes": 21990,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    }
+  ],
+  "excluded_summary": {
+    "generated historical raw evidence: retain through exact immutable run/receipt references, not fixture copies": 283,
+    "third-party file-level admission required (not copied)": 3
+  }
+}

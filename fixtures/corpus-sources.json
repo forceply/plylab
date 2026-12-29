@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "license": "CC0-1.0",
+  "license_source": "https://database.lichess.org/",
+  "checksum_source": "https://database.lichess.org/standard/sha256sums.txt",
+  "review_date": "2026-12-29",
+  "selection": "lichess-standard-event-prefix-v1 (full source archive SHA verified; standardized Event record start; exact chronological first N distinct published records; full source count checked)",
+  "sources": [
+    {
+      "id": "lichess-2013-01",
+      "url": "https://database.lichess.org/standard/lichess_db_standard_rated_2013-01.pgn.zst",
+      "archive_sha256": "aa40b3671fa3cf1072eb182892cd90b0e1e003a4a5943492f64b77e7f3fd1635",
+      "source_games": 121332,
+      "archive_max_bytes": 60000000,
+      "tiers": [
+        {
+          "id": "smoke-25k",
+          "games": 25000,
+          "max_output_bytes": 50000000,
+          "expected_sha256": "faedd63d0ab81187c32216e5095e1d9f448fdd4af98931d76db8c7e2b3ad16ea",
+          "status": "observed-and-independent-legal-proof",
+          "derived_bytes": 19039121,
+          "legal_mainline_plies": 1658987,
+          "legal_record_proof_sha256": "8b46080b49c60d9fb58305a26b1807a3bbc49afdb596a78c481e871f5a0202c5",
+          "legal_proof_protocol": "https://github.com/forceply/pgnvault/tree/15d2e042b157fe07d04bad8e939d9878d07a5406/scripts/competitive-041"
+        },
+        {
+          "id": "routine-100k",
+          "games": 100000,
+          "max_output_bytes": 150000000,
+          "expected_sha256": "ff6a03c8e83a3727babc5064979edbee395502b14347f37922e97dbf62f42e3a",
+          "status": "prior-public-receipt",
+          "prior_receipt": "https://github.com/forceply/pgnvault/actions/runs/52572448450"
+        }
+      ]
+    },
+    {
+      "id": "lichess-2014-09",
+      "url": "https://database.lichess.org/standard/lichess_db_standard_rated_2014-09.pgn.zst",
+      "archive_sha256": "238085acf009cff4d3c31a2e3bfd4f5a544edd8b1b5dd247a974943c0168176b",
+      "source_games": 1000056,
+      "archive_max_bytes": 500000000,
+      "tiers": [
+        {
+          "id": "routine-1m",
+          "games": 1000000,
+          "max_output_bytes": 1500000000,
+          "expected_sha256": "b863999f07032466ad3e2c58145a4925199075e0a67e32a5df4eb343705d869f",
+          "status": "prior-public-receipt",
+          "prior_receipt": "https://github.com/forceply/pgnvault/actions/runs/52572448450"
+        }
+      ]
+    },
+    {
+      "id": "lichess-2017-01",
+      "url": "https://database.lichess.org/standard/lichess_db_standard_rated_2017-01.pgn.zst",
+      "archive_sha256": "d1236dcd954089aee162c7b0d82f51162f7c912882343d47b77ba5c0e05512f6",
+      "source_games": 10680708,
+      "archive_max_bytes": 3000000000,
+      "tiers": [
+        {
+          "id": "scale-10m",
+          "games": 10000000,
+          "max_output_bytes": 24000000000,
+          "expected_sha256": null,
+          "status": "planned-large-capacity-only"
+        }
+      ]
+    }
+  ]
+}

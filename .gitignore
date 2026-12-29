@@ -5,3 +5,5 @@ __pycache__/
 artifacts/
 .tmp/
 *.tmp
+
+*-path.tmp

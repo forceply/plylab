@@ -1,0 +1,720 @@
+{
+  "schema_version": 1,
+  "repository": "forceply/gigaboard",
+  "source_revision": "160139cb111115ebe6a9766cc2b8169aba7d271b",
+  "repository_license_metadata": "MIT",
+  "visibility": "public",
+  "status": "candidate_inventory_not_admitted",
+  "method": "Public Git tree path metadata only; excluded restricted/private/proprietary research paths. File-level license and semantic scope must be reviewed before admission.",
+  "entries": [
+    {
+      "path": "apps/benchmarks/audio.html",
+      "git_blob_sha1": "6b5e71101e92e7ec639b348fede0bd2fab8dc8ca",
+      "bytes": 324,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/animation-comparison.spec.ts",
+      "git_blob_sha1": "0e37e2df160365f81be745bdd5c7e43d6bd7cea3",
+      "bytes": 4193,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/commit-trace.spec.ts",
+      "git_blob_sha1": "073cf02eadc0a21c9cbc7294cd3169fc8205355b",
+      "bytes": 7119,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/controlled-positions.spec.ts",
+      "git_blob_sha1": "5c2012fe868c417e2a0d1db8122def431cf5091d",
+      "bytes": 3340,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/drag-continuous.spec.ts",
+      "git_blob_sha1": "a532245ce5f6a9bcccb2e9d370d6e3e45969a088",
+      "bytes": 3781,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/drag-trace.spec.ts",
+      "git_blob_sha1": "fb82f49f91ad8a40d7e74cc001a4fea66d3949e0",
+      "bytes": 8401,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/drag.spec.ts",
+      "git_blob_sha1": "aab7f2ec95634ec945dafd42d3f3bb53821183e8",
+      "bytes": 4733,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/grid-isolated.spec.ts",
+      "git_blob_sha1": "83e0f7e09fd66aecf7739c4aeb449e104a348b68",
+      "bytes": 3387,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/grid.spec.ts",
+      "git_blob_sha1": "5304a049b5c42ffd9a8413753491a1e0783e4f32",
+      "bytes": 6876,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/heap-growth.spec.ts",
+      "git_blob_sha1": "38eb7564278100bd8ddb08e4680529ec7e55c171",
+      "bytes": 6155,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/inp.spec.ts",
+      "git_blob_sha1": "06480f6c9dc59b621f571d200b0a6bd18251763d",
+      "bytes": 6441,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/lib.ts",
+      "git_blob_sha1": "fc1c8f4193159075ba7c31ed4a6143f28e7d2ab6",
+      "bytes": 3694,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/lifecycle.spec.ts",
+      "git_blob_sha1": "aadc40a86bea2ae30b69c3a711204d6cbd7e1480",
+      "bytes": 3225,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/mount.spec.ts",
+      "git_blob_sha1": "dd286795f5ac844fe02559f86cbda0ea63520351",
+      "bytes": 1351,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/move.spec.ts",
+      "git_blob_sha1": "f7b031c4ee744bfb308301fe4dffcb9e4178f473",
+      "bytes": 5305,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/multi-board.spec.ts",
+      "git_blob_sha1": "e42a1eb5d999b0e7c3b4ce6b5dd4fbbf57911b5b",
+      "bytes": 3783,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/mutation-audit.spec.ts",
+      "git_blob_sha1": "7fa7ece0096837c8c594479f7bae160fe0a18220",
+      "bytes": 5824,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/tours.ts",
+      "git_blob_sha1": "1bc421d27528092a11c1a0e58944ca62065dd45c",
+      "bytes": 1814,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/playwright/verified-moves.spec.ts",
+      "git_blob_sha1": "b82c17aaab7415a224b99e3dd8e79b227060bf54",
+      "bytes": 4597,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/bench/render-budget.bench.tsx",
+      "git_blob_sha1": "38f2bab7fe874a913c77d60c93309dbcb55f2fad",
+      "bytes": 7765,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/cg.html",
+      "git_blob_sha1": "44007528da0b324b458e8ed2d0cf9ac8ce516df7",
+      "bytes": 323,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/controlled.html",
+      "git_blob_sha1": "2d306c0238de23e0ded801b5cdf631a6e97309d1",
+      "bytes": 262,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/README.md",
+      "git_blob_sha1": "86990e6d70608a065e9dfb156072b862ca1ccb4d",
+      "bytes": 9467,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/accessibility.spec.ts",
+      "git_blob_sha1": "ae7b27ee9919e3b6974de6f889a9a9db8a470903",
+      "bytes": 1678,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/compare.mjs",
+      "git_blob_sha1": "cbf0a58cb8c9cf9ce54042b8e61e12c9abbf6395",
+      "bytes": 4393,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/confirmed-sound.spec.ts",
+      "git_blob_sha1": "796e3cef5562931617c793c39bea780e0e27643e",
+      "bytes": 6634,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/edge-cases.spec.ts",
+      "git_blob_sha1": "1a7f2cc134173f691c491d987181bfe3cbe85640",
+      "bytes": 2712,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/harness.ts",
+      "git_blob_sha1": "fb163981004f02e15c217ddd1b10239a58036bfa",
+      "bytes": 4158,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/helpers.ts",
+      "git_blob_sha1": "35efbe336a47ed029d79c19be1a5703c551c0585",
+      "bytes": 3105,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/interaction.spec.ts",
+      "git_blob_sha1": "aa99b6b9ffb115caaaf772ffe58621da520bb97a",
+      "bytes": 5323,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/macos-pointer.spec.ts",
+      "git_blob_sha1": "69570d1195b4a4b766ac1485a1e72e498027ea32",
+      "bytes": 10699,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/optimize.spec.ts",
+      "git_blob_sha1": "6fb8493e30b394ac575b7acb2b49e32ee84b24f4",
+      "bytes": 8610,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/pixels.ts",
+      "git_blob_sha1": "18dcc68c41b62a6557a028b77478d8c97a6323fc",
+      "bytes": 3629,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/puzzle.spec.ts",
+      "git_blob_sha1": "5f4fcd01f22da13281f20341ed1aaa87134a508f",
+      "bytes": 3148,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/readonly-highlights.spec.ts",
+      "git_blob_sha1": "b3ee4b31c67647e06f126cb174fee429b7e92cb7",
+      "bytes": 1268,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/reporter.ts",
+      "git_blob_sha1": "657551e0aaff32d2c9ea9ce6f46af6e53004af36",
+      "bytes": 4703,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/responsive-pipeline.spec.ts",
+      "git_blob_sha1": "9d31662cca894b1c6a5264d74e0faea2abeff578",
+      "bytes": 4921,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/stress.spec.ts",
+      "git_blob_sha1": "ff52dbe51e6d7295f0eee2f9748777e3343e2e3d",
+      "bytes": 1167,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/summarize-optimization.mjs",
+      "git_blob_sha1": "2fc15f64218b5fabe25c066359b24556b6efbade",
+      "bytes": 5284,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/summarize-pointer.mjs",
+      "git_blob_sha1": "1db14734d153662f1d989b5a1f2078cce7569c62",
+      "bytes": 3093,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/thresholds.spec.ts",
+      "git_blob_sha1": "d3ddf4abaa70893355114935f242d11cc235fb0b",
+      "bytes": 897,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/tracking.spec.ts",
+      "git_blob_sha1": "251207d5a02845890ff2c3e7d912b33a66cb3c1d",
+      "bytes": 2253,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/twopx-validation.spec.ts",
+      "git_blob_sha1": "08f98d7636ad9953af1e3bab35c77e550b74abd8",
+      "bytes": 7227,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/feel/variants.spec.ts",
+      "git_blob_sha1": "d924c53a51cf975bd2d8b31b8ab2833462940ecb",
+      "bytes": 4569,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/index.html",
+      "git_blob_sha1": "6e8e607e1b7656b6ae877ed4cd5e8a9dd3c959de",
+      "bytes": 316,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/package.json",
+      "git_blob_sha1": "32f95b29d64de6e840cbd5cbe73cea1a2b91f597",
+      "bytes": 1819,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/playwright.config.ts",
+      "git_blob_sha1": "b440bd5803c17811fb231dccd677a11857ca7da1",
+      "bytes": 2335,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/playwright.feel.config.ts",
+      "git_blob_sha1": "cc1fce7ddd1ea7614a42e7565c0fb39c4e856171",
+      "bytes": 980,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/rcb.html",
+      "git_blob_sha1": "7f9f623f1d5e82f594b759d676e60323cdac3523",
+      "bytes": 319,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/scripts/bench-core.mjs",
+      "git_blob_sha1": "68431f18cb0af5638d7e0f1bc5e45bf11f184dd8",
+      "bytes": 7598,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/scripts/bench-model.mjs",
+      "git_blob_sha1": "306768e94b7b4ad65f663ec06e18c0eb44c5c369",
+      "bytes": 5748,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/scripts/bench-native.mjs",
+      "git_blob_sha1": "e43bae8b05057fa4ef7e847170b72cca789225b1",
+      "bytes": 9556,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/scripts/summarize-competitive.mjs",
+      "git_blob_sha1": "c24468de33e35c876f517ab5e6258685655c1ac5",
+      "bytes": 6423,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/scripts/summarize-paired.mjs",
+      "git_blob_sha1": "42c0b997ba98793afcbecb8c23438cc7fd259144",
+      "bytes": 3479,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/src/app.tsx",
+      "git_blob_sha1": "d8ccb254d4be295d28d86a8c7fb7b383bfd5c724",
+      "bytes": 6733,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/src/audio-main.tsx",
+      "git_blob_sha1": "4a3eff9ef4b96eb40eafde0ed13f4c6799f761cb",
+      "bytes": 6547,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/src/cg-app.tsx",
+      "git_blob_sha1": "4cea92c5d0ff9c83ce4bda33c1eedfca3ec8c244",
+      "bytes": 6345,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/src/cg-main.tsx",
+      "git_blob_sha1": "b97e95e1258837b9a13544ed301e71d77cfec00a",
+      "bytes": 500,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/src/controlled.tsx",
+      "git_blob_sha1": "dca5cef89b47ed96c32436fe765efc188ecccc87",
+      "bytes": 11342,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/src/grid-cg.tsx",
+      "git_blob_sha1": "21b59d6c3cf13c53478b78d15b06ab3f392c87ac",
+      "bytes": 3115,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/src/grid-ours.tsx",
+      "git_blob_sha1": "bd764d0aa2e616e51f1bfcadfe8b2fe8bded7843",
+      "bytes": 5288,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/src/grid-rcb.tsx",
+      "git_blob_sha1": "34186b7359ae5191e48b210aca5ab7d164636333",
+      "bytes": 1865,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/src/harness/bench-harness.ts",
+      "git_blob_sha1": "3289c62f2cf1a8e6017ff6f7d95576f9291e54d0",
+      "bytes": 22357,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/src/main.tsx",
+      "git_blob_sha1": "c799d3dd817f27ac1bddddaaacbafed3f1f8572b",
+      "bytes": 627,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/src/rcb-app.tsx",
+      "git_blob_sha1": "4b207fb43964b18517eb8b3390840fdd8ab7d824",
+      "bytes": 4449,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/src/rcb-main.tsx",
+      "git_blob_sha1": "5bca141e4eea3f9bb17aba1bc0feac54f50dc3de",
+      "bytes": 507,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/tsconfig.json",
+      "git_blob_sha1": "afcea29c61044a3d57f1b1487d0b482964cfbcdb",
+      "bytes": 520,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/vite.config.ts",
+      "git_blob_sha1": "e5bcc3f975a441a8bc68e1da0ef61bdd018871a7",
+      "bytes": 2166,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/benchmarks/vitest.bench.config.ts",
+      "git_blob_sha1": "6565ab93ba8a78a8ec83da6de31e499edea91a22",
+      "bytes": 2216,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "apps/docs/tests/smoke.spec.ts",
+      "git_blob_sha1": "2c3f14a42fb7b4b191df1f6416670cb38d63132f",
+      "bytes": 928,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/animation.test.tsx",
+      "git_blob_sha1": "d048c9fd8171e4a488cf5ff19a2adf9a79d9efeb",
+      "bytes": 11848,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/arrows.test.tsx",
+      "git_blob_sha1": "47ed6fcb8136c26d8a211c717627b7bdd07eb886",
+      "bytes": 12227,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/board-editor.test.tsx",
+      "git_blob_sha1": "80a3f99d5b66d67fac22612cd2f537a336c0f1bd",
+      "bytes": 10940,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/chessboard.test.tsx",
+      "git_blob_sha1": "6d9fcb368574096902d667805c766d59f6a9fde0",
+      "bytes": 9457,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/controlled-analysis.test.tsx",
+      "git_blob_sha1": "9736e065547ee1078e9a48b62b74754b449171ec",
+      "bytes": 8608,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/controlled-capture-sound.test.tsx",
+      "git_blob_sha1": "83816168d2063d6513fae3904a78048d6a3cf582",
+      "bytes": 7175,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/controlled-feedback.test.ts",
+      "git_blob_sha1": "de7620e91fc77a3c28161fa6aac0119653894bdd",
+      "bytes": 2024,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/adapter-board-read.test.ts",
+      "git_blob_sha1": "b80d3c283dc423030cd40e3e3755216b72c38fdd",
+      "bytes": 1475,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/adapters/gigachess.test.ts",
+      "git_blob_sha1": "9f4d0beb5518ae47223232355cbb522c4bdcb8f7",
+      "bytes": 15258,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/animation-planner.test.ts",
+      "git_blob_sha1": "382dea661566bdf6ba0ded8e803dbe1fc2505b54",
+      "bytes": 7680,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/arrow-model.test.ts",
+      "git_blob_sha1": "23c0509505d3b1c7564a206c17d2c38e66573070",
+      "bytes": 9294,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/board-model.test.ts",
+      "git_blob_sha1": "2ebaca2c7df4b23aa03cc22e62c73d4eeddd614b",
+      "bytes": 20995,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/differential/vs-gigachess.test.ts",
+      "git_blob_sha1": "d16b3cb15ca1321dc68981c5dcd68a6cf85eda85",
+      "bytes": 4382,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/drag-controller.test.ts",
+      "git_blob_sha1": "f326938066af750def03cec36808d7178bb500ed",
+      "bytes": 4465,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/legal-move-index.test.ts",
+      "git_blob_sha1": "f382ebaec5095c6ec61b407946d0e514a55f8c13",
+      "bytes": 3189,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/native-interchange.test.ts",
+      "git_blob_sha1": "9aee7ffd5b0830e107c08620582a537e62e1d8de",
+      "bytes": 11701,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/null-move.test.ts",
+      "git_blob_sha1": "20bb02608a8d4d0470f1afa7322975dfcc768c9b",
+      "bytes": 20707,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/premove-buffer.test.ts",
+      "git_blob_sha1": "ca955f2a5aba121da001e7ad0cc117b1f0c5fb99",
+      "bytes": 1801,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/subscribe-store.test.ts",
+      "git_blob_sha1": "37a0200031d3aecb16121033890ae0bebbd9374e",
+      "bytes": 7001,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/core/types.test.ts",
+      "git_blob_sha1": "0108ac63bac252b187e821a9462055c5da16ca6d",
+      "bytes": 2554,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/cursor.test.tsx",
+      "git_blob_sha1": "29890c97c49f4024a7b0c4ca9dfb574304d66e73",
+      "bytes": 4065,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/drag.test.tsx",
+      "git_blob_sha1": "5af340cdd48758e58d01e973332221bc7ea833bd",
+      "bytes": 12594,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/drawable.test.tsx",
+      "git_blob_sha1": "fda275dbbd75a29bc34cd29cf03328ed4a0c479b",
+      "bytes": 7712,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/geometry.test.tsx",
+      "git_blob_sha1": "0095152674faba95f47036b3dbf29ab1fb7cc82f",
+      "bytes": 3160,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/helpers.tsx",
+      "git_blob_sha1": "3ef2917625f68743c2c7b2f01c3ded276cd1a04e",
+      "bytes": 4057,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/highlights.test.tsx",
+      "git_blob_sha1": "700b4b77f804cebbd3e476d53407e44446383b5c",
+      "bytes": 4757,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/hooks.test.tsx",
+      "git_blob_sha1": "33de73747e09e2764413fdfc0461d07f854d3434",
+      "bytes": 5206,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/illegal-move-feedback.test.tsx",
+      "git_blob_sha1": "1dff2a2f089499e3775419195d26010870fa9419",
+      "bytes": 5007,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/integrated-arrows.test.tsx",
+      "git_blob_sha1": "ae9d2d1f32a74a388937e488a31a197a406f582c",
+      "bytes": 9174,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/interaction-hardening.test.tsx",
+      "git_blob_sha1": "00415104e0de39dc0521a128890962dc3ef5735d",
+      "bytes": 6310,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/keyboard.test.tsx",
+      "git_blob_sha1": "8b110c8bceec38a0c4396c03edc22662e8b6ee41",
+      "bytes": 4903,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/live-region.test.tsx",
+      "git_blob_sha1": "e3dde424df0abeeae1a155fe641fe37d0e54b092",
+      "bytes": 2853,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/move-feedback.test.ts",
+      "git_blob_sha1": "873c0a3722dcea3d70c62533ca4396dbc5e6ca20",
+      "bytes": 2475,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/move-haptics.test.tsx",
+      "git_blob_sha1": "cb7e3d6e750af64d17c61939a22e9085887a09fa",
+      "bytes": 2656,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/move-sound.test.tsx",
+      "git_blob_sha1": "20170ab9445f25d562608211804e4a846b951f0d",
+      "bytes": 9591,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/native-controlled.test.tsx",
+      "git_blob_sha1": "0e7e9b9e3e638187e9ade757464c8eb76eda06ad",
+      "bytes": 10035,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/null-move-ui.test.tsx",
+      "git_blob_sha1": "a5c1570f2271da32e1cf9e102ac93e032d68725e",
+      "bytes": 8629,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/pieces-smoke.test.tsx",
+      "git_blob_sha1": "b8890e7db554bb56f35143761a8275822562f303",
+      "bytes": 4683,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/premove.test.tsx",
+      "git_blob_sha1": "dc78c6b2e78a764dc9f4bc2fe2d3e1c087d3ae68",
+      "bytes": 4270,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/promotion.test.tsx",
+      "git_blob_sha1": "457d645bc1f730b6b4636edba0dd7a5766e3429b",
+      "bytes": 8352,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/render-budget.test.tsx",
+      "git_blob_sha1": "b1d181771708115215c0095e97214d736734d6b3",
+      "bytes": 8173,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/server.test.tsx",
+      "git_blob_sha1": "bcad861642ba07fa7542e04135a2fb018a0361b5",
+      "bytes": 4960,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/setup.ts",
+      "git_blob_sha1": "2c892d74e2b4320eb7c5919bb7bea15d46fdfeb5",
+      "bytes": 256,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/square-label.test.tsx",
+      "git_blob_sha1": "918f221ef34ef1242b71fdbf4f7558780670a78f",
+      "bytes": 2437,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/square-textures.test.tsx",
+      "git_blob_sha1": "6ad06ad9a7271aab0e6becf6edbcaf8a631b4985",
+      "bytes": 5867,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/themes-smoke.test.ts",
+      "git_blob_sha1": "676ade6f7a6843cb6d0cb33bab1787a0ce48ec74",
+      "bytes": 1622,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/themes.test.ts",
+      "git_blob_sha1": "a9199299b27838eff085b26156bf35a2114c731d",
+      "bytes": 6271,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "packages/react/test/view-only.test.tsx",
+      "git_blob_sha1": "1378b1f96a4daf80bec66ccd82740438b6dd6fd1",
+      "bytes": 4419,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    }
+  ],
+  "excluded_summary": {}
+}

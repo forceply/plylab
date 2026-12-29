@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "repository": "itshak/cbvault",
+  "source_revision": "08fa0cf8f1d7eaada9ae72ccc33d017c790daeac",
+  "repository_license_metadata": "MIT",
+  "visibility": "public",
+  "status": "candidate_inventory_not_admitted",
+  "method": "Public Git tree path metadata only; excluded restricted/private/proprietary research paths. File-level license and semantic scope must be reviewed before admission.",
+  "entries": [
+    {
+      "path": "benchmarks/baseline.json",
+      "git_blob_sha1": "faa04d9b5f5a63b10e8af9fa8e869e1e376af8e1",
+      "bytes": 45127,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-chess/tests/board96.rs",
+      "git_blob_sha1": "722400987e9fbe2f387a9218795ce3f488b9377b",
+      "bytes": 1307,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-chess/tests/chess960.rs",
+      "git_blob_sha1": "91799e668caa9c8f4787ed7ee210813df088b873",
+      "bytes": 5530,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-chess/tests/classic_decode.rs",
+      "git_blob_sha1": "ed70595fa8132aedccb5f4c1ea1a06afb86b49d3",
+      "bytes": 15438,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-chess/tests/keys.rs",
+      "git_blob_sha1": "2097ff55e891705379e6fb271e0f073ab5e4fc9f",
+      "bytes": 2785,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-chess/tests/mainline_cache_policy.rs",
+      "git_blob_sha1": "51182c5a1e2200f3e31d04e5cd833e49e3efe9e8",
+      "bytes": 3719,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-chess/tests/real_games.rs",
+      "git_blob_sha1": "e829e4216c6aeb0bf72c0a1d0ce80dfd7bdf8ad8",
+      "bytes": 4442,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-chess/tests/twocbh_decode.rs",
+      "git_blob_sha1": "d04e1a7da842ece6040cb3fad76453d59433e8e7",
+      "bytes": 10926,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-cli/tests/cli_classic_name_tail.rs",
+      "git_blob_sha1": "5cb69a0d41484e98babc92270b425a06c04d3e51",
+      "bytes": 4705,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-cli/tests/cli_opaque_0028.rs",
+      "git_blob_sha1": "24486e7e71e7e4b8eec94213d5e394f38148e61c",
+      "bytes": 4582,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-cli/tests/cli_search.rs",
+      "git_blob_sha1": "473ddfe146ecb8e79ab0e3b84b2386737201dd02",
+      "bytes": 21146,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-cli/tests/cli_twocbh_revision6.rs",
+      "git_blob_sha1": "5d37d087e29241ae2d0e7fcb6d679fbce1334f69",
+      "bytes": 2559,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-cli/tests/cli_verify.rs",
+      "git_blob_sha1": "ffe03f74e19a409ad6a57a8848282a805abeabcd",
+      "bytes": 6926,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-fixtures/tests/classic_fixtures.rs",
+      "git_blob_sha1": "505af07a073142d0088b1ee2d9d9b7f94b000541",
+      "bytes": 7386,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-fixtures/tests/twocbh_fixtures.rs",
+      "git_blob_sha1": "62a9a3126291a4fe723d06f940425aed70cbc279",
+      "bytes": 2344,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-format/tests/annotations.rs",
+      "git_blob_sha1": "b04d073656b03baa7b7c116f76c7079921924299",
+      "bytes": 16218,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-format/tests/batch.rs",
+      "git_blob_sha1": "bc67411566ce2cbfd398b0d3e3c0a5928e4fdd3a",
+      "bytes": 4559,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-format/tests/headers.rs",
+      "git_blob_sha1": "951549f74a195603c7a79c761430e10ab979781c",
+      "bytes": 4900,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-format/tests/namebases.rs",
+      "git_blob_sha1": "f46908478873433ce77ac5e29eabb1b6dcbf40c8",
+      "bytes": 5549,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-format/tests/optional_files.rs",
+      "git_blob_sha1": "54c4a96f6dda158aa4ae297003d100e06e161bda",
+      "bytes": 6950,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-format/tests/real_database.rs",
+      "git_blob_sha1": "ca570baa3d46e106e7858d12af2d6bdc1170b8e3",
+      "bytes": 6266,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-format/tests/registry_metadata.rs",
+      "git_blob_sha1": "18ed0ea93e59d5c8a0a0f7ed8f0f635ebd251d6b",
+      "bytes": 7150,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-format/tests/text_files.rs",
+      "git_blob_sha1": "094cb8c117840bb2ab6599236c9e82b3fceea2e2",
+      "bytes": 4695,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault-format/tests/twocbh.rs",
+      "git_blob_sha1": "7448e837c8963d35465c4baa10ac4140e9e0c335",
+      "bytes": 23393,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/benches/bridge.rs",
+      "git_blob_sha1": "2c61ce4ff1176a9f3571d87f7b71baf53d1c7445",
+      "bytes": 10996,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/benches/phase3.rs",
+      "git_blob_sha1": "ed58881ebd8129ea932061f357c3ec5e7a029395",
+      "bytes": 5263,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/benches/phase4_export.rs",
+      "git_blob_sha1": "bbb48478134f6917b296de50a65dd641dbf6fb51",
+      "bytes": 5962,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/benches/query.rs",
+      "git_blob_sha1": "dbe144c6a72c3df259881608076d08c7fb22814f",
+      "bytes": 10957,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/annotation_facts.rs",
+      "git_blob_sha1": "8e04189069622dc4c3cd53d9cfddd78fc2bde525",
+      "bytes": 6337,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/checked_move_validation.rs",
+      "git_blob_sha1": "e780f789ecb5e3a3c2c64b76dbf656c3ff3e596f",
+      "bytes": 6676,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/classic_annotation_fidelity.rs",
+      "git_blob_sha1": "5d2459b911793e018491a324c30e995cc138d282",
+      "bytes": 4306,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/classic_positioned_names.rs",
+      "git_blob_sha1": "77de748b940810c793f6db1761f613207f780ed2",
+      "bytes": 5096,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/ctg_native_and_validation.rs",
+      "git_blob_sha1": "5f30677550a661fc734ffdbc5918ea5c74c5043e",
+      "bytes": 43692,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/ctg_regressions.rs",
+      "git_blob_sha1": "dbe65c228d6c44d3823f3ef11ec56faedd5871c1",
+      "bytes": 11010,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/deterministic_failure_reports.rs",
+      "git_blob_sha1": "08a311cf4e41d5eb39880f8658e626c3439ba016",
+      "bytes": 2835,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/entity_lookup.rs",
+      "git_blob_sha1": "66d410f90379f32c50709864f5edc737f817811f",
+      "bytes": 6304,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/metadata_fidelity.rs",
+      "git_blob_sha1": "601b6ed0dc864e8d1ae3cb98eea19e0dc1275e5e",
+      "bytes": 3598,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/native_long_names.rs",
+      "git_blob_sha1": "0b803ed603082114286fb7566b3d9e0176abf63b",
+      "bytes": 1996,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/parallel_export.rs",
+      "git_blob_sha1": "c09e3c958fd3cf62e9be461cb3e123c69411d13b",
+      "bytes": 7303,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/pgn.rs",
+      "git_blob_sha1": "6d879c6a3bf7579d633f105e8eaf1ac7f014981e",
+      "bytes": 11233,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/query_annotations_shared.rs",
+      "git_blob_sha1": "2b2b3e2752dda0927637d405485b4e395f361712",
+      "bytes": 46325,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/query_game_data.rs",
+      "git_blob_sha1": "6dc147263216477aee6150170610c8aa64248937",
+      "bytes": 70675,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/query_material_shared.rs",
+      "git_blob_sha1": "04f4038c3ac598d374e3595ab3a658bc6e6d1ad5",
+      "bytes": 5469,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/query_position.rs",
+      "git_blob_sha1": "920147ebfc32a75f8c929d98e7f7281085db5e34",
+      "bytes": 54616,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/real_pgn.rs",
+      "git_blob_sha1": "72d4a0dfe7c4610824d36b8d31f29247f957504f",
+      "bytes": 8061,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/rename_guard.rs",
+      "git_blob_sha1": "134c92d0593d9ce44bbb779b7f67b75fbb61c158",
+      "bytes": 4216,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/san_split.rs",
+      "git_blob_sha1": "fee5fdd35e83b6b23d7872815c59dd637de9467f",
+      "bytes": 5034,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/support/mod.rs",
+      "git_blob_sha1": "b423fb2cb42ef9cfc746bc4817c72eb29b6b6927",
+      "bytes": 12851,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/twocbh_annotation_fail_closed.rs",
+      "git_blob_sha1": "b14acc4df77e00fb3f3881029ce1d0fea4cd1e7b",
+      "bytes": 10434,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/twocbh_bridge.rs",
+      "git_blob_sha1": "0f52ff2116a3f290f1a9f66348a44d50b50421c8",
+      "bytes": 33690,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/twocbh_parallel_sink.rs",
+      "git_blob_sha1": "f848a4ea62acc99963291a617a27d44a85740e40",
+      "bytes": 9721,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/twocbh_revision6.rs",
+      "git_blob_sha1": "7717ca1f6f224c1d0bb2d30d1e07ec218e52d452",
+      "bytes": 9295,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    },
+    {
+      "path": "crates/cbvault/tests/wide_rule.rs",
+      "git_blob_sha1": "032b53aede7c428ebc5246382a317dd5dbdb958c",
+      "bytes": 3714,
+      "status": "candidate_requires_file_license_and_semantic_review"
+    }
+  ],
+  "excluded_summary": {
+    "generated historical raw evidence: retain through exact immutable run/receipt references, not fixture copies": 34
+  }
+}
