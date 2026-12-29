@@ -5,7 +5,8 @@ from verify_manifest import validate
 
 def verify(manifest,lock):
     d=json.loads(manifest.read_text());validate(d);pkgs=tomllib.loads(lock.read_text())['package'];local=[p for p in pkgs if 'source' not in p]
-    if len(local)!=1 or local[0]['name']!='plylab-previous-native-consumer':raise ValueError('Unexpected non-registry package in clean consumer lock')
+    consumer=d.get('consumer_name','plylab-previous-native-consumer')
+    if consumer not in ('plylab-previous-native-consumer','plylab-current-native-consumer') or len(local)!=1 or local[0]['name']!=consumer:raise ValueError('Unexpected non-registry package in clean consumer lock')
     forceply=lambda n:n.startswith(('gigachess','chessdb','pgnvault','cbvault','scidvault','plybyte','plyresults'))
     actual={};all_versions=collections.defaultdict(list)
     for p in pkgs:

@@ -1,0 +1,36 @@
+[package]
+name = "plylab-current-native-consumer"
+version = "0.0.0"
+edition = "2024"
+publish = false
+license = "MIT"
+
+[[bin]]
+name = "shared-native"
+path = "../previous-native/src/main.rs"
+
+[[bin]]
+name = "driver-wire"
+path = "src/driver_wire.rs"
+
+[dependencies]
+gigachess = {version="=0.6.1", default-features=false}
+chessdb = {version="=0.5.0", default-features=false}
+chessdb-exec = "=0.5.0"
+chessdb-conformance = "=0.5.0"
+pgnvault-core = "=0.4.1"
+pgnvault-driver = "=0.4.1"
+pgnvault = {version="=0.4.1", features=["driver"]}
+plybyte = {version="=0.4.0", default-features=false, features=["native"]}
+plybyte-core = "=0.4.0"
+plybyte-native = "=0.4.0"
+plybyte-index = "=0.4.0"
+plybyte-heed3 = "=0.4.0"
+plybyte-lmdb-sys = "=0.4.0"
+scidvault = "=0.3.1"
+cbvault = "=0.10.0"
+cbvault-format = "=0.10.0"
+cbvault-chess = "=0.10.0"
+plyresults = "=0.2.1"
+serde_json = "=1.0.149"
+sha2 = "=0.10.9"

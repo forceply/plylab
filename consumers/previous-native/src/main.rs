@@ -144,8 +144,9 @@ fn main() {
     assert_eq!(round, parsed, "canonical PGN typed roundtrip mismatch");
     stages.insert("native_reparse_ns", t.elapsed().as_nanos());
     fs::write(&a[3], &exported).unwrap();
+    let current = env!("CARGO_PKG_NAME") == "plylab-current-native-consumer";
     println!(
         "{}",
-        json!({"schema_version":1,"case_id":"shared-pgn-rich-001","cohort":"previous-plybyte-030-native-pgn-032","status":"pass-native-only-await-independent-oracle","input_sha256":digest(&input),"export_sha256":digest(&exported),"games":3,"mainline_plies":12,"query":query_results,"stage_ns":stages,"scope":"previous coherent published subset; native correctness smoke only; timings not performance claim"})
+        json!({"schema_version":1,"case_id":"shared-pgn-rich-001","cohort":if current {"current-native-2026-12-29"} else {"previous-plybyte-030-native-pgn-032"},"status":"pass-native-only-await-independent-oracle","input_sha256":digest(&input),"export_sha256":digest(&exported),"games":3,"mainline_plies":12,"query":query_results,"stage_ns":stages,"scope":"scoped published native import/query/export correctness; timings not performance claim"})
     );
 }

@@ -1,0 +1,62 @@
+name: Current published ecosystem smoke
+on:
+  push:
+    paths: ['consumers/**','scripts/**','fixtures/**','manifests/**','.github/workflows/current-cohort.yml']
+  pull_request:
+    paths: ['consumers/**','scripts/**','fixtures/**','manifests/**','.github/workflows/current-cohort.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '20 2 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: current-cohort-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  exact-current:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: ubuntu-24.04
+            node: '24'
+            browsers: 'chromium webkit'
+            lane: linux-x64-node24-browsers
+          - runner: ubuntu-24.04-arm
+            node: '22'
+            browsers: ''
+            lane: linux-arm64-node22
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: rustup toolchain install 1.97.1 --profile minimal --component rustfmt --component clippy
+      - name: Verify actual public archive identities and fixture manifest
+        run: |
+          sha256sum -c manifests/SHA256SUMS
+          python3 scripts/verify_manifest.py manifests/registry-current-2026-12-29.json --registry
+          python3 scripts/verify_current_identity.py
+          python3 -m unittest discover -s tests -v
+      - name: Install isolated browser binaries (x64)
+        if: matrix.browsers != ''
+        working-directory: consumers/current-js
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx playwright install --with-deps chromium webkit
+      - name: Current exact installed consumer and independent oracle
+        run: scripts/run_current_smoke.sh "$RUNNER_TEMP/current-smoke" ${{ matrix.browsers }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: current-smoke-${{ matrix.lane }}
+          path: |
+            ${{ runner.temp }}/current-smoke/*.json
+            ${{ runner.temp }}/current-smoke/*.pgn
+            ${{ runner.temp }}/current-smoke/SHA256SUMS
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "status": "admitted-synthetic-source-and-manual-expectations",
+  "cbvault": {
+    "repository": "forceply/cbvault",
+    "revision": "63b1d7c1b9552ed0c74fdff50fb1fb4a0f4a423b",
+    "license": "MIT",
+    "source_paths": [
+      {
+        "path": "src/classic/builder.rs",
+        "sha256": "6b3cbee13de32fad1b4967586b61442441ba0f7618a464f626391829040eeeb5"
+      },
+      {
+        "path": "src/classic.rs",
+        "sha256": "afcabbb3fafcc790bb0b80d2e02c26eb2e9150260badab69abfd54fe527997a6"
+      },
+      {
+        "path": "src/ctg.rs",
+        "sha256": "e80e1c0385ae7373bed207e75e33dd7e8d0b53b2d620e1632c93f3cbc4e16971"
+      },
+      {
+        "path": "src/lib.rs",
+        "sha256": "bae132749e8c4bed686b3f4b690d785a6fc7c987ba39f83f1d3d488335418457"
+      },
+      {
+        "path": "src/twocbh.rs",
+        "sha256": "4a6649872f06e8bc7f061a966d99f778682b19140e73ea1fdb94c0b857d49aca"
+      }
+    ],
+    "files": [
+      {
+        "path": "fixtures/imported/cbvault/LICENSE",
+        "bytes": 1077,
+        "sha256": "85aed1c9d6eca0b4982c68e57105c36c3750ea068989b91041dd5134eed63a80"
+      },
+      {
+        "path": "fixtures/imported/cbvault/THIRD_PARTY_NOTICES.md",
+        "bytes": 4650,
+        "sha256": "90a10708cb09b3b6ca840134fc3dbef37e9cc6c4acf2ccec29dc2a88fe8b1796"
+      },
+      {
+        "path": "fixtures/imported/cbvault/classic/fixture.cba",
+        "bytes": 26,
+        "sha256": "659d36ca563ba4622daabb36a71dafaf6060cdcbf89bb12e75426198496d272c"
+      },
+      {
+        "path": "fixtures/imported/cbvault/classic/fixture.cbc",
+        "bytes": 90,
+        "sha256": "edd334270a0f104977d4d6341ea0c0ffb48b1a6f3078d780ff46b0ea114bd7f9"
+      },
+      {
+        "path": "fixtures/imported/cbvault/classic/fixture.cbg",
+        "bytes": 35,
+        "sha256": "5f1dd18cd96a829bf5286c61e9eb34cc71f46e4611e1e3a84b81752740450e6c"
+      },
+      {
+        "path": "fixtures/imported/cbvault/classic/fixture.cbh",
+        "bytes": 92,
+        "sha256": "a514c2ef678e8cd07e00f03833840375dd595563c3183f4025938a780379d9a8"
+      },
+      {
+        "path": "fixtures/imported/cbvault/classic/fixture.cbp",
+        "bytes": 162,
+        "sha256": "2e861835ff8b68e7dd5909f2d7d4d69c2b6405538b7f0e5a70d19cf252ac60d0"
+      },
+      {
+        "path": "fixtures/imported/cbvault/classic/fixture.cbs",
+        "bytes": 96,
+        "sha256": "bd78d3d9cf892b0111ab52830c5204ed473b88da83366cbdf7198a1444a93692"
+      },
+      {
+        "path": "fixtures/imported/cbvault/classic/fixture.cbt",
+        "bytes": 127,
+        "sha256": "4f0d27670ba1e649cab1f9442af06d41dc7d241eb992cea631a101d782854fa6"
+      },
+      {
+        "path": "fixtures/imported/cbvault/modern/fixture.2cbg",
+        "bytes": 58,
+        "sha256": "2639ae07f60ad63f48731cadfc2660735efae80db195906f0eaa128483f6c49d"
+      },
+      {
+        "path": "fixtures/imported/cbvault/modern/fixture.2cbh",
+        "bytes": 384,
+        "sha256": "2cf9073d88cd9adc0c1764a359cf7cd3fa91dc6023e8bbbbeca7bd2c94fb7ae3"
+      },
+      {
+        "path": "fixtures/imported/cbvault/modern/fixture.2lid",
+        "bytes": 184,
+        "sha256": "df2e3eab8ffd379771667bc63faeb863fc4a34b1d1bb4a9dcc1d55c2190032f7"
+      }
+    ],
+    "expected_uci": [
+      "e2e4",
+      "e7e5",
+      "g1f3",
+      "b8c6"
+    ],
+    "expected_move2": [
+      1804,
+      2356,
+      1350,
+      2745
+    ],
+    "expected_ids": [
+      1
+    ],
+    "source_scope": "Upstream test-only builders, MIT with original notices; independently authored four-move sequence. No actual ChessBase-owned data or production source vendoring. Fixture generation outside consumer graph."
+  },
+  "plyresults": {
+    "repository": "forceply/plyresults",
+    "revision": "bc60ee0c03f0edae672689d5f99cb376c35f3816",
+    "source_path": "fixtures/admitted",
+    "source_manifest": "https://github.com/forceply/plyresults/blob/bc60ee0c03f0edae672689d5f99cb376c35f3816/fixtures/admitted/manifest.json",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "fixtures/imported/plyresults/LICENSE",
+        "bytes": 1080,
+        "sha256": "ee65de8cdc7bdff999b59f5d771421696cbbb09147a01e57598907a854e2f727"
+      },
+      {
+        "path": "fixtures/imported/plyresults/adv-truncated-zip.bin",
+        "bytes": 13,
+        "sha256": "43590a67dc6fd1bdd55ade65ad3bb2261aea3aaca0d93111e2e34fe577bf43eb"
+      },
+      {
+        "path": "fixtures/imported/plyresults/starting-list-individual.xlsx",
+        "bytes": 1460,
+        "sha256": "e2c619e82b142a6b8e15264c9cda06f9cd9abce97fedd047b0757a586a985774"
+      }
+    ],
+    "expected_rows": [
+      [
+        "1",
+        "Alpha, First",
+        "2710",
+        "100001"
+      ],
+      [
+        "2",
+        "Beta, Second",
+        "2520",
+        "100002"
+      ],
+      [
+        "3",
+        "Gamma, Unrated",
+        "0",
+        null
+      ]
+    ],
+    "expected_error": "invalid_archive",
+    "source_scope": "Original synthetic generator manifest. Read raw OOXML cell values independently; zero/missing distinction."
+  }
+}

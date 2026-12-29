@@ -1,0 +1,1 @@
+{"name":"plylab-current-js-consumer","version":"0.0.0","private":true,"type":"module","dependencies":{"gigachess":"0.10.1","gigaboard":"1.10.3","pgnvault":"0.4.2","cbvault":"0.10.0","plyresults":"0.2.1","react":"19.1.0","react-dom":"19.1.0","playwright":"1.52.0","esbuild":"0.25.3"}}
