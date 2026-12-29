@@ -1,0 +1,153 @@
+{
+  "schema_version": 2,
+  "status": "PASS",
+  "suite_revision": "70654ce55f2e0a5e1ec5a427412b801163beb47b",
+  "suite_dirty": false,
+  "evidence_disposition": "exact-suite-scoped-smoke",
+  "cohort": "current-native-and-js-2026-12-29",
+  "identity": {
+    "rust": {
+      "schema_version": 1,
+      "cohort": "current-native-2026-12-29",
+      "registry_only": true,
+      "forceply_nominal_duplicates": false,
+      "external_duplicate_versions": {
+        "miniz_oxide": [
+          "0.8.9",
+          "0.9.1"
+        ]
+      },
+      "forceply_identities": {
+        "cbvault": {
+          "version": "0.10.0",
+          "sha256": "3ddc2d883598e2dc094142999ae44b6792f11a7e57027fcf7112e0d2a81dd966"
+        },
+        "cbvault-chess": {
+          "version": "0.10.0",
+          "sha256": "2172252f5400b23cde6b5919e22b9f153b37cebdc78ac95314ffaefde0419182"
+        },
+        "cbvault-format": {
+          "version": "0.10.0",
+          "sha256": "4d1c5ac49f08620bd202130da40d4562bc919bc82371f1700c450172c8bd6c76"
+        },
+        "chessdb": {
+          "version": "0.5.0",
+          "sha256": "24e2f57de6b29ffaa7cb43b5bca9afb8718a28c8cc5dbad07f354d1e3bb84682"
+        },
+        "chessdb-conformance": {
+          "version": "0.5.0",
+          "sha256": "1ef69a871808918c4cbe0e649ad4010666a0bbf509579be7f9f5565f4b48362c"
+        },
+        "chessdb-exec": {
+          "version": "0.5.0",
+          "sha256": "7fd47a9470be60814ac747e17b1b5e9159c1db768ea7efa244cede871b01855a"
+        },
+        "gigachess": {
+          "version": "0.6.1",
+          "sha256": "5f9ff3718e0c56f3d515cf0902da08e223bf465470cbab7373160b65adad9e7f"
+        },
+        "pgnvault": {
+          "version": "0.4.1",
+          "sha256": "0bed4ff62af3a0117c7fa5d99e603f692659e50c3696396fd46c043e7afb2dd1"
+        },
+        "pgnvault-core": {
+          "version": "0.4.1",
+          "sha256": "eead62be2d818474542d0c86118c09c04bcac3e20fcd31df858c07d11d10998a"
+        },
+        "pgnvault-driver": {
+          "version": "0.4.1",
+          "sha256": "a1dca9230f1374e5a11c6c2b6c3bae649837697a39dd40e94a9ee9471ab037fe"
+        },
+        "plybyte": {
+          "version": "0.4.0",
+          "sha256": "99fb876273ea228b00828321196e2934b68c154739ba5c3e9c02adfe61f6b0c7"
+        },
+        "plybyte-core": {
+          "version": "0.4.0",
+          "sha256": "cebf4e0fde5480bb7f9bbcd20878092465272e261d6f157bddde67f83a73759c"
+        },
+        "plybyte-heed3": {
+          "version": "0.4.0",
+          "sha256": "3e90a896505c5fd2063196b845cc3a94a55844c78ee8ffe69e295e314b95be37"
+        },
+        "plybyte-index": {
+          "version": "0.4.0",
+          "sha256": "4d8095978c2bd7c8d053c481b14e768da78b0b8adfb2c1c85cad030699f5eb31"
+        },
+        "plybyte-lmdb-sys": {
+          "version": "0.4.0",
+          "sha256": "80144004e3223ce8cb2cb5739ac7a9a3dccce77a67271c099c6dbea8ae35570a"
+        },
+        "plybyte-native": {
+          "version": "0.4.0",
+          "sha256": "91a60920eeba1f8bcf9adbf3eae88c7f96c63f0dfa95eeea88cae807fabeab87"
+        },
+        "plyresults": {
+          "version": "0.2.1",
+          "sha256": "1b8d8698dba43098c62037a0bf0ee644275a1f96ce5c5ead2a65db2eca9e9cd3"
+        },
+        "scidvault": {
+          "version": "0.3.1",
+          "sha256": "546ca6e3bf33c0f68a799a81ed568cb53032f3a5bf55fd2186278503fa401545"
+        }
+      },
+      "lock_sha256": "682bac1dced2fa536140c06150a9d8c41c325b268b239460bba239f083f69db0",
+      "manifest_sha256": "d1bd5e3a83d259c9f558841866e711a8e1248e9bc210c60043284857e386856e"
+    },
+    "npm": {
+      "cbvault": {
+        "version": "0.10.0",
+        "integrity": "sha512-e16Y5Qn+bm2NudQoBkZ0nxkjkb/QA4P6tVc0xlX/lS0LtS4iMXJqx6QsnPiWVajlzziNYC+PYXh6aE9vdUVULA=="
+      },
+      "gigaboard": {
+        "version": "1.10.3",
+        "integrity": "sha512-qJB6C1BZDBrCa69rzHUpS1i+EKZmadF/A3rZkNrpEkRhFBv4kvn+rtz8IxZK/P018fJbUebjo9jeG84CNqZnGg=="
+      },
+      "gigachess": {
+        "version": "0.10.1",
+        "integrity": "sha512-qvaCl92qrBzaUO8Pwa6vXGLZYhCG/GW2rnpt1+ZP6JlQIS51jTzWrCZ09tJmbn3lQnsB67xvrLCdkQsTPG3FYw=="
+      },
+      "pgnvault": {
+        "version": "0.4.2",
+        "integrity": "sha512-FIeOlh1FLYLsk0aW9Ia+74HLa0Tf52TVOt8+6u743nSfsS32wVtT3UVSpS02TFoUghtyaqEBGBElxRv3oVh03w=="
+      },
+      "plyresults": {
+        "version": "0.2.1",
+        "integrity": "sha512-Cq8t//0Zg5ZVLKqsMzY3+/rjX5IDUnE42+qRZuHk+YQOn6R6vy8EtKCeq9CB6j62ZZU+guL0CHG+aeoB6YYLDA=="
+      }
+    },
+    "npm_lock_sha256": "ab5f0afcd65ffb9e503b005d5aab65b919a7246e8ad3956d271af40663f5dacb",
+    "fixtures_sha256": "028e604953f185c3a0d958c14cc6b0c32efce894921f82a1f0fb18c0c685465a",
+    "registry_manifest_sha256": "cd9136bdf26917b8d8021ed5482b953c2a50a11f6fd03f8bbf15dd425c28c97c"
+  },
+  "environment": {
+    "os": "Linux",
+    "arch": "aarch64",
+    "python": "3.12.3",
+    "oracle_chess": "1.11.2",
+    "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+    "node": "v22.24.0",
+    "browser": []
+  },
+  "coverage": {
+    "checked_steps": 15,
+    "rich_pgn_games": 3,
+    "plybyte_native": true,
+    "pgn_resident": true,
+    "fresh_si4_projected": true,
+    "classic_cbh_and_modern_2cbh": true,
+    "native_node_browser_pgn_semantics": true,
+    "plyresults_starting_list_and_corrupt_zip": true,
+    "giga_board_ssr_cells": 64,
+    "browser_cells_focus_and_legal_illegal_input": [],
+    "negative_wire_cache": true,
+    "unqualified": [
+      "full alternative native variants and generations",
+      "durability / comprehensive malformed / cross-platform large scale",
+      "native AT / actual screen reader",
+      "performance comparisons",
+      "candidate archive admission"
+    ]
+  },
+  "command": "scripts/run_current_smoke.sh OUTPUT_DIR [chromium webkit]"
+}
