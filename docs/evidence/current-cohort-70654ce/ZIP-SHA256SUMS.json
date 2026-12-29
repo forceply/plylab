@@ -1,0 +1,14 @@
+[
+  {
+    "name": "current-smoke-linux-x64-node24-browsers",
+    "id": 18188720928,
+    "digest": "sha256:da36479a5122d5e3dd6922af7f0b898c262b3d727fb7cfa01c9925934541aab3",
+    "size_in_bytes": 11421
+  },
+  {
+    "name": "current-smoke-linux-arm64-node22",
+    "id": 18188497307,
+    "digest": "sha256:29ca14eef5c3fbaab84f8aa3f9d12e9ee92e178974c64b0c8aab7a5596a30b3f",
+    "size_in_bytes": 9665
+  }
+]
