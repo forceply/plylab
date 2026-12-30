@@ -1,0 +1,30 @@
+name: Rich PGN storage roundtrip differential
+on:
+  push:
+    paths: ['consumers/**','scripts/run_rich_storage.sh','scripts/rich_storage_oracle.py','fixtures/**','.github/workflows/rich-storage-roundtrip.yml']
+  pull_request:
+    paths: ['consumers/**','scripts/run_rich_storage.sh','scripts/rich_storage_oracle.py','fixtures/**','.github/workflows/rich-storage-roundtrip.yml']
+  schedule:
+    - cron: '35 3 * * 3'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  roundtrip:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.13.0'
+      - run: rustup toolchain install 1.97.1 --profile minimal --component rustfmt --component clippy
+      - run: npx --yes @fission-ai/openspec@1.16.0 validate qualify-rich-storage-roundtrip --strict --no-interactive
+      - run: scripts/run_rich_storage.sh "$RUNNER_TEMP/rich-storage-roundtrip"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: rich-storage-roundtrip
+          path: ${{ runner.temp }}/rich-storage-roundtrip/

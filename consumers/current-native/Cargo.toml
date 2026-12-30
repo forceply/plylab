@@ -50,3 +50,7 @@ path = "src/cbvault_multi.rs"
 [[bin]]
 name = "cbvault-rich"
 path = "src/cbvault_rich.rs"
+
+[[bin]]
+name = "rich-storage-roundtrip"
+path = "src/rich_storage_roundtrip.rs"
