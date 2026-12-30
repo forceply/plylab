@@ -1,0 +1,10 @@
+[package]
+name = "plylab-room-native"
+version = "0.0.0"
+edition = "2024"
+publish = false
+license = "MIT"
+
+[dependencies]
+plyresults = { version = "=0.2.1", features = ["room-json"] }
+serde_json = "=1.0.157"

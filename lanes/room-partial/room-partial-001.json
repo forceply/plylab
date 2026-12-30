@@ -1,0 +1,1309 @@
+{
+  "schema": 1,
+  "origin": "PlyLab authored synthetic room projections; MIT; no provider payload",
+  "cases": [
+    {
+      "id": "team-complete-and-incomplete",
+      "scope": "room",
+      "limits": {},
+      "room": {
+        "name": "Authored two-round team",
+        "eventType": "team",
+        "players": [
+          {
+            "username": "ari",
+            "name": "Ari",
+            "team": "Alpha"
+          },
+          {
+            "username": "bela",
+            "name": "Bela",
+            "team": "Beta"
+          },
+          {
+            "username": "cato",
+            "name": "Cato",
+            "team": "Alpha"
+          },
+          {
+            "username": "dina",
+            "name": "Dina",
+            "team": "Beta"
+          }
+        ],
+        "rounds": [
+          {
+            "id": "r1",
+            "roundNumber": 1,
+            "finished": true
+          },
+          {
+            "id": "r2",
+            "roundNumber": 2,
+            "finished": false
+          }
+        ],
+        "games": [
+          {
+            "id": "a",
+            "roundId": "r1",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela",
+              "team": "Beta"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "b",
+            "roundId": "r1",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": "0-1"
+          },
+          {
+            "id": "c",
+            "roundId": "r2",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela",
+              "team": "Beta"
+            },
+            "result": "1/2-1/2"
+          },
+          {
+            "id": "d",
+            "roundId": "r2",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": null
+          }
+        ],
+        "expectedBoards": 2,
+        "scoring": "2-1-0"
+      },
+      "expected": {
+        "strict_refuses": false,
+        "accepted": 4,
+        "coalesced": [],
+        "quarantined": [],
+        "standings": {
+          "Alpha": [
+            "2.5",
+            "2"
+          ],
+          "Beta": [
+            "0.5",
+            "0"
+          ]
+        },
+        "matches": {
+          "1": [
+            "Alpha",
+            "Beta",
+            "2",
+            "0",
+            "2",
+            "0",
+            "played"
+          ],
+          "2": [
+            "Alpha",
+            "Beta",
+            "0.5",
+            "0.5",
+            null,
+            null,
+            "unplayed"
+          ]
+        },
+        "round1_home_colors": [
+          "white",
+          "black"
+        ]
+      }
+    },
+    {
+      "id": "partial-team-conservation",
+      "scope": "room",
+      "limits": {},
+      "room": {
+        "name": "Authored two-round team",
+        "eventType": "team",
+        "players": [
+          {
+            "username": "ari",
+            "name": "Ari",
+            "team": "Alpha"
+          },
+          {
+            "username": "bela",
+            "name": "Bela",
+            "team": "Beta"
+          },
+          {
+            "username": "cato",
+            "name": "Cato",
+            "team": "Alpha"
+          },
+          {
+            "username": "dina",
+            "name": "Dina",
+            "team": "Beta"
+          }
+        ],
+        "rounds": [
+          {
+            "id": "r1",
+            "roundNumber": 1,
+            "finished": true
+          },
+          {
+            "id": "r2",
+            "roundNumber": 2,
+            "finished": false
+          }
+        ],
+        "games": [
+          {
+            "id": "a",
+            "roundId": "r1",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela",
+              "team": "Beta"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "b",
+            "roundId": "r1",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": "0-1"
+          },
+          {
+            "id": "c",
+            "roundId": "r2",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela",
+              "team": "Beta"
+            },
+            "result": "1/2-1/2"
+          },
+          {
+            "id": "d",
+            "roundId": "r2",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": null
+          },
+          {
+            "id": "a",
+            "roundId": "r1",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela",
+              "team": "Beta"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "conflict",
+            "roundId": "r2",
+            "board": 3,
+            "table": 1,
+            "white": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "conflict",
+            "roundId": "r2",
+            "board": 3,
+            "table": 1,
+            "white": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "result": "0-1"
+          },
+          {
+            "id": "self",
+            "roundId": "r2",
+            "board": 4,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "same",
+            "roundId": "r2",
+            "board": 5,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": "1-0"
+          }
+        ],
+        "expectedBoards": 2,
+        "scoring": "2-1-0"
+      },
+      "expected": {
+        "strict_refuses": true,
+        "accepted": 5,
+        "coalesced": [
+          4
+        ],
+        "quarantined": [
+          [
+            5,
+            "conflicting_duplicate_game"
+          ],
+          [
+            6,
+            "conflicting_duplicate_game"
+          ],
+          [
+            7,
+            "self_pairing"
+          ],
+          [
+            8,
+            "same_team_game"
+          ]
+        ],
+        "standings": {
+          "Alpha": [
+            "2.5",
+            "2"
+          ],
+          "Beta": [
+            "0.5",
+            "0"
+          ]
+        },
+        "matches": {
+          "1": [
+            "Alpha",
+            "Beta",
+            "2",
+            "0",
+            "2",
+            "0",
+            "played"
+          ],
+          "2": [
+            "Alpha",
+            "Beta",
+            "0.5",
+            "0.5",
+            null,
+            null,
+            "unplayed"
+          ]
+        },
+        "round1_home_colors": [
+          "white",
+          "black"
+        ],
+        "ranks_withheld": true
+      }
+    },
+    {
+      "id": "conservative-room-identity",
+      "scope": "room",
+      "limits": {},
+      "room": {
+        "name": "Authored repeated numeric ID across rounds",
+        "eventType": "individual",
+        "players": [
+          {
+            "username": "ari",
+            "name": "Ari"
+          },
+          {
+            "username": "bela",
+            "name": "Bela"
+          },
+          {
+            "username": "cato",
+            "name": "Cato"
+          },
+          {
+            "username": "dina",
+            "name": "Dina"
+          }
+        ],
+        "rounds": [
+          {
+            "id": "r1",
+            "roundNumber": 1,
+            "finished": true
+          },
+          {
+            "id": "r2",
+            "roundNumber": 2,
+            "finished": false
+          }
+        ],
+        "games": [
+          {
+            "id": "7",
+            "roundId": "r1",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "7",
+            "roundId": "r2",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "bela",
+              "name": "Bela"
+            },
+            "black": {
+              "username": "ari",
+              "name": "Ari"
+            },
+            "result": "1/2-1/2"
+          },
+          {
+            "id": "8",
+            "roundId": "r1",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "cato",
+              "name": "Cato"
+            },
+            "black": {
+              "username": "dina",
+              "name": "Dina"
+            },
+            "result": "0-1"
+          }
+        ]
+      },
+      "expected": {
+        "strict_refuses": true,
+        "accepted": 1,
+        "coalesced": [],
+        "quarantined": [
+          [
+            0,
+            "conflicting_duplicate_game"
+          ],
+          [
+            1,
+            "conflicting_duplicate_game"
+          ]
+        ],
+        "standings": {
+          "Ari": [
+            "0",
+            "0"
+          ],
+          "Bela": [
+            "0",
+            "0"
+          ],
+          "Cato": [
+            "0",
+            "0"
+          ],
+          "Dina": [
+            "1",
+            "1"
+          ]
+        },
+        "ranks_withheld": true
+      }
+    },
+    {
+      "id": "explicit-round-identity",
+      "scope": "resolved_round",
+      "limits": {},
+      "room": {
+        "name": "Authored repeated numeric ID across rounds",
+        "eventType": "individual",
+        "players": [
+          {
+            "username": "ari",
+            "name": "Ari"
+          },
+          {
+            "username": "bela",
+            "name": "Bela"
+          },
+          {
+            "username": "cato",
+            "name": "Cato"
+          },
+          {
+            "username": "dina",
+            "name": "Dina"
+          }
+        ],
+        "rounds": [
+          {
+            "id": "r1",
+            "roundNumber": 1,
+            "finished": true
+          },
+          {
+            "id": "r2",
+            "roundNumber": 2,
+            "finished": false
+          }
+        ],
+        "games": [
+          {
+            "id": "7",
+            "roundId": "r1",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "7",
+            "roundId": "r2",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "bela",
+              "name": "Bela"
+            },
+            "black": {
+              "username": "ari",
+              "name": "Ari"
+            },
+            "result": "1/2-1/2"
+          },
+          {
+            "id": "8",
+            "roundId": "r1",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "cato",
+              "name": "Cato"
+            },
+            "black": {
+              "username": "dina",
+              "name": "Dina"
+            },
+            "result": "0-1"
+          }
+        ]
+      },
+      "expected": {
+        "strict_refuses": true,
+        "accepted": 3,
+        "coalesced": [],
+        "quarantined": [],
+        "standings": {
+          "Ari": [
+            "1.5",
+            "1.5"
+          ],
+          "Bela": [
+            "0.5",
+            "0.5"
+          ],
+          "Cato": [
+            "0",
+            "0"
+          ],
+          "Dina": [
+            "1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ambiguous-round-quarantine",
+      "scope": "room",
+      "limits": {},
+      "room": {
+        "name": "Authored repeated numeric ID across rounds",
+        "eventType": "individual",
+        "players": [
+          {
+            "username": "ari",
+            "name": "Ari"
+          },
+          {
+            "username": "bela",
+            "name": "Bela"
+          },
+          {
+            "username": "cato",
+            "name": "Cato"
+          },
+          {
+            "username": "dina",
+            "name": "Dina"
+          }
+        ],
+        "rounds": [
+          {
+            "id": "r1",
+            "roundNumber": 1,
+            "finished": true,
+            "slug": "shared"
+          },
+          {
+            "id": "r2",
+            "roundNumber": 2,
+            "finished": false,
+            "slug": "shared"
+          }
+        ],
+        "games": [
+          {
+            "id": "8",
+            "roundId": "r1",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "cato",
+              "name": "Cato"
+            },
+            "black": {
+              "username": "dina",
+              "name": "Dina"
+            },
+            "result": "0-1"
+          },
+          {
+            "id": "7",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela"
+            },
+            "result": "1-0",
+            "roundSlug": "shared"
+          }
+        ]
+      },
+      "expected": {
+        "strict_refuses": true,
+        "accepted": 1,
+        "coalesced": [],
+        "quarantined": [
+          [
+            1,
+            "ambiguous_round_reference"
+          ]
+        ],
+        "standings": {
+          "Ari": [
+            "0",
+            "0"
+          ],
+          "Bela": [
+            "0",
+            "0"
+          ],
+          "Cato": [
+            "0",
+            "0"
+          ],
+          "Dina": [
+            "1",
+            "1"
+          ]
+        },
+        "ranks_withheld": true
+      }
+    },
+    {
+      "id": "contradictory-team-affiliation",
+      "scope": "room",
+      "limits": {},
+      "room": {
+        "name": "Authored two-round team",
+        "eventType": "team",
+        "players": [
+          {
+            "username": "ari",
+            "name": "Ari",
+            "team": "Alpha"
+          },
+          {
+            "username": "bela",
+            "name": "Bela",
+            "team": "Beta"
+          },
+          {
+            "username": "cato",
+            "name": "Cato",
+            "team": "Alpha"
+          }
+        ],
+        "rounds": [
+          {
+            "id": "r1",
+            "roundNumber": 1,
+            "finished": true
+          },
+          {
+            "id": "r2",
+            "roundNumber": 2,
+            "finished": false
+          }
+        ],
+        "games": [
+          {
+            "id": "a",
+            "roundId": "r1",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela",
+              "team": "Beta"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "b",
+            "roundId": "r1",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": "0-1"
+          },
+          {
+            "id": "c",
+            "roundId": "r2",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela",
+              "team": "Beta"
+            },
+            "result": "1/2-1/2"
+          },
+          {
+            "id": "d",
+            "roundId": "r2",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": null
+          },
+          {
+            "id": "wrong-team",
+            "roundId": "r2",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": null,
+            "whiteTeam": "Alpha"
+          }
+        ],
+        "expectedBoards": 2,
+        "scoring": "2-1-0"
+      },
+      "expected": {
+        "strict_refuses": false,
+        "accepted": 4,
+        "coalesced": [],
+        "quarantined": [
+          [
+            4,
+            "conflicting_team_affiliation"
+          ]
+        ],
+        "standings": {
+          "Alpha": [
+            "2.5",
+            "2"
+          ],
+          "Beta": [
+            "0.5",
+            "0"
+          ]
+        },
+        "matches": {
+          "1": [
+            "Alpha",
+            "Beta",
+            "2",
+            "0",
+            "2",
+            "0",
+            "played"
+          ],
+          "2": [
+            "Alpha",
+            "Beta",
+            "0.5",
+            "0.5",
+            null,
+            null,
+            "unplayed"
+          ]
+        },
+        "round1_home_colors": [
+          "white",
+          "black"
+        ],
+        "ranks_withheld": true
+      }
+    },
+    {
+      "id": "reversed-arrival-conservation",
+      "scope": "room",
+      "limits": {},
+      "room": {
+        "name": "Authored two-round team",
+        "eventType": "team",
+        "players": [
+          {
+            "username": "ari",
+            "name": "Ari",
+            "team": "Alpha"
+          },
+          {
+            "username": "bela",
+            "name": "Bela",
+            "team": "Beta"
+          },
+          {
+            "username": "cato",
+            "name": "Cato",
+            "team": "Alpha"
+          },
+          {
+            "username": "dina",
+            "name": "Dina",
+            "team": "Beta"
+          }
+        ],
+        "rounds": [
+          {
+            "id": "r1",
+            "roundNumber": 1,
+            "finished": true
+          },
+          {
+            "id": "r2",
+            "roundNumber": 2,
+            "finished": false
+          }
+        ],
+        "games": [
+          {
+            "id": "same",
+            "roundId": "r2",
+            "board": 5,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "self",
+            "roundId": "r2",
+            "board": 4,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "conflict",
+            "roundId": "r2",
+            "board": 3,
+            "table": 1,
+            "white": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "result": "0-1"
+          },
+          {
+            "id": "conflict",
+            "roundId": "r2",
+            "board": 3,
+            "table": 1,
+            "white": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "a",
+            "roundId": "r1",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela",
+              "team": "Beta"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "d",
+            "roundId": "r2",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": null
+          },
+          {
+            "id": "c",
+            "roundId": "r2",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela",
+              "team": "Beta"
+            },
+            "result": "1/2-1/2"
+          },
+          {
+            "id": "b",
+            "roundId": "r1",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": "0-1"
+          },
+          {
+            "id": "a",
+            "roundId": "r1",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela",
+              "team": "Beta"
+            },
+            "result": "1-0"
+          }
+        ],
+        "expectedBoards": 2,
+        "scoring": "2-1-0"
+      },
+      "expected": {
+        "strict_refuses": true,
+        "accepted": 5,
+        "coalesced": [
+          8
+        ],
+        "quarantined": [
+          [
+            0,
+            "same_team_game"
+          ],
+          [
+            1,
+            "self_pairing"
+          ],
+          [
+            2,
+            "conflicting_duplicate_game"
+          ],
+          [
+            3,
+            "conflicting_duplicate_game"
+          ]
+        ],
+        "standings": {
+          "Alpha": [
+            "2.5",
+            "2"
+          ],
+          "Beta": [
+            "0.5",
+            "0"
+          ]
+        },
+        "matches": {
+          "1": [
+            "Alpha",
+            "Beta",
+            "2",
+            "0",
+            "2",
+            "0",
+            "played"
+          ],
+          "2": [
+            "Alpha",
+            "Beta",
+            "0.5",
+            "0.5",
+            null,
+            null,
+            "unplayed"
+          ]
+        },
+        "round1_home_colors": [
+          "white",
+          "black"
+        ],
+        "ranks_withheld": true
+      }
+    },
+    {
+      "id": "resource-limit",
+      "scope": "room",
+      "limits": {
+        "max_games": 3
+      },
+      "room": {
+        "name": "Authored two-round team",
+        "eventType": "team",
+        "players": [
+          {
+            "username": "ari",
+            "name": "Ari",
+            "team": "Alpha"
+          },
+          {
+            "username": "bela",
+            "name": "Bela",
+            "team": "Beta"
+          },
+          {
+            "username": "cato",
+            "name": "Cato",
+            "team": "Alpha"
+          },
+          {
+            "username": "dina",
+            "name": "Dina",
+            "team": "Beta"
+          }
+        ],
+        "rounds": [
+          {
+            "id": "r1",
+            "roundNumber": 1,
+            "finished": true
+          },
+          {
+            "id": "r2",
+            "roundNumber": 2,
+            "finished": false
+          }
+        ],
+        "games": [
+          {
+            "id": "a",
+            "roundId": "r1",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela",
+              "team": "Beta"
+            },
+            "result": "1-0"
+          },
+          {
+            "id": "b",
+            "roundId": "r1",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": "0-1"
+          },
+          {
+            "id": "c",
+            "roundId": "r2",
+            "board": 1,
+            "table": 1,
+            "white": {
+              "username": "ari",
+              "name": "Ari",
+              "team": "Alpha"
+            },
+            "black": {
+              "username": "bela",
+              "name": "Bela",
+              "team": "Beta"
+            },
+            "result": "1/2-1/2"
+          },
+          {
+            "id": "d",
+            "roundId": "r2",
+            "board": 2,
+            "table": 1,
+            "white": {
+              "username": "dina",
+              "name": "Dina",
+              "team": "Beta"
+            },
+            "black": {
+              "username": "cato",
+              "name": "Cato",
+              "team": "Alpha"
+            },
+            "result": null
+          }
+        ],
+        "expectedBoards": 2,
+        "scoring": "2-1-0"
+      },
+      "expected": {
+        "strict_refuses": true,
+        "error": "resource_limit"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "path": "room-partial-001.json",
+  "sha256": "777ebddfc09d27c4fd0caea44b77fc7932c7d158a407f9245c25a94816c8d5b9",
+  "bytes": 29044,
+  "license": "MIT",
+  "data_origin": "Authored fictional room observations and hand-computed expected scoring; no real provider content",
+  "scope": "Experimental caller room only, not actual provider transport or official standings"
+}
