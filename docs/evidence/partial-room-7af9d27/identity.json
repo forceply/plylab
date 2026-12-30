@@ -1,0 +1,1 @@
+{"fixture_sha256": "777ebddfc09d27c4fd0caea44b77fc7932c7d158a407f9245c25a94816c8d5b9", "actual_registry_archives": {"rust": "1b8d8698dba43098c62037a0bf0ee644275a1f96ce5c5ead2a65db2eca9e9cd3", "npm": "334361aa3a7fa8e80dd3f15a7d519858a129f999bc95e4257e4cb8e1d7fc4c6a"}, "all_exact_locks": true}

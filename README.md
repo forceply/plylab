@@ -84,3 +84,5 @@ a replacement for the existing 25K paired or 10M corpus qualification.
 ### Partial tournament observation differential
 
 The [partial-room qualification](openspec/changes/qualify-partial-room-observations/proposal.md) exercises exact published PlyResults native and npm WASM with fictional, independently expected team/individual standings, mixed board colors, incomplete and final matches, identifier scope, duplicate/quarantine conservation and resource refusal. Run `lanes/room-partial/run.sh /path/to/fresh-receipt` with Rust 1.97.1, Node 24 and Python 3.11+. This is experimental caller-supplied projection coverage only, not live Chess.com provider qualification or official standings.
+
+[Hosted exact evidence](docs/evidence/partial-room-7af9d27/README.md) passed all eight authored cases and independent planted wrong-result checks.
