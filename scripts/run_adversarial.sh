@@ -90,6 +90,16 @@ if [[ "$mode" == extended ]]; then
 fi
 "$CARGO_TARGET_DIR/debug/query-differential" fixtures/cases/adversarial-query-001.pgn "$work/query" "${query_args[@]}" > "$receipt/query-native.json"
 "$py" scripts/adversarial_oracle.py queries fixtures/cases/adversarial-query-001.pgn "$receipt/query-native.json" "${oracle_args[@]}" > "$receipt/query-oracle.json"
+# Additional independent missing-fact and query error lane, same compiled binary.
+python3 - <<'PYFACT'
+import json,hashlib,pathlib
+f=json.load(open("fixtures/query-facts-qualification.json"));b=pathlib.Path(f["path"]).read_bytes()
+assert len(b)==f["bytes"] and hashlib.sha256(b).hexdigest()==f["sha256"]
+PYFACT
+mkdir "$work/query-facts"
+"$CARGO_TARGET_DIR/debug/query-differential" fixtures/cases/query-missing-facts-001.pgn "$work/query-facts" --facts > "$receipt/query-facts-native.json"
+"$py" scripts/query_facts_oracle.py fixtures/cases/query-missing-facts-001.pgn "$receipt/query-facts-native.json" > "$receipt/query-facts-oracle.json"
+
 if [[ "$mode" == extended ]]; then
   # Official Scid also reopens the independently produced ScidVault archive.
   "$oracle" scripts/adversarial-scid-oracle.tcl export "$work/query/native-scid/database.si4" "$receipt/native-scid-reopened.pgn" > "$receipt/native-scid-reopened.txt"

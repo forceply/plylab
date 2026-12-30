@@ -1,0 +1,7 @@
+{
+  "path": "fixtures/cases/query-missing-facts-001.pgn",
+  "sha256": "610a17ca72370709b5579946e67f6b70647b16fba320226d4025617a09d41452",
+  "bytes": 882,
+  "license": "MIT",
+  "origin": "PlyLab authored derivative of adversarial-query-001.pgn; slot 4 WhiteElo ?, slot 6 omitted, otherwise same legal synthetic games"
+}

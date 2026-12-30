@@ -1,9 +1,9 @@
 name: Adversarial ecosystem differential
 on:
   pull_request:
-    paths: ['consumers/**','scripts/adversarial*','scripts/run_adversarial.sh','fixtures/**','manifests/**','openspec/**','.github/workflows/adversarial-differential.yml']
+    paths: ['consumers/**','scripts/adversarial*','scripts/query_facts_oracle.py','scripts/run_adversarial.sh','fixtures/**','manifests/**','openspec/**','.github/workflows/adversarial-differential.yml']
   push:
-    paths: ['consumers/**','scripts/adversarial*','scripts/run_adversarial.sh','fixtures/**','manifests/**','openspec/**','.github/workflows/adversarial-differential.yml']
+    paths: ['consumers/**','scripts/adversarial*','scripts/query_facts_oracle.py','scripts/run_adversarial.sh','fixtures/**','manifests/**','openspec/**','.github/workflows/adversarial-differential.yml']
   workflow_dispatch:
     inputs:
       extended:
@@ -30,6 +30,7 @@ jobs:
           node-version: '24.13.0'
       - run: rustup toolchain install 1.97.1 --profile minimal --component rustfmt --component clippy
       - run: npx --yes @fission-ai/openspec@1.16.0 validate expand-adversarial-differential-lanes --strict --no-interactive
+      - run: npx --yes @fission-ai/openspec@1.16.0 validate qualify-typed-query-missing-facts --strict --no-interactive
       - run: scripts/run_adversarial.sh "$RUNNER_TEMP/adversarial-smoke" smoke
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
