@@ -1,0 +1,3 @@
+# Preserve exact official PGN output bytes, including its final blank delimiter.
+official-si4.pgn -whitespace
+official-si5.pgn -whitespace
