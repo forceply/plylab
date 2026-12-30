@@ -1,0 +1,176 @@
+{
+  "source": "e46155ebfe5fbe20e40306c585f78490c1f524fc",
+  "runs": [
+    {
+      "conclusion": "success",
+      "databaseId": 52781672948,
+      "headSha": "e46155ebfe5fbe20e40306c585f78490c1f524fc",
+      "name": "Partial tournament observation differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163371872194,
+          "name": "room-observations",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52781672906,
+      "headSha": "e46155ebfe5fbe20e40306c585f78490c1f524fc",
+      "name": "PlyLab scaffold sanity (not integration qualification)",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163371873264,
+          "name": "manifest-and-openspec",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "databaseId": 163371873883,
+          "name": "Previous published native subset (one exact independent case)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52781673074,
+      "headSha": "e46155ebfe5fbe20e40306c585f78490c1f524fc",
+      "name": "Rich ChessBase reader differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163371873343,
+          "name": "multi",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "databaseId": 163371875903,
+          "name": "competitor",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52781673195,
+      "headSha": "e46155ebfe5fbe20e40306c585f78490c1f524fc",
+      "name": "Multi-record ChessBase reader differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163371873836,
+          "name": "multi",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "databaseId": 163371876818,
+          "name": "competitor",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52781673168,
+      "headSha": "e46155ebfe5fbe20e40306c585f78490c1f524fc",
+      "name": "Rich PGN storage roundtrip differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163371873316,
+          "name": "roundtrip",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52781673466,
+      "headSha": "e46155ebfe5fbe20e40306c585f78490c1f524fc",
+      "name": "CC0 opening transposition differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163371874147,
+          "name": "transpositions",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52781672968,
+      "headSha": "e46155ebfe5fbe20e40306c585f78490c1f524fc",
+      "name": "Adversarial ecosystem differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163371874088,
+          "name": "bounded-smoke",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "databaseId": 163371876910,
+          "name": "extended",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52781673041,
+      "headSha": "e46155ebfe5fbe20e40306c585f78490c1f524fc",
+      "name": "Exhaustive Chess960 differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163371874071,
+          "name": "exhaustive (ubuntu-24.04-arm)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "databaseId": 163371875046,
+          "name": "exhaustive (ubuntu-24.04)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52781673226,
+      "headSha": "e46155ebfe5fbe20e40306c585f78490c1f524fc",
+      "name": "Current published ecosystem smoke",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163371874508,
+          "name": "exact-current (ubuntu-24.04-arm, 22, linux-arm64-node22)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "databaseId": 163371874987,
+          "name": "exact-current (ubuntu-24.04, 24, chromium webkit, linux-x64-node24-browsers)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}

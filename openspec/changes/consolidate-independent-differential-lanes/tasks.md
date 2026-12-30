@@ -1,4 +1,5 @@
 - [x] 1.1 Merge the exact three independently qualified branch tips and preserve complete provenance/evidence.
 - [x] 1.2 Verify all detailed OpenSpec changes and confirm no lane test or identity gate was altered.
-- [ ] 1.3 Run and independently audit all three lane workflows on the same exact combined source revision.
-- [ ] 1.4 Record durable combined qualification and any triggered shared regression-check result; owner review before main merge.
+- [x] 1.3 Run and independently audit all three lane workflows on the same exact combined source revision.
+- [x] 1.4 Record durable combined qualification and all triggered shared regression-check results.
+- [ ] 1.5 Owner review before main merge.

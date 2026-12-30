@@ -98,3 +98,5 @@ These independent lanes complement the existing shared-rule, PGN, query and stor
 | [Exhaustive Chess960](docs/evidence/chess960-a88a3fc/README.md) | Attributed immutable MIT cozy-chess SFEN starts; mathematical regeneration and isolated python-chess oracle | All 960 starts, 2,540 positions, 46,694 complete legal transitions, 168 typed PGN records, equivalent castling-right encodings; exact Rust/JS/WASM on Linux x64 and ARM64. No claim of all possible Chess960 positions. |
 
 The [integration acceptance proposal](openspec/changes/consolidate-independent-differential-lanes/proposal.md) preserves each separate exact qualification, provenance record and scope, and requires same-revision combined workflow qualification before integration.
+
+[Exact combined qualification evidence](docs/evidence/combined-differential-e46155e/README.md): all three lane workflows and all six triggered shared regression workflows passed on the same combined revision.
