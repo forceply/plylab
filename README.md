@@ -86,3 +86,15 @@ a replacement for the existing 25K paired or 10M corpus qualification.
 The [partial-room qualification](openspec/changes/qualify-partial-room-observations/proposal.md) exercises exact published PlyResults native and npm WASM with fictional, independently expected team/individual standings, mixed board colors, incomplete and final matches, identifier scope, duplicate/quarantine conservation and resource refusal. Run `lanes/room-partial/run.sh /path/to/fresh-receipt` with Rust 1.97.1, Node 24 and Python 3.11+. This is experimental caller-supplied projection coverage only, not live Chess.com provider qualification or official standings.
 
 [Hosted exact evidence](docs/evidence/partial-room-7af9d27/README.md) passed all eight authored cases and independent planted wrong-result checks.
+
+### Consolidated differential qualification
+
+These independent lanes complement the existing shared-rule, PGN, query and storage checks. Their test data and result scopes are intentionally distinct; no aggregate product speed claim follows.
+
+| Lane | Lawful source / independent reference | Independently qualified scope |
+| --- | --- | --- |
+| [Partial tournament observations](docs/evidence/partial-room-7af9d27/README.md) | Original MIT fictional rooms; hand-computed score and conservation expectations | 8 cases, 35 source occurrences in analyzed cases; exact published Rust/Node WASM outputs and 4 planted wrong-result rejections. No live-provider or official standings claim. |
+| [Opening transpositions](docs/evidence/opening-transpositions-a4759dd/README.md) | Exact CC0 [Lichess opening definitions](lanes/opening-transpositions/data/README.md); isolated pinned python-chess oracle | 3,865 lines, 37,700 plies, 41,565 Board96 roundtrips, 590 intermediate transposition groups, 14 exact query witnesses across five native paths, 5 planted negative controls. Fictional standard-mainline projection, not played games. |
+| [Exhaustive Chess960](docs/evidence/chess960-a88a3fc/README.md) | Attributed immutable MIT cozy-chess SFEN starts; mathematical regeneration and isolated python-chess oracle | All 960 starts, 2,540 positions, 46,694 complete legal transitions, 168 typed PGN records, equivalent castling-right encodings; exact Rust/JS/WASM on Linux x64 and ARM64. No claim of all possible Chess960 positions. |
+
+The [integration acceptance proposal](openspec/changes/consolidate-independent-differential-lanes/proposal.md) preserves each separate exact qualification, provenance record and scope, and requires same-revision combined workflow qualification before integration.
