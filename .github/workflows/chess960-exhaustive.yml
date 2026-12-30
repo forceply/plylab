@@ -1,0 +1,39 @@
+name: Exhaustive Chess960 differential
+on:
+  pull_request:
+    paths: ['fixtures/external/cozy-chess/**','scripts/chess960_oracle.py','scripts/run_chess960.sh','consumers/adversarial-native/**','consumers/current-js/check-chess960.mjs','consumers/current-js/package*.json','openspec/changes/qualify-exhaustive-chess960/**','.github/workflows/chess960-exhaustive.yml']
+  push:
+    paths: ['fixtures/external/cozy-chess/**','scripts/chess960_oracle.py','scripts/run_chess960.sh','consumers/adversarial-native/**','consumers/current-js/check-chess960.mjs','consumers/current-js/package*.json','openspec/changes/qualify-exhaustive-chess960/**','.github/workflows/chess960-exhaustive.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '20 4 * * 5'
+permissions:
+  contents: read
+concurrency:
+  group: chess960-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+jobs:
+  exhaustive:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.13.0'
+      - run: rustup toolchain install 1.97.1 --profile minimal --component rustfmt --component clippy
+      - run: npx --yes @fission-ai/openspec@1.16.0 validate qualify-exhaustive-chess960 --strict --no-interactive
+      - run: scripts/run_chess960.sh "$RUNNER_TEMP/chess960"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: chess960-${{ matrix.runner }}
+          path: ${{ runner.temp }}/chess960/
+          if-no-files-found: warn
+          retention-days: 30

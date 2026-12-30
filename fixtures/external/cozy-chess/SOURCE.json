@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "repository": "https://github.com/analog-hors/cozy-chess",
+  "revision": "1d8a04d1510071931132ce11e988ced0d41807c8",
+  "source_path": "cozy-chess/src/board/test_data/chess960_start_positions.sfens",
+  "source_git_blob_sha1": "efda2bf06f0bd8a93f59643afe26cdc4004c4d34",
+  "source_sha256": "ea4653b0b329e87d7977263ad0f1db0f38b3d50d76edfe47b32accbb96a2b707",
+  "source_bytes": 54720,
+  "source_lines": 960,
+  "license": "MIT",
+  "license_path": "LICENSE",
+  "license_sha256": "c842e98d11e9c162fd785d273ecf0fdde064d3d01472861ac59ffe0242e02c56",
+  "attribution": "Copyright (c) 2021 analog-hors",
+  "scope": "Pure mathematically enumerable chess960 SFEN starts, independently regenerated and checked against the pinned separate python-chess public API. No upstream implementation source or personal data imported."
+}
