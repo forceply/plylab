@@ -1,0 +1,4 @@
+- [x] Author and independently verify bounded fixture and semantic/query expectations.
+- [x] Implement independent official SI4/SI5 create/export adapter and exact published reader test.
+- [x] Qualify hosted exact artifacts, raw source/official export/typed read and negative control, document limitations.
+- [ ] Independent review and merge.

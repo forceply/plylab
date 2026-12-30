@@ -1,0 +1,36 @@
+name: Official SI4-SI5 cross-format typed query
+on:
+  push:
+    paths: ['scripts/scid_cross_format*','scripts/run_scid_cross_format.sh','consumers/current-native/src/bin/scid_cross_format.rs','openspec/changes/qualify-scid-cross-format-query/**','.github/workflows/scid-cross-format-query.yml']
+  pull_request:
+    paths: ['scripts/scid_cross_format*','scripts/run_scid_cross_format.sh','consumers/current-native/src/bin/scid_cross_format.rs','openspec/changes/qualify-scid-cross-format-query/**','.github/workflows/scid-cross-format-query.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '40 4 * * 6'
+permissions:
+  contents: read
+concurrency:
+  group: scid-cross-format-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+jobs:
+  independent:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.13.0'
+      - run: rustup toolchain install 1.97.1 --profile minimal --component rustfmt --component clippy
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends cmake tcl-dev python3-venv
+      - run: npx --yes @fission-ai/openspec@1.16.0 validate qualify-scid-cross-format-query --strict --no-interactive
+      - run: scripts/run_scid_cross_format.sh "$RUNNER_TEMP/scid-cross-format"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: scid-cross-format
+          path: ${{ runner.temp }}/scid-cross-format/
+          if-no-files-found: warn
+          retention-days: 30

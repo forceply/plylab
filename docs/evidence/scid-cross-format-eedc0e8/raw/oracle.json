@@ -1,0 +1,158 @@
+{
+  "games": 12,
+  "decoded_plies": 3112,
+  "facts": {
+    "all": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "rating_high": [
+      1,
+      2,
+      5,
+      7,
+      8,
+      12
+    ],
+    "rating_not_high": [
+      3,
+      10
+    ],
+    "missing_rating": [
+      4,
+      6,
+      9,
+      11
+    ],
+    "present_rating": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      8,
+      10,
+      12
+    ],
+    "rating_or_alpha": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      8,
+      10,
+      12
+    ],
+    "rating_and_e4": [
+      1,
+      2,
+      5,
+      8
+    ],
+    "not_rating_and_e4": [],
+    "missing_or_high": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12
+    ],
+    "nonempty": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12
+    ],
+    "length0": [
+      9
+    ],
+    "length1023": [
+      10
+    ],
+    "length1024": [
+      11
+    ],
+    "length1025": [
+      12
+    ],
+    "long": [
+      11,
+      12
+    ],
+    "long_and_missing": [
+      11
+    ],
+    "not_long": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "position_e4": [
+      1,
+      2,
+      5,
+      6,
+      8
+    ]
+  },
+  "openings": {
+    "e4_all": {
+      "count": 5,
+      "continuations": {
+        "2356": 2,
+        "2226": 2,
+        "2868": 1
+      }
+    },
+    "nf3_all": {
+      "count": 4,
+      "continuations": {
+        "2291": 1,
+        "2942": 3
+      }
+    },
+    "nf3_long": {
+      "count": 2,
+      "continuations": {
+        "2942": 2
+      }
+    }
+  },
+  "official_formats": [
+    "si4",
+    "si5"
+  ],
+  "exact_decoded_words": true,
+  "negative_control": "1024-ply body misclassified as zero rejected",
+  "source_sha256": "58d0b2a10cc3d0a351a499a845b0410ec5f3c169c0e5e94285379ba0eeef3c0b"
+}
