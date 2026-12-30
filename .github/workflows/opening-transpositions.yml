@@ -1,9 +1,9 @@
 name: CC0 opening transposition differential
 on:
   push:
-    paths: ['lanes/opening-transpositions/**','openspec/changes/qualify-opening-transpositions/**','.github/workflows/opening-transpositions.yml']
+    paths: ['openspec/changes/consolidate-independent-differential-lanes/**', 'lanes/opening-transpositions/**','openspec/changes/qualify-opening-transpositions/**','.github/workflows/opening-transpositions.yml']
   pull_request:
-    paths: ['lanes/opening-transpositions/**','openspec/changes/qualify-opening-transpositions/**','.github/workflows/opening-transpositions.yml']
+    paths: ['openspec/changes/consolidate-independent-differential-lanes/**', 'lanes/opening-transpositions/**','openspec/changes/qualify-opening-transpositions/**','.github/workflows/opening-transpositions.yml']
   schedule:
     - cron: '10 4 * * 6'
   workflow_dispatch:

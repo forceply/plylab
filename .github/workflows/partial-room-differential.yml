@@ -1,9 +1,9 @@
 name: Partial tournament observation differential
 on:
   push:
-    paths: ['lanes/room-partial/**','openspec/changes/qualify-partial-room-observations/**','.github/workflows/partial-room-differential.yml']
+    paths: ['openspec/changes/consolidate-independent-differential-lanes/**', 'lanes/room-partial/**','openspec/changes/qualify-partial-room-observations/**','.github/workflows/partial-room-differential.yml']
   pull_request:
-    paths: ['lanes/room-partial/**','openspec/changes/qualify-partial-room-observations/**','.github/workflows/partial-room-differential.yml']
+    paths: ['openspec/changes/consolidate-independent-differential-lanes/**', 'lanes/room-partial/**','openspec/changes/qualify-partial-room-observations/**','.github/workflows/partial-room-differential.yml']
   schedule:
     - cron: '40 4 * * 5'
   workflow_dispatch:
