@@ -1,0 +1,4 @@
+- [x] 1.1 Authored fixture and independent score/conservation oracle with planted negative controls.
+- [x] 1.2 Exact Rust and npm package lock/identity, typed and JSON native plus WASM parity entrypoints.
+- [x] 1.3 Full local runner and strict OpenSpec qualification.
+- [ ] 1.4 Exact hosted scheduled/PR workflow qualification.

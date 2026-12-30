@@ -1,0 +1,31 @@
+name: Partial tournament observation differential
+on:
+  push:
+    paths: ['lanes/room-partial/**','openspec/changes/qualify-partial-room-observations/**','.github/workflows/partial-room-differential.yml']
+  pull_request:
+    paths: ['lanes/room-partial/**','openspec/changes/qualify-partial-room-observations/**','.github/workflows/partial-room-differential.yml']
+  schedule:
+    - cron: '40 4 * * 5'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  room-observations:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.13.0'
+      - run: rustup toolchain install 1.97.1 --profile minimal --component clippy --component rustfmt
+      - run: npx --yes @fission-ai/openspec@1.16.0 validate qualify-partial-room-observations --strict --no-interactive
+      - run: lanes/room-partial/run.sh "$RUNNER_TEMP/partial-room-receipt"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: partial-room-differential
+          path: ${{ runner.temp }}/partial-room-receipt/
+          if-no-files-found: warn

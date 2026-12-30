@@ -80,3 +80,7 @@ a replacement for the existing 25K paired or 10M corpus qualification.
 [Rich storage roundtrip differential](docs/evidence/rich-storage-9d94e67/README.md) qualifies eight annotated and nonstandard games from durable PgnVault through all three PlyByte profiles, reopen and re-export with complete typed identity and independent semantic checks. All 24 profile records passed.
 
 [Typed query missing-facts differential](docs/evidence/query-facts-f98eb0e/README.md) verifies three-valued Boolean predicates, ordered pagination and cursor/cancellation/invalid-leaf refusal across three exact published native drivers.
+
+### Partial tournament observation differential
+
+The [partial-room qualification](openspec/changes/qualify-partial-room-observations/proposal.md) exercises exact published PlyResults native and npm WASM with fictional, independently expected team/individual standings, mixed board colors, incomplete and final matches, identifier scope, duplicate/quarantine conservation and resource refusal. Run `lanes/room-partial/run.sh /path/to/fresh-receipt` with Rust 1.97.1, Node 24 and Python 3.11+. This is experimental caller-supplied projection coverage only, not live Chess.com provider qualification or official standings.
