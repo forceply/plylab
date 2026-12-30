@@ -1,4 +1,4 @@
 - [x] 1.1 Dataset-level CC0 provenance, exact source and derived artifact manifest.
 - [x] 1.2 Independent legal replay and deterministic transposition/witness oracle.
 - [x] 1.3 Exact native five-driver local qualification, planted negatives, strict OpenSpec.
-- [ ] 1.4 Hosted exact lane and retained receipt.
+- [x] 1.4 Hosted exact lane and retained receipt.
