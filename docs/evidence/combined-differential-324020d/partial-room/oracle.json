@@ -1,0 +1,1 @@
+{"cases": 8, "observations": 35, "exact_native_wasm_parity": true, "independent_expected_scores": true, "planted_wrong_results_rejected": 4, "scope": "authored caller room projections only; no live provider claim"}

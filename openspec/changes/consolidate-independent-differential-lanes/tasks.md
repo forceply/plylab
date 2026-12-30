@@ -6,6 +6,6 @@
 
 - [x] 2.1 Merge the exact independently qualified SI4/SI5 branch with complete original raw receipt and retain three-lane history.
 - [x] 2.2 Verify all four lane source and oracle identities unchanged; add only umbrella push/PR trigger paths and validate strict.
-- [ ] 2.3 Run and independently audit all four lane workflows on the same expanded exact source revision.
-- [ ] 2.4 Record durable expanded qualification and all triggered shared regression-check results.
+- [x] 2.3 Run and independently audit all four lane workflows on the same expanded exact source revision.
+- [x] 2.4 Record durable expanded qualification and all triggered shared regression-check results.
 - [ ] 2.5 Owner review before main merge.

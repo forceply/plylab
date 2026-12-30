@@ -101,3 +101,5 @@ These independent lanes complement the existing shared-rule, PGN, query and stor
 The [integration acceptance proposal](openspec/changes/consolidate-independent-differential-lanes/proposal.md) preserves each separate exact qualification, provenance record and scope, and requires same-revision combined workflow qualification before integration. The original three-lane receipt is historical; the expanded four-lane matrix is required before main review.
 
 [Exact combined qualification evidence](docs/evidence/combined-differential-e46155e/README.md): all three lane workflows and all six triggered shared regression workflows passed on the same combined revision.
+
+[Expanded exact four-lane qualification](docs/evidence/combined-differential-324020d/README.md): all four independent lanes and all six triggered shared regression workflows passed on one new combined revision. Original three-lane and fourth standalone evidence remain immutable.
