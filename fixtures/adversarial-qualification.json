@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "fixtures": [
+    {
+      "path": "fixtures/cases/adversarial-query-001.pgn",
+      "sha256": "557c6cb04a6694865ce3c821f4f18a5f0951b99056e789f45a5e7090a51d4b07",
+      "bytes": 902,
+      "license": "MIT",
+      "origin": "PlyLab independently authored synthetic mainline fixture"
+    },
+    {
+      "path": "fixtures/imported/pgnvault/native-parity.pgn",
+      "sha256": "9a4ca35ec34c4b1ee9926b5ffdfb4d357a52f8468145c9899000464c5318b1e2",
+      "bytes": 387,
+      "license": "MIT",
+      "origin": "existing admitted upstream PgnVault synthetic fixture in fixtures/upstream-admitted-fixtures.json"
+    },
+    {
+      "path": "fixtures/imported/pgnvault/checked-export-rich.pgn",
+      "sha256": "82393cd060845a56140da469494be2e9262e706d0756dc5380d8bc31e66d7f8c",
+      "bytes": 660,
+      "license": "MIT",
+      "origin": "existing admitted upstream PgnVault synthetic fixture in fixtures/upstream-admitted-fixtures.json"
+    }
+  ],
+  "oracle": {
+    "python-chess": {
+      "version": "1.11.2",
+      "license": "GPL-3.0-or-later",
+      "boundary": "separate Python API process, hash pinned scripts/oracle-requirements.txt"
+    },
+    "official_scid": {
+      "revision": "4a0d935680980ef135db089d7292bac18f76b1ca",
+      "repository": "https://github.com/benini/scid",
+      "license": "GPL per pinned COPYING with named exceptions; no source, executable or bundled artifacts redistributed",
+      "boundary": "separate unmodified official executable/Tcl public command only, no source copied or read; version pinned existing ScidVault conformance workflow",
+      "license_url": "https://github.com/benini/scid/blob/4a0d935680980ef135db089d7292bac18f76b1ca/COPYING"
+    }
+  },
+  "seed": 88288845906242
+}

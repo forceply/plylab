@@ -59,3 +59,16 @@ The separately versioned [current cohort](manifests/registry-current-2026-12-29.
 ### Paired 25K released-cohort performance checkpoint
 
 The [paired 25K native evidence](docs/evidence/paired-25k-372f549/README.md) records six alternating previous/current trials on actual public CC0 games, full independently checked canonical typed/PGN parity, separate import/index/query/export/resource stages, all raw samples and adverse cells. This is a single Linux x64 workflow comparison, not universal performance or larger-corpus admission. To repeat deliberately use the **Paired native 25K published cohorts** workflow dispatch. The initial header-normalization diagnosis and planted negative checks are retained.
+
+### Adversarial differential lane
+
+The [adversarial proposal](openspec/changes/expand-adversarial-differential-lanes/proposal.md)
+adds deterministic complete legal transitions (Rust/JS plus separate
+python-chess oracle), rich typed PGN native/WASM trees and strict rejection,
+and independent ordered query/explorer comparisons across PgnVault, PlyByte
+and ScidVault. A bounded weekly/explicit extended lane adds independently
+built official Scid SI4 import/export and comparable warmed legal-set
+diagnostic timings. This is scoped synthetic correctness coverage, not
+a replacement for the existing 25K paired or 10M corpus qualification.
+
+[Hosted differential qualification](docs/evidence/adversarial-f1d7da8/README.md) passed 614 positions and 18,802 complete legal transitions, eight rich PGNs, and independent official SI4 creation/reopen. The receipt preserves scoped diagnostic timing and all qualification boundaries.
