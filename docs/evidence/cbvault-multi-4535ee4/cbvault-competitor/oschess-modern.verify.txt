@@ -1,0 +1,17 @@
+records verified   4 in 0.0 s (8288 records/s)
+games              4
+analyses           0
+guiding texts      0
+unknown kind       0
+deleted            0
+chess960           0
+set-up starts      0
+main-line plies    16
+all plies          16
+null moves         0
+en passant         0
+promotion captures 0 (0 with captured != promoted piece)
+annotated          4
+  incomplete       0
+  past the end     0 (0 annotations moved to the last move)
+failures           0

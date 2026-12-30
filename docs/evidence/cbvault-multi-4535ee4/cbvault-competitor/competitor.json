@@ -1,0 +1,115 @@
+{
+  "scope": "four active authored ordinary games; no timing or malformed/deleted/non-game equivalence inferred",
+  "results": [
+    {
+      "family": "classic",
+      "status": "exact-common-projection",
+      "differences": [],
+      "actual": [
+        {
+          "moves": "e2e4 e7e5 g1f3 b8c6",
+          "white": "Morphy",
+          "black": "Anderssen",
+          "event": "Paris",
+          "result": "1-0",
+          "comment": "Authored comment 1",
+          "nags": [
+            1
+          ],
+          "mainline_only": true
+        },
+        {
+          "moves": "d2d4 d7d5 c2c4 e7e6",
+          "white": "Morphy",
+          "black": "Anderssen",
+          "event": "Paris",
+          "result": "1-0",
+          "comment": "Authored comment 2",
+          "nags": [
+            1
+          ],
+          "mainline_only": true
+        },
+        {
+          "moves": "c2c4 e7e5 b1c3 g8f6",
+          "white": "Morphy",
+          "black": "Anderssen",
+          "event": "Paris",
+          "result": "1-0",
+          "comment": "Authored comment 3",
+          "nags": [
+            1
+          ],
+          "mainline_only": true
+        },
+        {
+          "moves": "g1f3 d7d5 d2d4 g8f6",
+          "white": "Morphy",
+          "black": "Anderssen",
+          "event": "Paris",
+          "result": "1-0",
+          "comment": "Authored comment 4",
+          "nags": [
+            1
+          ],
+          "mainline_only": true
+        }
+      ]
+    },
+    {
+      "family": "modern",
+      "status": "exact-common-projection",
+      "differences": [],
+      "actual": [
+        {
+          "moves": "e2e4 e7e5 g1f3 b8c6",
+          "white": "Morphy",
+          "black": "Anderssen",
+          "event": "Paris",
+          "result": "1-0",
+          "comment": "Authored comment 1",
+          "nags": [
+            1
+          ],
+          "mainline_only": true
+        },
+        {
+          "moves": "d2d4 d7d5 c2c4 e7e6",
+          "white": "Morphy",
+          "black": "Anderssen",
+          "event": "Paris",
+          "result": "1-0",
+          "comment": "Authored comment 2",
+          "nags": [
+            1
+          ],
+          "mainline_only": true
+        },
+        {
+          "moves": "c2c4 e7e5 b1c3 g8f6",
+          "white": "Morphy",
+          "black": "Anderssen",
+          "event": "Paris",
+          "result": "1-0",
+          "comment": "Authored comment 3",
+          "nags": [
+            1
+          ],
+          "mainline_only": true
+        },
+        {
+          "moves": "g1f3 d7d5 d2d4 g8f6",
+          "white": "Morphy",
+          "black": "Anderssen",
+          "event": "Paris",
+          "result": "1-0",
+          "comment": "Authored comment 4",
+          "nags": [
+            1
+          ],
+          "mainline_only": true
+        }
+      ]
+    }
+  ]
+}

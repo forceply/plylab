@@ -1,0 +1,52 @@
+name: Multi-record ChessBase reader differential
+on:
+  push:
+    paths: ['consumers/**','scripts/fixture-generators/**','scripts/cbvault_multi_oracle.py','scripts/run_cbvault_multi.sh','.github/workflows/cbvault-multi-differential.yml']
+  pull_request:
+    paths: ['consumers/**','scripts/fixture-generators/**','scripts/cbvault_multi_oracle.py','scripts/run_cbvault_multi.sh','.github/workflows/cbvault-multi-differential.yml']
+  schedule:
+    - cron: '25 4 * * 3'
+  workflow_dispatch:
+    inputs:
+      extended:
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  multi:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.13.0'
+      - run: rustup toolchain install 1.97.1 --profile minimal --component rustfmt --component clippy
+      - run: scripts/run_cbvault_multi.sh "$RUNNER_TEMP/cbvault-multi" smoke
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: cbvault-multi
+          path: ${{ runner.temp }}/cbvault-multi/
+  competitor:
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.extended) || (github.event_name == 'push' && github.ref == 'refs/heads/feat/cbvault-independent-reader-differential')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.13.0'
+      - run: rustup toolchain install 1.97.1 --profile minimal --component rustfmt --component clippy
+      - run: rustup toolchain install 1.98.1 --profile minimal
+      - run: scripts/run_cbvault_multi.sh "$RUNNER_TEMP/cbvault-competitor" extended
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: cbvault-competitor
+          path: ${{ runner.temp }}/cbvault-competitor/
