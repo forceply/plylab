@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "source_sha256": "610a17ca72370709b5579946e67f6b70647b16fba320226d4025617a09d41452",
+  "expected": {
+    "rating_high": [
+      1,
+      2,
+      5,
+      7,
+      8
+    ],
+    "rating_not_high": [
+      3
+    ],
+    "missing_rating": [
+      4,
+      6
+    ],
+    "present_rating": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      8
+    ],
+    "rating_or_alpha": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      8
+    ],
+    "rating_and_e4": [
+      1,
+      2,
+      5,
+      8
+    ],
+    "not_rating_and_e4": [],
+    "missing_or_high": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "negative_control": "unknown-as-false negation rejected"
+}
