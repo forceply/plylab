@@ -1,0 +1,2 @@
+- [x] 1.1 Local fixture, independent exact facts across three native drivers and specific refusal cases, planted negative.
+- [ ] 1.2 Hosted exact qualification and independent raw receipt.
