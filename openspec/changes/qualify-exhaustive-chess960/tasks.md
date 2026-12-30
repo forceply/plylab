@@ -1,0 +1,4 @@
+- [x] Admit pinned MIT mathematical fixture and verify its explicit license.
+- [x] Implement independent exact all960 generator, finite castling topology and typed PGN replay.
+- [x] Execute exact hosted native/JS/WASM/oracle qualification, review raw artifacts and any discrepancy.
+- [ ] Independent owner review and merge.
