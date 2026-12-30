@@ -1,0 +1,2038 @@
+{
+  "positions": 2540,
+  "legal_transitions": 46694,
+  "seed": 88288845906242,
+  "input_sha256": "853720776b8bd2372cd1c414a8d2af10bbd8e716625e82daf7483fd270e3fdfd",
+  "all960_convention_equivalence": 960,
+  "groups": {
+    "all960-shredder": 960,
+    "all960-xfen": 960,
+    "clear-castle": 84,
+    "blocked-castle": 210,
+    "attacked-castle": 326
+  },
+  "actual_clear_castles": 84,
+  "pgn": {
+    "games": 168,
+    "source_sha256": "3ab479a60c9c70183e5a770d51d940378e28c9133486182e087b9ef8f652c08b",
+    "oracle_projection": [
+      {
+        "event": "white-b-a-long-shredder",
+        "result": "*",
+        "initial_fen": "1k6/8/8/8/8/8/8/RK6 w A - 0 1",
+        "tree": [
+          {
+            "word": 1,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-a-long-xfen",
+        "result": "*",
+        "initial_fen": "1k6/8/8/8/8/8/8/RK6 w A - 0 1",
+        "tree": [
+          {
+            "word": 1,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-c-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1KR5 w C - 0 1",
+        "tree": [
+          {
+            "word": 129,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-c-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1KR5 w C - 0 1",
+        "tree": [
+          {
+            "word": 129,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-d-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1K1R4 w D - 0 1",
+        "tree": [
+          {
+            "word": 193,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-d-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1K1R4 w D - 0 1",
+        "tree": [
+          {
+            "word": 193,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-e-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1K2R3 w E - 0 1",
+        "tree": [
+          {
+            "word": 257,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-e-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1K2R3 w E - 0 1",
+        "tree": [
+          {
+            "word": 257,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-f-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1K3R2 w F - 0 1",
+        "tree": [
+          {
+            "word": 321,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-f-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1K3R2 w F - 0 1",
+        "tree": [
+          {
+            "word": 321,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-g-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1K4R1 w G - 0 1",
+        "tree": [
+          {
+            "word": 385,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-g-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1K4R1 w G - 0 1",
+        "tree": [
+          {
+            "word": 385,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-h-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1K5R w H - 0 1",
+        "tree": [
+          {
+            "word": 449,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-b-h-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1K5R w H - 0 1",
+        "tree": [
+          {
+            "word": 449,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-a-long-shredder",
+        "result": "*",
+        "initial_fen": "1k6/8/8/8/8/8/8/R1K5 w A - 0 1",
+        "tree": [
+          {
+            "word": 2,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-a-long-xfen",
+        "result": "*",
+        "initial_fen": "1k6/8/8/8/8/8/8/R1K5 w A - 0 1",
+        "tree": [
+          {
+            "word": 2,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-b-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1RK5 w B - 0 1",
+        "tree": [
+          {
+            "word": 66,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-b-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1RK5 w B - 0 1",
+        "tree": [
+          {
+            "word": 66,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-d-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2KR4 w D - 0 1",
+        "tree": [
+          {
+            "word": 194,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-d-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2KR4 w D - 0 1",
+        "tree": [
+          {
+            "word": 194,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-e-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2K1R3 w E - 0 1",
+        "tree": [
+          {
+            "word": 258,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-e-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2K1R3 w E - 0 1",
+        "tree": [
+          {
+            "word": 258,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-f-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2K2R2 w F - 0 1",
+        "tree": [
+          {
+            "word": 322,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-f-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2K2R2 w F - 0 1",
+        "tree": [
+          {
+            "word": 322,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-g-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2K3R1 w G - 0 1",
+        "tree": [
+          {
+            "word": 386,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-g-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2K3R1 w G - 0 1",
+        "tree": [
+          {
+            "word": 386,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-h-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2K4R w H - 0 1",
+        "tree": [
+          {
+            "word": 450,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-c-h-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2K4R w H - 0 1",
+        "tree": [
+          {
+            "word": 450,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-a-long-shredder",
+        "result": "*",
+        "initial_fen": "1k6/8/8/8/8/8/8/R2K4 w A - 0 1",
+        "tree": [
+          {
+            "word": 3,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-a-long-xfen",
+        "result": "*",
+        "initial_fen": "1k6/8/8/8/8/8/8/R2K4 w A - 0 1",
+        "tree": [
+          {
+            "word": 3,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-b-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1R1K4 w B - 0 1",
+        "tree": [
+          {
+            "word": 67,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-b-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1R1K4 w B - 0 1",
+        "tree": [
+          {
+            "word": 67,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-c-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2RK4 w C - 0 1",
+        "tree": [
+          {
+            "word": 131,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-c-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2RK4 w C - 0 1",
+        "tree": [
+          {
+            "word": 131,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-e-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3KR3 w E - 0 1",
+        "tree": [
+          {
+            "word": 259,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-e-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3KR3 w E - 0 1",
+        "tree": [
+          {
+            "word": 259,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-f-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3K1R2 w F - 0 1",
+        "tree": [
+          {
+            "word": 323,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-f-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3K1R2 w F - 0 1",
+        "tree": [
+          {
+            "word": 323,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-g-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3K2R1 w G - 0 1",
+        "tree": [
+          {
+            "word": 387,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-g-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3K2R1 w G - 0 1",
+        "tree": [
+          {
+            "word": 387,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-h-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3K3R w H - 0 1",
+        "tree": [
+          {
+            "word": 451,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-d-h-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3K3R w H - 0 1",
+        "tree": [
+          {
+            "word": 451,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-a-long-shredder",
+        "result": "*",
+        "initial_fen": "1k6/8/8/8/8/8/8/R3K3 w A - 0 1",
+        "tree": [
+          {
+            "word": 4,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-a-long-xfen",
+        "result": "*",
+        "initial_fen": "1k6/8/8/8/8/8/8/R3K3 w A - 0 1",
+        "tree": [
+          {
+            "word": 4,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-b-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1R2K3 w B - 0 1",
+        "tree": [
+          {
+            "word": 68,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-b-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1R2K3 w B - 0 1",
+        "tree": [
+          {
+            "word": 68,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-c-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2R1K3 w C - 0 1",
+        "tree": [
+          {
+            "word": 132,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-c-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2R1K3 w C - 0 1",
+        "tree": [
+          {
+            "word": 132,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-d-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3RK3 w D - 0 1",
+        "tree": [
+          {
+            "word": 196,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-d-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3RK3 w D - 0 1",
+        "tree": [
+          {
+            "word": 196,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-f-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/4KR2 w F - 0 1",
+        "tree": [
+          {
+            "word": 324,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-f-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/4KR2 w F - 0 1",
+        "tree": [
+          {
+            "word": 324,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-g-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/4K1R1 w G - 0 1",
+        "tree": [
+          {
+            "word": 388,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-g-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/4K1R1 w G - 0 1",
+        "tree": [
+          {
+            "word": 388,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-h-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/4K2R w H - 0 1",
+        "tree": [
+          {
+            "word": 452,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-e-h-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/4K2R w H - 0 1",
+        "tree": [
+          {
+            "word": 452,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-a-long-shredder",
+        "result": "*",
+        "initial_fen": "1k6/8/8/8/8/8/8/R4K2 w A - 0 1",
+        "tree": [
+          {
+            "word": 5,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-a-long-xfen",
+        "result": "*",
+        "initial_fen": "1k6/8/8/8/8/8/8/R4K2 w A - 0 1",
+        "tree": [
+          {
+            "word": 5,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-b-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1R3K2 w B - 0 1",
+        "tree": [
+          {
+            "word": 69,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-b-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1R3K2 w B - 0 1",
+        "tree": [
+          {
+            "word": 69,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-c-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2R2K2 w C - 0 1",
+        "tree": [
+          {
+            "word": 133,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-c-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2R2K2 w C - 0 1",
+        "tree": [
+          {
+            "word": 133,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-d-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3R1K2 w D - 0 1",
+        "tree": [
+          {
+            "word": 197,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-d-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3R1K2 w D - 0 1",
+        "tree": [
+          {
+            "word": 197,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-e-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/4RK2 w E - 0 1",
+        "tree": [
+          {
+            "word": 261,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-e-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/4RK2 w E - 0 1",
+        "tree": [
+          {
+            "word": 261,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-g-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/5KR1 w G - 0 1",
+        "tree": [
+          {
+            "word": 389,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-g-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/5KR1 w G - 0 1",
+        "tree": [
+          {
+            "word": 389,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-h-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/5K1R w H - 0 1",
+        "tree": [
+          {
+            "word": 453,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-f-h-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/5K1R w H - 0 1",
+        "tree": [
+          {
+            "word": 453,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-a-long-shredder",
+        "result": "*",
+        "initial_fen": "1k6/8/8/8/8/8/8/R5K1 w A - 0 1",
+        "tree": [
+          {
+            "word": 6,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-a-long-xfen",
+        "result": "*",
+        "initial_fen": "1k6/8/8/8/8/8/8/R5K1 w A - 0 1",
+        "tree": [
+          {
+            "word": 6,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-b-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1R4K1 w B - 0 1",
+        "tree": [
+          {
+            "word": 70,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-b-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/1R4K1 w B - 0 1",
+        "tree": [
+          {
+            "word": 70,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-c-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2R3K1 w C - 0 1",
+        "tree": [
+          {
+            "word": 134,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-c-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/2R3K1 w C - 0 1",
+        "tree": [
+          {
+            "word": 134,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-d-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3R2K1 w D - 0 1",
+        "tree": [
+          {
+            "word": 198,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-d-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/3R2K1 w D - 0 1",
+        "tree": [
+          {
+            "word": 198,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-e-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/4R1K1 w E - 0 1",
+        "tree": [
+          {
+            "word": 262,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-e-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/4R1K1 w E - 0 1",
+        "tree": [
+          {
+            "word": 262,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-f-long-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/5RK1 w F - 0 1",
+        "tree": [
+          {
+            "word": 326,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-f-long-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/5RK1 w F - 0 1",
+        "tree": [
+          {
+            "word": 326,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-h-short-shredder",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/6KR w H - 0 1",
+        "tree": [
+          {
+            "word": 454,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "white-g-h-short-xfen",
+        "result": "*",
+        "initial_fen": "k7/8/8/8/8/8/8/6KR w H - 0 1",
+        "tree": [
+          {
+            "word": 454,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-a-long-shredder",
+        "result": "*",
+        "initial_fen": "rk6/8/8/8/8/8/8/1K6 b a - 0 1",
+        "tree": [
+          {
+            "word": 3641,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-a-long-xfen",
+        "result": "*",
+        "initial_fen": "rk6/8/8/8/8/8/8/1K6 b a - 0 1",
+        "tree": [
+          {
+            "word": 3641,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-c-short-shredder",
+        "result": "*",
+        "initial_fen": "1kr5/8/8/8/8/8/8/K7 b c - 0 1",
+        "tree": [
+          {
+            "word": 3769,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-c-short-xfen",
+        "result": "*",
+        "initial_fen": "1kr5/8/8/8/8/8/8/K7 b c - 0 1",
+        "tree": [
+          {
+            "word": 3769,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-d-short-shredder",
+        "result": "*",
+        "initial_fen": "1k1r4/8/8/8/8/8/8/K7 b d - 0 1",
+        "tree": [
+          {
+            "word": 3833,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-d-short-xfen",
+        "result": "*",
+        "initial_fen": "1k1r4/8/8/8/8/8/8/K7 b d - 0 1",
+        "tree": [
+          {
+            "word": 3833,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-e-short-shredder",
+        "result": "*",
+        "initial_fen": "1k2r3/8/8/8/8/8/8/K7 b e - 0 1",
+        "tree": [
+          {
+            "word": 3897,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-e-short-xfen",
+        "result": "*",
+        "initial_fen": "1k2r3/8/8/8/8/8/8/K7 b e - 0 1",
+        "tree": [
+          {
+            "word": 3897,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-f-short-shredder",
+        "result": "*",
+        "initial_fen": "1k3r2/8/8/8/8/8/8/K7 b f - 0 1",
+        "tree": [
+          {
+            "word": 3961,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-f-short-xfen",
+        "result": "*",
+        "initial_fen": "1k3r2/8/8/8/8/8/8/K7 b f - 0 1",
+        "tree": [
+          {
+            "word": 3961,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-g-short-shredder",
+        "result": "*",
+        "initial_fen": "1k4r1/8/8/8/8/8/8/K7 b g - 0 1",
+        "tree": [
+          {
+            "word": 4025,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-g-short-xfen",
+        "result": "*",
+        "initial_fen": "1k4r1/8/8/8/8/8/8/K7 b g - 0 1",
+        "tree": [
+          {
+            "word": 4025,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-h-short-shredder",
+        "result": "*",
+        "initial_fen": "1k5r/8/8/8/8/8/8/K7 b h - 0 1",
+        "tree": [
+          {
+            "word": 4089,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-b-h-short-xfen",
+        "result": "*",
+        "initial_fen": "1k5r/8/8/8/8/8/8/K7 b h - 0 1",
+        "tree": [
+          {
+            "word": 4089,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-a-long-shredder",
+        "result": "*",
+        "initial_fen": "r1k5/8/8/8/8/8/8/1K6 b a - 0 1",
+        "tree": [
+          {
+            "word": 3642,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-a-long-xfen",
+        "result": "*",
+        "initial_fen": "r1k5/8/8/8/8/8/8/1K6 b a - 0 1",
+        "tree": [
+          {
+            "word": 3642,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-b-long-shredder",
+        "result": "*",
+        "initial_fen": "1rk5/8/8/8/8/8/8/K7 b b - 0 1",
+        "tree": [
+          {
+            "word": 3706,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-b-long-xfen",
+        "result": "*",
+        "initial_fen": "1rk5/8/8/8/8/8/8/K7 b b - 0 1",
+        "tree": [
+          {
+            "word": 3706,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-d-short-shredder",
+        "result": "*",
+        "initial_fen": "2kr4/8/8/8/8/8/8/K7 b d - 0 1",
+        "tree": [
+          {
+            "word": 3834,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-d-short-xfen",
+        "result": "*",
+        "initial_fen": "2kr4/8/8/8/8/8/8/K7 b d - 0 1",
+        "tree": [
+          {
+            "word": 3834,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-e-short-shredder",
+        "result": "*",
+        "initial_fen": "2k1r3/8/8/8/8/8/8/K7 b e - 0 1",
+        "tree": [
+          {
+            "word": 3898,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-e-short-xfen",
+        "result": "*",
+        "initial_fen": "2k1r3/8/8/8/8/8/8/K7 b e - 0 1",
+        "tree": [
+          {
+            "word": 3898,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-f-short-shredder",
+        "result": "*",
+        "initial_fen": "2k2r2/8/8/8/8/8/8/K7 b f - 0 1",
+        "tree": [
+          {
+            "word": 3962,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-f-short-xfen",
+        "result": "*",
+        "initial_fen": "2k2r2/8/8/8/8/8/8/K7 b f - 0 1",
+        "tree": [
+          {
+            "word": 3962,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-g-short-shredder",
+        "result": "*",
+        "initial_fen": "2k3r1/8/8/8/8/8/8/K7 b g - 0 1",
+        "tree": [
+          {
+            "word": 4026,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-g-short-xfen",
+        "result": "*",
+        "initial_fen": "2k3r1/8/8/8/8/8/8/K7 b g - 0 1",
+        "tree": [
+          {
+            "word": 4026,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-h-short-shredder",
+        "result": "*",
+        "initial_fen": "2k4r/8/8/8/8/8/8/K7 b h - 0 1",
+        "tree": [
+          {
+            "word": 4090,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-c-h-short-xfen",
+        "result": "*",
+        "initial_fen": "2k4r/8/8/8/8/8/8/K7 b h - 0 1",
+        "tree": [
+          {
+            "word": 4090,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-a-long-shredder",
+        "result": "*",
+        "initial_fen": "r2k4/8/8/8/8/8/8/1K6 b a - 0 1",
+        "tree": [
+          {
+            "word": 3643,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-a-long-xfen",
+        "result": "*",
+        "initial_fen": "r2k4/8/8/8/8/8/8/1K6 b a - 0 1",
+        "tree": [
+          {
+            "word": 3643,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-b-long-shredder",
+        "result": "*",
+        "initial_fen": "1r1k4/8/8/8/8/8/8/K7 b b - 0 1",
+        "tree": [
+          {
+            "word": 3707,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-b-long-xfen",
+        "result": "*",
+        "initial_fen": "1r1k4/8/8/8/8/8/8/K7 b b - 0 1",
+        "tree": [
+          {
+            "word": 3707,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-c-long-shredder",
+        "result": "*",
+        "initial_fen": "2rk4/8/8/8/8/8/8/K7 b c - 0 1",
+        "tree": [
+          {
+            "word": 3771,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-c-long-xfen",
+        "result": "*",
+        "initial_fen": "2rk4/8/8/8/8/8/8/K7 b c - 0 1",
+        "tree": [
+          {
+            "word": 3771,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-e-short-shredder",
+        "result": "*",
+        "initial_fen": "3kr3/8/8/8/8/8/8/K7 b e - 0 1",
+        "tree": [
+          {
+            "word": 3899,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-e-short-xfen",
+        "result": "*",
+        "initial_fen": "3kr3/8/8/8/8/8/8/K7 b e - 0 1",
+        "tree": [
+          {
+            "word": 3899,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-f-short-shredder",
+        "result": "*",
+        "initial_fen": "3k1r2/8/8/8/8/8/8/K7 b f - 0 1",
+        "tree": [
+          {
+            "word": 3963,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-f-short-xfen",
+        "result": "*",
+        "initial_fen": "3k1r2/8/8/8/8/8/8/K7 b f - 0 1",
+        "tree": [
+          {
+            "word": 3963,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-g-short-shredder",
+        "result": "*",
+        "initial_fen": "3k2r1/8/8/8/8/8/8/K7 b g - 0 1",
+        "tree": [
+          {
+            "word": 4027,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-g-short-xfen",
+        "result": "*",
+        "initial_fen": "3k2r1/8/8/8/8/8/8/K7 b g - 0 1",
+        "tree": [
+          {
+            "word": 4027,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-h-short-shredder",
+        "result": "*",
+        "initial_fen": "3k3r/8/8/8/8/8/8/K7 b h - 0 1",
+        "tree": [
+          {
+            "word": 4091,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-d-h-short-xfen",
+        "result": "*",
+        "initial_fen": "3k3r/8/8/8/8/8/8/K7 b h - 0 1",
+        "tree": [
+          {
+            "word": 4091,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-a-long-shredder",
+        "result": "*",
+        "initial_fen": "r3k3/8/8/8/8/8/8/1K6 b a - 0 1",
+        "tree": [
+          {
+            "word": 3644,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-a-long-xfen",
+        "result": "*",
+        "initial_fen": "r3k3/8/8/8/8/8/8/1K6 b a - 0 1",
+        "tree": [
+          {
+            "word": 3644,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-b-long-shredder",
+        "result": "*",
+        "initial_fen": "1r2k3/8/8/8/8/8/8/K7 b b - 0 1",
+        "tree": [
+          {
+            "word": 3708,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-b-long-xfen",
+        "result": "*",
+        "initial_fen": "1r2k3/8/8/8/8/8/8/K7 b b - 0 1",
+        "tree": [
+          {
+            "word": 3708,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-c-long-shredder",
+        "result": "*",
+        "initial_fen": "2r1k3/8/8/8/8/8/8/K7 b c - 0 1",
+        "tree": [
+          {
+            "word": 3772,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-c-long-xfen",
+        "result": "*",
+        "initial_fen": "2r1k3/8/8/8/8/8/8/K7 b c - 0 1",
+        "tree": [
+          {
+            "word": 3772,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-d-long-shredder",
+        "result": "*",
+        "initial_fen": "3rk3/8/8/8/8/8/8/K7 b d - 0 1",
+        "tree": [
+          {
+            "word": 3836,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-d-long-xfen",
+        "result": "*",
+        "initial_fen": "3rk3/8/8/8/8/8/8/K7 b d - 0 1",
+        "tree": [
+          {
+            "word": 3836,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-f-short-shredder",
+        "result": "*",
+        "initial_fen": "4kr2/8/8/8/8/8/8/K7 b f - 0 1",
+        "tree": [
+          {
+            "word": 3964,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-f-short-xfen",
+        "result": "*",
+        "initial_fen": "4kr2/8/8/8/8/8/8/K7 b f - 0 1",
+        "tree": [
+          {
+            "word": 3964,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-g-short-shredder",
+        "result": "*",
+        "initial_fen": "4k1r1/8/8/8/8/8/8/K7 b g - 0 1",
+        "tree": [
+          {
+            "word": 4028,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-g-short-xfen",
+        "result": "*",
+        "initial_fen": "4k1r1/8/8/8/8/8/8/K7 b g - 0 1",
+        "tree": [
+          {
+            "word": 4028,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-h-short-shredder",
+        "result": "*",
+        "initial_fen": "4k2r/8/8/8/8/8/8/K7 b h - 0 1",
+        "tree": [
+          {
+            "word": 4092,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-e-h-short-xfen",
+        "result": "*",
+        "initial_fen": "4k2r/8/8/8/8/8/8/K7 b h - 0 1",
+        "tree": [
+          {
+            "word": 4092,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-a-long-shredder",
+        "result": "*",
+        "initial_fen": "r4k2/8/8/8/8/8/8/1K6 b a - 0 1",
+        "tree": [
+          {
+            "word": 3645,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-a-long-xfen",
+        "result": "*",
+        "initial_fen": "r4k2/8/8/8/8/8/8/1K6 b a - 0 1",
+        "tree": [
+          {
+            "word": 3645,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-b-long-shredder",
+        "result": "*",
+        "initial_fen": "1r3k2/8/8/8/8/8/8/K7 b b - 0 1",
+        "tree": [
+          {
+            "word": 3709,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-b-long-xfen",
+        "result": "*",
+        "initial_fen": "1r3k2/8/8/8/8/8/8/K7 b b - 0 1",
+        "tree": [
+          {
+            "word": 3709,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-c-long-shredder",
+        "result": "*",
+        "initial_fen": "2r2k2/8/8/8/8/8/8/K7 b c - 0 1",
+        "tree": [
+          {
+            "word": 3773,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-c-long-xfen",
+        "result": "*",
+        "initial_fen": "2r2k2/8/8/8/8/8/8/K7 b c - 0 1",
+        "tree": [
+          {
+            "word": 3773,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-d-long-shredder",
+        "result": "*",
+        "initial_fen": "3r1k2/8/8/8/8/8/8/K7 b d - 0 1",
+        "tree": [
+          {
+            "word": 3837,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-d-long-xfen",
+        "result": "*",
+        "initial_fen": "3r1k2/8/8/8/8/8/8/K7 b d - 0 1",
+        "tree": [
+          {
+            "word": 3837,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-e-long-shredder",
+        "result": "*",
+        "initial_fen": "4rk2/8/8/8/8/8/8/K7 b e - 0 1",
+        "tree": [
+          {
+            "word": 3901,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-e-long-xfen",
+        "result": "*",
+        "initial_fen": "4rk2/8/8/8/8/8/8/K7 b e - 0 1",
+        "tree": [
+          {
+            "word": 3901,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-g-short-shredder",
+        "result": "*",
+        "initial_fen": "5kr1/8/8/8/8/8/8/K7 b g - 0 1",
+        "tree": [
+          {
+            "word": 4029,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-g-short-xfen",
+        "result": "*",
+        "initial_fen": "5kr1/8/8/8/8/8/8/K7 b g - 0 1",
+        "tree": [
+          {
+            "word": 4029,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-h-short-shredder",
+        "result": "*",
+        "initial_fen": "5k1r/8/8/8/8/8/8/K7 b h - 0 1",
+        "tree": [
+          {
+            "word": 4093,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-f-h-short-xfen",
+        "result": "*",
+        "initial_fen": "5k1r/8/8/8/8/8/8/K7 b h - 0 1",
+        "tree": [
+          {
+            "word": 4093,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-a-long-shredder",
+        "result": "*",
+        "initial_fen": "r5k1/8/8/8/8/8/8/1K6 b a - 0 1",
+        "tree": [
+          {
+            "word": 3646,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-a-long-xfen",
+        "result": "*",
+        "initial_fen": "r5k1/8/8/8/8/8/8/1K6 b a - 0 1",
+        "tree": [
+          {
+            "word": 3646,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-b-long-shredder",
+        "result": "*",
+        "initial_fen": "1r4k1/8/8/8/8/8/8/K7 b b - 0 1",
+        "tree": [
+          {
+            "word": 3710,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-b-long-xfen",
+        "result": "*",
+        "initial_fen": "1r4k1/8/8/8/8/8/8/K7 b b - 0 1",
+        "tree": [
+          {
+            "word": 3710,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-c-long-shredder",
+        "result": "*",
+        "initial_fen": "2r3k1/8/8/8/8/8/8/K7 b c - 0 1",
+        "tree": [
+          {
+            "word": 3774,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-c-long-xfen",
+        "result": "*",
+        "initial_fen": "2r3k1/8/8/8/8/8/8/K7 b c - 0 1",
+        "tree": [
+          {
+            "word": 3774,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-d-long-shredder",
+        "result": "*",
+        "initial_fen": "3r2k1/8/8/8/8/8/8/K7 b d - 0 1",
+        "tree": [
+          {
+            "word": 3838,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-d-long-xfen",
+        "result": "*",
+        "initial_fen": "3r2k1/8/8/8/8/8/8/K7 b d - 0 1",
+        "tree": [
+          {
+            "word": 3838,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-e-long-shredder",
+        "result": "*",
+        "initial_fen": "4r1k1/8/8/8/8/8/8/K7 b e - 0 1",
+        "tree": [
+          {
+            "word": 3902,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-e-long-xfen",
+        "result": "*",
+        "initial_fen": "4r1k1/8/8/8/8/8/8/K7 b e - 0 1",
+        "tree": [
+          {
+            "word": 3902,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-f-long-shredder",
+        "result": "*",
+        "initial_fen": "5rk1/8/8/8/8/8/8/K7 b f - 0 1",
+        "tree": [
+          {
+            "word": 3966,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-f-long-xfen",
+        "result": "*",
+        "initial_fen": "5rk1/8/8/8/8/8/8/K7 b f - 0 1",
+        "tree": [
+          {
+            "word": 3966,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-h-short-shredder",
+        "result": "*",
+        "initial_fen": "6kr/8/8/8/8/8/8/K7 b h - 0 1",
+        "tree": [
+          {
+            "word": 4094,
+            "nags": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "event": "black-g-h-short-xfen",
+        "result": "*",
+        "initial_fen": "6kr/8/8/8/8/8/8/K7 b h - 0 1",
+        "tree": [
+          {
+            "word": 4094,
+            "nags": [],
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "negative_control_move_word": true
+}

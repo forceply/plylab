@@ -103,3 +103,5 @@ The [integration acceptance proposal](openspec/changes/consolidate-independent-d
 [Exact combined qualification evidence](docs/evidence/combined-differential-e46155e/README.md): all three lane workflows and all six triggered shared regression workflows passed on the same combined revision.
 
 [Expanded exact four-lane qualification](docs/evidence/combined-differential-324020d/README.md): all four independent lanes and all six triggered shared regression workflows passed on one new combined revision. Original three-lane and fourth standalone evidence remain immutable.
+
+[Owner-approved canonical main qualification](docs/evidence/main-differential-e48f71e/README.md): all ten exact main workflows passed after merge, with independent artifact checks.

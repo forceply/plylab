@@ -9,4 +9,4 @@
 - [x] 2.3 Run and independently audit all four lane workflows on the same expanded exact source revision.
 - [x] 2.4 Record durable expanded qualification and all triggered shared regression-check results.
 - [x] 2.5 Owner approved merge of exact qualified four-lane source 324020d5d5afc2629ec03979bac71131a7e6cae9 and evidence tip 0c73e182932711e7e3865f000a08612012774b2f; no library publication authorized.
-- [ ] 2.6 Verify all four lane workflows and triggered shared regression guards on canonical main after merge.
+- [x] 2.6 Verify all four lane workflows and triggered shared regression guards on canonical main after merge.

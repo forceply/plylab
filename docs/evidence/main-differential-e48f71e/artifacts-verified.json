@@ -1,0 +1,42 @@
+[
+  {
+    "run": 52788464108,
+    "artifact_id": 18255259671,
+    "name": "partial-room",
+    "bytes": 7400,
+    "sha256": "a010e2e0489081598286a4df684688d0af85a4c4355764cfaec8f0e82a5c1518",
+    "outer_zip_verified": true
+  },
+  {
+    "run": 52788464156,
+    "artifact_id": 18257495090,
+    "name": "opening-transpositions",
+    "bytes": 312373,
+    "sha256": "c9da7a9b36e1baaf4cc6e7b4dae916bd96f4771dd302d7df7f26563884709372",
+    "outer_zip_verified": true
+  },
+  {
+    "run": 52788464267,
+    "artifact_id": 18257080580,
+    "name": "chess960-ubuntu-24.04-arm",
+    "bytes": 2263196,
+    "sha256": "cbe057c53ab00a055b108a9306afe1a21255f60e65c8f73cc9c7e13f718189a9",
+    "outer_zip_verified": true
+  },
+  {
+    "run": 52788464267,
+    "artifact_id": 18254814231,
+    "name": "chess960-ubuntu-24.04",
+    "bytes": 2263728,
+    "sha256": "7d652193ec49111dcac5aa951d0ffbf235630b415b24ac0031ff3119b43b025e",
+    "outer_zip_verified": true
+  },
+  {
+    "run": 52788464140,
+    "artifact_id": 18257280819,
+    "name": "scid-cross-format",
+    "bytes": 12900,
+    "sha256": "9013c205443dcb0a7f5b7aa5bb3e12d8acd4d8bbc64ed924e306c29f5c37c58a",
+    "outer_zip_verified": true
+  }
+]

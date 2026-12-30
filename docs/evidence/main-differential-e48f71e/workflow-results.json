@@ -1,0 +1,192 @@
+{
+  "source": "e48f71e04f9dd588140d57d0eec1e9467fe4e215",
+  "branch": "main",
+  "runs": [
+    {
+      "conclusion": "success",
+      "databaseId": 52788464108,
+      "headSha": "e48f71e04f9dd588140d57d0eec1e9467fe4e215",
+      "name": "Partial tournament observation differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163395209348,
+          "name": "room-observations",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52788464119,
+      "headSha": "e48f71e04f9dd588140d57d0eec1e9467fe4e215",
+      "name": "PlyLab scaffold sanity (not integration qualification)",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163395209584,
+          "name": "manifest-and-openspec",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "databaseId": 163395209946,
+          "name": "Previous published native subset (one exact independent case)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52788464267,
+      "headSha": "e48f71e04f9dd588140d57d0eec1e9467fe4e215",
+      "name": "Exhaustive Chess960 differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163395210724,
+          "name": "exhaustive (ubuntu-24.04)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "databaseId": 163395211106,
+          "name": "exhaustive (ubuntu-24.04-arm)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52788464176,
+      "headSha": "e48f71e04f9dd588140d57d0eec1e9467fe4e215",
+      "name": "Rich PGN storage roundtrip differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163395209485,
+          "name": "roundtrip",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52788464159,
+      "headSha": "e48f71e04f9dd588140d57d0eec1e9467fe4e215",
+      "name": "Rich ChessBase reader differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163395209299,
+          "name": "multi",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "databaseId": 163395212874,
+          "name": "competitor",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52788464248,
+      "headSha": "e48f71e04f9dd588140d57d0eec1e9467fe4e215",
+      "name": "Multi-record ChessBase reader differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163395209457,
+          "name": "multi",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "databaseId": 163395211889,
+          "name": "competitor",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52788464077,
+      "headSha": "e48f71e04f9dd588140d57d0eec1e9467fe4e215",
+      "name": "Adversarial ecosystem differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163395210073,
+          "name": "bounded-smoke",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "databaseId": 163395213219,
+          "name": "extended",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52788464156,
+      "headSha": "e48f71e04f9dd588140d57d0eec1e9467fe4e215",
+      "name": "CC0 opening transposition differential",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163395209189,
+          "name": "transpositions",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52788464107,
+      "headSha": "e48f71e04f9dd588140d57d0eec1e9467fe4e215",
+      "name": "Current published ecosystem smoke",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163395209244,
+          "name": "exact-current (ubuntu-24.04, 24, chromium webkit, linux-x64-node24-browsers)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "databaseId": 163395210546,
+          "name": "exact-current (ubuntu-24.04-arm, 22, linux-arm64-node22)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 52788464140,
+      "headSha": "e48f71e04f9dd588140d57d0eec1e9467fe4e215",
+      "name": "Official SI4-SI5 cross-format typed query",
+      "status": "completed",
+      "jobs": [
+        {
+          "databaseId": 163395210038,
+          "name": "independent",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}
