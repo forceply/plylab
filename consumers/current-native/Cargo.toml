@@ -42,3 +42,7 @@ path = "../shared/paired_native.rs"
 [[bin]]
 name = "query-differential"
 path = "src/query_differential.rs"
+
+[[bin]]
+name = "cbvault-multi"
+path = "src/cbvault_multi.rs"
