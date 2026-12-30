@@ -1,0 +1,2 @@
+- [x] 1.1 Local durable PgnVault source/canonical and complete typed storage roundtrip over all profiles, independent common semantic projection.
+- [ ] 1.2 Actual hosted smoke, raw artifacts and review.
