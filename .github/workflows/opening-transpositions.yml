@@ -1,0 +1,31 @@
+name: CC0 opening transposition differential
+on:
+  push:
+    paths: ['lanes/opening-transpositions/**','openspec/changes/qualify-opening-transpositions/**','.github/workflows/opening-transpositions.yml']
+  pull_request:
+    paths: ['lanes/opening-transpositions/**','openspec/changes/qualify-opening-transpositions/**','.github/workflows/opening-transpositions.yml']
+  schedule:
+    - cron: '10 4 * * 6'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transpositions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.13.0'
+      - run: rustup toolchain install 1.97.1 --profile minimal --component clippy --component rustfmt
+      - run: npx --yes @fission-ai/openspec@1.16.0 validate qualify-opening-transpositions --strict --no-interactive
+      - run: lanes/opening-transpositions/run.sh "$RUNNER_TEMP/opening-transpositions-receipt"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: opening-transpositions
+          path: ${{ runner.temp }}/opening-transpositions-receipt/
+          if-no-files-found: warn

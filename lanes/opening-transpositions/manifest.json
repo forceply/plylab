@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "source_revision": "468fab651fdf9d85683f1536b60a90c069b45c32",
+  "source": "https://github.com/lichess-org/chess-openings/tree/468fab651fdf9d85683f1536b60a90c069b45c32",
+  "license": "CC0-1.0",
+  "dataset_license": "https://github.com/lichess-org/chess-openings/blob/468fab651fdf9d85683f1536b60a90c069b45c32/README.md#copyright",
+  "files": {
+    "COPYING.txt": {
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "a.tsv": {
+      "bytes": 67257,
+      "sha256": "3282e4c9155289a29224f9a85fba0decb46efa35c2fa5e39662d2ac48fb0f793"
+    },
+    "b.tsv": {
+      "bytes": 78137,
+      "sha256": "1caf6e1d6c95bb98a146d2fbd762aec8509941bc690629a7b32a97a236d7f6e1"
+    },
+    "c.tsv": {
+      "bytes": 132303,
+      "sha256": "ebae9b555b1d2b9384865f6085ee51c30779aa5d4572d447901b43d173a3f571"
+    },
+    "d.tsv": {
+      "bytes": 73318,
+      "sha256": "1cf4057a8aece94f27bb3f278ad410ee2844831a642364eeceaafa091dbcceda"
+    },
+    "e.tsv": {
+      "bytes": 44059,
+      "sha256": "c77173d82ed8a4a08605857b2cabf93bdbd18d208c8158c38029ae4fbb6085f7"
+    }
+  },
+  "source_rows": 3865,
+  "total_plies": 37700,
+  "derived": {
+    "opening-paths.pgn": {
+      "bytes": 722897,
+      "sha256": "e83668f54b9177aa09e55617faf845f1b9f1a00d5124c5eb8c4b20ac270eb6eb"
+    },
+    "expected.json": {
+      "bytes": 3091385,
+      "sha256": "e64af4e3f25bab2d8778079768f1344a42b5ff8bdc671ca1cecf7b8bf9bce212"
+    }
+  }
+}
