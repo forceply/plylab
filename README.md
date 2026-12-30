@@ -70,3 +70,5 @@ and ScidVault. A bounded weekly/explicit extended lane adds independently
 built official Scid SI4 import/export and comparable warmed legal-set
 diagnostic timings. This is scoped synthetic correctness coverage, not
 a replacement for the existing 25K paired or 10M corpus qualification.
+
+[Hosted differential qualification](docs/evidence/adversarial-f1d7da8/README.md) passed 614 positions and 18,802 complete legal transitions, eight rich PGNs, and independent official SI4 creation/reopen. The receipt preserves scoped diagnostic timing and all qualification boundaries.

@@ -1,0 +1,1 @@
+{"expected": {"all": [1, 2, 3, 4, 5, 6, 7, 8], "event_alpha": [1, 3, 5, 8], "position_e4": [1, 2, 5, 6, 8], "position_transposition": [3, 4], "opening_e4": {"count": 5, "continuations": {"2356": 2, "2226": 2, "2868": 1}}, "opening_transposition": {"count": 2, "continuations": {"1674": 1, "1858": 1}}}, "official_export": true}
