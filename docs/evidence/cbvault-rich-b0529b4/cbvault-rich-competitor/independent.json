@@ -1,0 +1,19 @@
+{
+  "classic": {
+    "games": 1,
+    "status": "exact-authored-facts"
+  },
+  "modern": {
+    "games": 2,
+    "status": "exact-authored-facts"
+  },
+  "revision5": {
+    "games": 8,
+    "status": "exact-authored-facts"
+  },
+  "revision6": {
+    "games": 8,
+    "status": "exact-authored-facts"
+  },
+  "revision5_6_exact_bytes": true
+}
