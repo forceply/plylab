@@ -2,10 +2,11 @@
 - [x] 1.2 Verify all detailed OpenSpec changes and confirm no lane test or identity gate was altered.
 - [x] 1.3 Run and independently audit all three lane workflows on the same exact combined source revision.
 - [x] 1.4 Record durable combined qualification and all triggered shared regression-check results.
-- [ ] 1.5 Owner review before main merge (deferred to the expanded gate in 2.5).
+- [x] 1.5 Owner review deferred to and satisfied by expanded gate 2.5.
 
 - [x] 2.1 Merge the exact independently qualified SI4/SI5 branch with complete original raw receipt and retain three-lane history.
 - [x] 2.2 Verify all four lane source and oracle identities unchanged; add only umbrella push/PR trigger paths and validate strict.
 - [x] 2.3 Run and independently audit all four lane workflows on the same expanded exact source revision.
 - [x] 2.4 Record durable expanded qualification and all triggered shared regression-check results.
-- [ ] 2.5 Owner review before main merge.
+- [x] 2.5 Owner approved merge of exact qualified four-lane source 324020d5d5afc2629ec03979bac71131a7e6cae9 and evidence tip 0c73e182932711e7e3865f000a08612012774b2f; no library publication authorized.
+- [ ] 2.6 Verify all four lane workflows and triggered shared regression guards on canonical main after merge.
