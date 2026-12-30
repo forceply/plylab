@@ -43,6 +43,7 @@ jobs:
         with:
           node-version: '24.13.0'
       - run: rustup toolchain install 1.97.1 --profile minimal --component rustfmt --component clippy
+      - run: rustup toolchain install 1.98.1 --profile minimal
       - run: scripts/run_cbvault_multi.sh "$RUNNER_TEMP/cbvault-competitor" extended
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()

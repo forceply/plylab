@@ -25,7 +25,7 @@ if [[ "$mode" == extended ]]; then
   git -C "$work/oschess" checkout --detach FETCH_HEAD
   test "$(git -C "$work/oschess" rev-parse HEAD)" = "$revision"
   printf '%s\n' "$revision" > "$out/oschess-revision.txt"
-  (cd "$work/oschess" && CARGO_TARGET_DIR="$work/oracle-target" cargo +1.97.1 build --locked --release -p cbtool) > "$out/oschess-build.log" 2>&1
+  (cd "$work/oschess" && CARGO_TARGET_DIR="$work/oracle-target" cargo +1.98.1 build --locked --release -p cbtool) > "$out/oschess-build.log" 2>&1
   oracle="$work/oracle-target/release/cbtool"
   sha256sum "$oracle" > "$out/oschess-executable.sha256"
   for family in classic modern; do
