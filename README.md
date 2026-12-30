@@ -76,3 +76,5 @@ a replacement for the existing 25K paired or 10M corpus qualification.
 [Multi-record ChessBase reader differential](docs/evidence/cbvault-multi-4535ee4/README.md) qualifies CBVault native/WASM annotation fidelity, raw-slot classification and truncation on generated fixtures; separate oschess CLI agrees on every tested ordinary active CBH/2CBH game. This is scoped correctness, not a speed or full-format claim.
 
 [Rich ChessBase reader differential](docs/evidence/cbvault-rich-b0529b4/README.md) independently checks variation annotations, Chess960 and revision5/6 quotations. CBVault native/WASM matched all fixtures; an independent oschess export omitted two quoted metadata fields in the versioned fixture. Exact scope and raw outputs are retained.
+
+[Rich storage roundtrip differential](docs/evidence/rich-storage-9d94e67/README.md) qualifies eight annotated and nonstandard games from durable PgnVault through all three PlyByte profiles, reopen and re-export with complete typed identity and independent semantic checks. All 24 profile records passed.

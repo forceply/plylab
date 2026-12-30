@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "comparison": "independent semantic tree, comments, NAGs, result and start",
+  "cases": [
+    {
+      "fixture": "native-parity",
+      "mode": "driver",
+      "games": 2,
+      "sha256": "e2fa02a65268160693b77311446d8bed6b673e0e399d88481a10237ad3d0186a"
+    },
+    {
+      "fixture": "native-parity",
+      "mode": "compact",
+      "games": 2,
+      "sha256": "bdd80ef3b83c33f7036240b710f2fa362e31f589a185fc59eed142c72a02c1a5"
+    },
+    {
+      "fixture": "native-parity",
+      "mode": "balanced",
+      "games": 2,
+      "sha256": "bdd80ef3b83c33f7036240b710f2fa362e31f589a185fc59eed142c72a02c1a5"
+    },
+    {
+      "fixture": "native-parity",
+      "mode": "extended",
+      "games": 2,
+      "sha256": "bdd80ef3b83c33f7036240b710f2fa362e31f589a185fc59eed142c72a02c1a5"
+    },
+    {
+      "fixture": "checked-export-rich",
+      "mode": "driver",
+      "games": 6,
+      "sha256": "c5ef0ca7561c216b2d480115b0242816ac1b025d85acc2a229ce99d55500b397"
+    },
+    {
+      "fixture": "checked-export-rich",
+      "mode": "compact",
+      "games": 6,
+      "sha256": "c304880c3106fa62913e0de46fecc6a22192991c6c265dd1c0f3d402aaeaf9a5"
+    },
+    {
+      "fixture": "checked-export-rich",
+      "mode": "balanced",
+      "games": 6,
+      "sha256": "c304880c3106fa62913e0de46fecc6a22192991c6c265dd1c0f3d402aaeaf9a5"
+    },
+    {
+      "fixture": "checked-export-rich",
+      "mode": "extended",
+      "games": 6,
+      "sha256": "c304880c3106fa62913e0de46fecc6a22192991c6c265dd1c0f3d402aaeaf9a5"
+    }
+  ]
+}

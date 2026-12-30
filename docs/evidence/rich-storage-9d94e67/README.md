@@ -1,0 +1,9 @@
+# Rich shared storage roundtrip receipt
+
+Exact implementation 9d94e670aaa50d7ca10ca4624caaaa6aed5ec55a. [Hosted roundtrip 52707990636](https://github.com/forceply/plylab/actions/runs/52707990636) successful, all other exact cohort/scaffold/adversarial/multi/rich workflows also green (52707990498, 52707990535, 52707990622, 52707990643, 52707990487); intended extended-only jobs skipped on this branch.
+
+All original raw artifact files and checksum manifest are retained here. Independent verification checked every SHA256SUMS entry, byte-exact source files, byte identity across the three profile exports, and reran the independent semantic oracle over all eight output cases.
+
+Two exact MIT-admitted PgnVault upstream synthetic fixtures comprise eight games: nested RAV, initial/before/after and semicolon comments, u16 NAG up to 65535, analysis null moves, Standard/Chess960 castling, en passant, promotion, custom tags and starts. Published PgnVault 0.4.1 opens the durable source using explicit interchange replay, emits byte-exact untouched passthrough before and after reopen and canonical semantic output. Each resulting collection imports into published PlyByte 0.4.0 Compact, Balanced and Extended, closes and reopens and returns every complete typed Game exactly equal (only database-assigned ID normalized), then canonical PGN reparses identically. All 24 stored profile records pass. All three profiles emit identical bytes per fixture.
+
+Independent pinned python-chess projection confirms ordered semantic trees, comments, NAGs, starts and results. Its parser drops source semicolon comments, so the independently source-grounded after-e5 comment is explicitly required on all exports. The default PgnVault null-analysis rejection is separately checked as an intended policy distinction, not a storage failure. No new correctness defect found. This does not claim mutation/crash durability or performance qualification.
