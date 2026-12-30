@@ -46,3 +46,7 @@ path = "src/query_differential.rs"
 [[bin]]
 name = "cbvault-multi"
 path = "src/cbvault_multi.rs"
+
+[[bin]]
+name = "cbvault-rich"
+path = "src/cbvault_rich.rs"
