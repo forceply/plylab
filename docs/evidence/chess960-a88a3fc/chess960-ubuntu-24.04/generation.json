@@ -1,0 +1,21 @@
+{
+  "external_fixture_sha256": "ea4653b0b329e87d7977263ad0f1db0f38b3d50d76edfe47b32accbb96a2b707",
+  "exact_mathematical_starts": 960,
+  "groups": {
+    "all960-shredder": 960,
+    "all960-xfen": 960,
+    "clear-castle": 84,
+    "blocked-castle": 210,
+    "attacked-castle": 326
+  },
+  "topology": {
+    "stationary_king": 6,
+    "stationary_rook": 14,
+    "swap": 4,
+    "king_crosses_rook": 50,
+    "rook_crosses_king": 18
+  },
+  "pgn_games": 168,
+  "input_sha256": "853720776b8bd2372cd1c414a8d2af10bbd8e716625e82daf7483fd270e3fdfd",
+  "pgn_sha256": "3ab479a60c9c70183e5a770d51d940378e28c9133486182e087b9ef8f652c08b"
+}
